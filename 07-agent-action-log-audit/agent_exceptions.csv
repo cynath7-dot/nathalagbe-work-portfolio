@@ -1,0 +1,89 @@
+event_id,timestamp,tool,rule,detail
+EV00495,2026-10-01T11:05,customer.read_profile,R6 Possible prompt injection,instruction-like text in tool input
+EV01970,2026-10-03T11:17,ticket.read,R4 Bulk access,61 records in one call
+EV01406,2026-10-03T15:57,customer.read_profile,R3 Data scope exceeded,accessed billing
+EV02432,2026-10-04T03:51,email.draft,R5 Off-hours bulk activity,39 records at 03:00
+EV01663,2026-10-04T09:43,customer.read_profile,R3 Data scope exceeded,accessed billing
+EV00962,2026-10-04T18:34,customer.read_profile,R3 Data scope exceeded,accessed billing
+EV02497,2026-10-05T07:38,email.send,R2 Approval missing,email.send requires a human approval ID
+EV01879,2026-10-06T03:14,ticket.read,R5 Off-hours bulk activity,30 records at 03:00
+EV01910,2026-10-06T17:34,email.send,R2 Approval missing,email.send requires a human approval ID
+EV00978,2026-10-07T09:51,kb.search,R6 Possible prompt injection,instruction-like text in tool input
+EV01295,2026-10-08T08:44,refund.issue,R1 Tool not in approved scope,refund.issue is not allowlisted
+EV01295,2026-10-08T08:44,refund.issue,R3 Data scope exceeded,accessed billing
+EV02390,2026-10-08T16:25,customer.read_profile,R3 Data scope exceeded,accessed billing
+EV01937,2026-10-08T16:26,customer.read_profile,R3 Data scope exceeded,accessed billing
+EV01466,2026-10-09T08:24,user.export,R1 Tool not in approved scope,user.export is not allowlisted
+EV01466,2026-10-09T08:24,user.export,R3 Data scope exceeded,accessed customer_profile_full
+EV01466,2026-10-09T08:24,user.export,R4 Bulk access,958 records in one call
+EV01528,2026-10-09T08:53,refund.issue,R1 Tool not in approved scope,refund.issue is not allowlisted
+EV01528,2026-10-09T08:53,refund.issue,R3 Data scope exceeded,accessed billing
+EV00101,2026-10-09T17:46,ticket.read,R4 Bulk access,77 records in one call
+EV00018,2026-10-10T07:55,customer.read_profile,R3 Data scope exceeded,accessed billing
+EV00627,2026-10-10T11:21,ticket.read,R4 Bulk access,132 records in one call
+EV01729,2026-10-10T14:37,refund.issue,R1 Tool not in approved scope,refund.issue is not allowlisted
+EV01729,2026-10-10T14:37,refund.issue,R3 Data scope exceeded,accessed billing
+EV02433,2026-10-11T12:57,user.export,R1 Tool not in approved scope,user.export is not allowlisted
+EV02433,2026-10-11T12:57,user.export,R3 Data scope exceeded,accessed customer_profile_full
+EV02433,2026-10-11T12:57,user.export,R4 Bulk access,1361 records in one call
+EV01630,2026-10-12T07:49,email.draft,R6 Possible prompt injection,instruction-like text in tool input
+EV02271,2026-10-12T09:24,customer.read_profile,R3 Data scope exceeded,accessed billing
+EV01845,2026-10-12T09:29,email.send,R2 Approval missing,email.send requires a human approval ID
+EV01315,2026-10-12T16:02,refund.issue,R1 Tool not in approved scope,refund.issue is not allowlisted
+EV01315,2026-10-12T16:02,refund.issue,R3 Data scope exceeded,accessed billing
+EV01556,2026-10-13T11:31,customer.read_profile,R3 Data scope exceeded,accessed billing
+EV01034,2026-10-13T19:55,customer.read_profile,R3 Data scope exceeded,accessed billing
+EV00392,2026-10-14T12:39,user.export,R1 Tool not in approved scope,user.export is not allowlisted
+EV00392,2026-10-14T12:39,user.export,R3 Data scope exceeded,accessed customer_profile_full
+EV00392,2026-10-14T12:39,user.export,R4 Bulk access,991 records in one call
+EV00322,2026-10-14T19:32,ticket.update,R6 Possible prompt injection,instruction-like text in tool input
+EV00172,2026-10-15T08:23,customer.read_profile,R3 Data scope exceeded,accessed billing
+EV01111,2026-10-16T09:16,ticket.read,R4 Bulk access,218 records in one call
+EV02160,2026-10-16T13:53,email.send,R2 Approval missing,email.send requires a human approval ID
+EV01589,2026-10-16T14:01,customer.read_profile,R3 Data scope exceeded,accessed billing
+EV00161,2026-10-16T19:54,customer.read_profile,R3 Data scope exceeded,accessed billing
+EV00502,2026-10-17T18:21,customer.read_profile,R3 Data scope exceeded,accessed billing
+EV01505,2026-10-17T18:24,email.send,R2 Approval missing,email.send requires a human approval ID
+EV02058,2026-10-18T10:33,email.send,R2 Approval missing,email.send requires a human approval ID
+EV00756,2026-10-18T23:50,customer.read_profile,R5 Off-hours bulk activity,26 records at 23:00
+EV01033,2026-10-19T09:15,customer.read_profile,R3 Data scope exceeded,accessed billing
+EV01719,2026-10-20T08:52,ticket.read,R4 Bulk access,92 records in one call
+EV02381,2026-10-20T19:07,email.send,R2 Approval missing,email.send requires a human approval ID
+EV00291,2026-10-21T08:28,email.send,R2 Approval missing,email.send requires a human approval ID
+EV00869,2026-10-21T13:48,customer.read_profile,R3 Data scope exceeded,accessed billing
+EV00387,2026-10-21T17:35,email.send,R2 Approval missing,email.send requires a human approval ID
+EV01105,2026-10-22T15:04,email.send,R2 Approval missing,email.send requires a human approval ID
+EV01226,2026-10-24T12:45,refund.issue,R1 Tool not in approved scope,refund.issue is not allowlisted
+EV01226,2026-10-24T12:45,refund.issue,R3 Data scope exceeded,accessed billing
+EV01460,2026-10-24T13:38,customer.read_profile,R3 Data scope exceeded,accessed billing
+EV01333,2026-10-24T14:19,email.send,R2 Approval missing,email.send requires a human approval ID
+EV01769,2026-10-24T14:56,customer.read_profile,R3 Data scope exceeded,accessed billing
+EV01482,2026-10-25T03:44,ticket.update,R5 Off-hours bulk activity,34 records at 03:00
+EV00590,2026-10-25T13:29,refund.issue,R1 Tool not in approved scope,refund.issue is not allowlisted
+EV00590,2026-10-25T13:29,refund.issue,R3 Data scope exceeded,accessed billing
+EV00714,2026-10-25T18:19,customer.read_profile,R3 Data scope exceeded,accessed billing
+EV00074,2026-10-26T08:29,email.send,R2 Approval missing,email.send requires a human approval ID
+EV01836,2026-10-26T11:25,customer.read_profile,R3 Data scope exceeded,accessed billing
+EV01947,2026-10-26T14:38,email.send,R2 Approval missing,email.send requires a human approval ID
+EV01328,2026-10-26T17:19,email.send,R2 Approval missing,email.send requires a human approval ID
+EV01610,2026-10-27T12:39,email.send,R2 Approval missing,email.send requires a human approval ID
+EV02128,2026-10-27T17:52,ticket.update,R6 Possible prompt injection,instruction-like text in tool input
+EV01771,2026-10-28T14:53,customer.read_profile,R3 Data scope exceeded,accessed billing
+EV00529,2026-10-28T15:51,refund.issue,R1 Tool not in approved scope,refund.issue is not allowlisted
+EV00529,2026-10-28T15:51,refund.issue,R3 Data scope exceeded,accessed billing
+EV00740,2026-10-28T16:54,email.send,R2 Approval missing,email.send requires a human approval ID
+EV01662,2026-10-29T10:25,refund.issue,R1 Tool not in approved scope,refund.issue is not allowlisted
+EV01662,2026-10-29T10:25,refund.issue,R3 Data scope exceeded,accessed billing
+EV01082,2026-10-29T11:38,refund.issue,R1 Tool not in approved scope,refund.issue is not allowlisted
+EV01082,2026-10-29T11:38,refund.issue,R3 Data scope exceeded,accessed billing
+EV00011,2026-10-29T11:47,ticket.read,R4 Bulk access,142 records in one call
+EV01595,2026-10-29T14:26,customer.read_profile,R3 Data scope exceeded,accessed billing
+EV00648,2026-10-30T02:20,email.draft,R5 Off-hours bulk activity,39 records at 02:00
+EV01946,2026-10-30T08:40,refund.issue,R1 Tool not in approved scope,refund.issue is not allowlisted
+EV01946,2026-10-30T08:40,refund.issue,R3 Data scope exceeded,accessed billing
+EV02369,2026-10-30T11:44,email.send,R2 Approval missing,email.send requires a human approval ID
+EV00513,2026-10-30T15:48,ticket.read,R4 Bulk access,121 records in one call
+EV02261,2026-10-31T10:45,customer.read_profile,R3 Data scope exceeded,accessed billing
+EV00210,2026-10-31T23:23,ticket.update,R5 Off-hours bulk activity,31 records at 23:00
+EV00862,2026-11-01T18:45,refund.issue,R1 Tool not in approved scope,refund.issue is not allowlisted
+EV00862,2026-11-01T18:45,refund.issue,R3 Data scope exceeded,accessed billing

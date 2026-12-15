@@ -1,0 +1,41 @@
+account_id,environment,owner_team
+acct-100,sandbox,Data
+acct-101,production,Data
+acct-102,sandbox,Data
+acct-103,production,Data
+acct-104,production,Data
+acct-105,staging,Support AI
+acct-106,staging,Payments
+acct-107,development,Support AI
+acct-108,sandbox,Support AI
+acct-109,production,Security
+acct-110,sandbox,Security
+acct-111,production,Security
+acct-112,sandbox,Security
+acct-113,production,Platform
+acct-114,staging,Payments
+acct-115,development,Payments
+acct-116,sandbox,Data
+acct-117,production,Payments
+acct-118,staging,Data
+acct-119,development,Platform
+acct-120,production,Payments
+acct-121,production,Platform
+acct-122,development,Platform
+acct-123,sandbox,Data
+acct-124,production,Platform
+acct-125,sandbox,Support AI
+acct-126,production,Payments
+acct-127,development,Support AI
+acct-128,sandbox,Data
+acct-129,sandbox,Payments
+acct-130,production,Support AI
+acct-131,sandbox,Data
+acct-132,production,Data
+acct-133,production,Platform
+acct-134,staging,Payments
+acct-135,development,Support AI
+acct-136,staging,Data
+acct-137,production,Payments
+acct-138,staging,Security
+acct-139,sandbox,Support AI

@@ -1,0 +1,12 @@
+inventory_id,tool,domain,business_owner,tier,approved_on
+AI-001,ChatNova,chatnova.example,Marketing,Tier 3,2026-05-12
+AI-002,Draftly,draftly.example,Sales,Tier 2,2026-06-16
+AI-003,SummarizeIt,summarizeit.example,Sales,Tier 2,2026-09-12
+AI-004,CodePilotX,codepilotx.example,Support,Tier 2,2026-02-15
+AI-005,TranscribeNow,transcribenow.example,Support,Tier 1,2026-04-18
+AI-006,ImageGenie,imagegenie.example,Marketing,Tier 1,2026-09-10
+AI-007,SlideSmith,slidesmith.example,Support,Tier 2,2026-04-19
+AI-008,NoteTakerAI,notetakerai.example,Finance,Tier 2,2026-08-10
+AI-009,TranslateIQ,translateiq.example,Legal,Tier 2,2026-03-16
+AI-010,ResearchBot,researchbot.example,Finance,Tier 1,2026-03-18
+AI-011,SalesScribe,salesscribe.example,Marketing,Tier 3,2026-02-19

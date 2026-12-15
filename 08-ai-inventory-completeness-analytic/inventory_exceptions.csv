@@ -1,0 +1,21 @@
+domain,status,sources,evidence_count,expense_usd,sso_users,network_users
+agentforge.example,UNREGISTERED,expense+network+sso,3,3585.98,314,47
+chatnova.example,Registered,expense+network+sso,3,979.21,328,129
+codepilotx.example,Registered,expense+network+sso,3,3104.38,228,93
+contractlens.example,UNREGISTERED,expense+network+sso,3,1204.09,41,528
+datawhisper.example,UNREGISTERED,expense+network+sso,3,2746.67,341,592
+draftly.example,Registered,expense+network+sso,3,2114.01,391,160
+imagegenie.example,Registered,expense+network+sso,3,2429.11,202,231
+meetmind.example,UNREGISTERED,expense+network+sso,3,1882.27,59,106
+notetakerai.example,Registered,expense+network+sso,3,820.12,301,198
+promptvault.example,UNREGISTERED,expense+network,2,458.42,0,496
+querypal.example,UNREGISTERED,expense+network,2,2081.22,0,429
+resumerank.example,UNREGISTERED,expense+network+sso,3,1558.58,23,281
+salesscribe.example,Registered,expense+network+sso,3,1441.31,173,552
+slidesmith.example,Registered,expense+network+sso,3,550.03,131,70
+summarizeit.example,Registered,expense+network+sso,3,1196.4,126,256
+supportgptpro.example,UNREGISTERED,expense+network,2,931.78,0,138
+transcribenow.example,Registered,expense+network+sso,3,2469.35,24,281
+voiceclone.example,UNREGISTERED,expense+network+sso,3,801.09,22,368
+translateiq.example,"Registered, no usage found",,0,0,0,0
+researchbot.example,"Registered, no usage found",,0,0,0,0

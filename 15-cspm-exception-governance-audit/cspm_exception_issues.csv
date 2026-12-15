@@ -1,0 +1,412 @@
+finding_id,severity,rule,issue
+CSPM-00001,Medium,KMS-ROTATION,X2 Expired but still suppressed
+CSPM-00002,Medium,KMS-ROTATION,X2 Expired but still suppressed
+CSPM-00003,Low,TAG-MISSING,X1 No expiry date
+CSPM-00003,Low,TAG-MISSING,X7 No justification
+CSPM-00004,Medium,LOG-RETENTION,X1 No expiry date
+CSPM-00005,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00005,Critical,SG-OPEN-22,X6 Approver authority too low for Critical
+CSPM-00006,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00006,Critical,SG-OPEN-22,X6 Approver authority too low for Critical
+CSPM-00007,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00009,High,IAM-WILDCARD,X2 Expired but still suppressed
+CSPM-00010,High,IAM-WILDCARD,X3 Duration 383 days exceeds 90-day limit for High
+CSPM-00010,High,IAM-WILDCARD,X4 Self-approved
+CSPM-00010,High,IAM-WILDCARD,X7 No justification
+CSPM-00011,High,IAM-WILDCARD,X1 No expiry date
+CSPM-00012,Critical,DB-PUBLIC,X2 Expired but still suppressed
+CSPM-00012,Critical,DB-PUBLIC,X5 Approver not authorized
+CSPM-00013,High,MFA-CONSOLE,X2 Expired but still suppressed
+CSPM-00013,High,MFA-CONSOLE,X6 Approver authority too low for High
+CSPM-00014,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00015,Critical,SG-OPEN-22,X1 No expiry date
+CSPM-00015,Critical,SG-OPEN-22,X6 Approver authority too low for Critical
+CSPM-00016,Low,TAG-MISSING,X1 No expiry date
+CSPM-00017,High,MFA-CONSOLE,X2 Expired but still suppressed
+CSPM-00017,High,MFA-CONSOLE,X5 Approver not authorized
+CSPM-00018,High,EBS-UNENCRYPTED,X1 No expiry date
+CSPM-00019,Critical,S3-PUBLIC-READ,X2 Expired but still suppressed
+CSPM-00019,Critical,S3-PUBLIC-READ,X6 Approver authority too low for Critical
+CSPM-00020,High,EBS-UNENCRYPTED,X2 Expired but still suppressed
+CSPM-00021,High,EBS-UNENCRYPTED,X1 No expiry date
+CSPM-00021,High,EBS-UNENCRYPTED,X5 Approver not authorized
+CSPM-00022,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00022,Critical,SG-OPEN-22,X6 Approver authority too low for Critical
+CSPM-00024,Low,TAG-MISSING,X3 Duration 584 days exceeds 365-day limit for Low
+CSPM-00025,Critical,IAM-ROOT-KEYS,X1 No expiry date
+CSPM-00026,Critical,S3-PUBLIC-READ,X2 Expired but still suppressed
+CSPM-00027,Critical,IAM-ROOT-KEYS,X2 Expired but still suppressed
+CSPM-00027,Critical,IAM-ROOT-KEYS,X6 Approver authority too low for Critical
+CSPM-00028,High,IAM-WILDCARD,X3 Duration 220 days exceeds 90-day limit for High
+CSPM-00030,Medium,LOG-RETENTION,X2 Expired but still suppressed
+CSPM-00031,High,IAM-WILDCARD,X2 Expired but still suppressed
+CSPM-00031,High,IAM-WILDCARD,X5 Approver not authorized
+CSPM-00032,Critical,DB-PUBLIC,X2 Expired but still suppressed
+CSPM-00032,Critical,DB-PUBLIC,X6 Approver authority too low for Critical
+CSPM-00033,Critical,IAM-ROOT-KEYS,X2 Expired but still suppressed
+CSPM-00033,Critical,IAM-ROOT-KEYS,X4 Self-approved
+CSPM-00034,Critical,IAM-ROOT-KEYS,X3 Duration 177 days exceeds 30-day limit for Critical
+CSPM-00034,Critical,IAM-ROOT-KEYS,X6 Approver authority too low for Critical
+CSPM-00036,High,EBS-UNENCRYPTED,X3 Duration 204 days exceeds 90-day limit for High
+CSPM-00036,High,EBS-UNENCRYPTED,X6 Approver authority too low for High
+CSPM-00037,Medium,KMS-ROTATION,X2 Expired but still suppressed
+CSPM-00038,High,EBS-UNENCRYPTED,X2 Expired but still suppressed
+CSPM-00038,High,EBS-UNENCRYPTED,X6 Approver authority too low for High
+CSPM-00039,High,MFA-CONSOLE,X2 Expired but still suppressed
+CSPM-00040,High,EBS-UNENCRYPTED,X2 Expired but still suppressed
+CSPM-00040,High,EBS-UNENCRYPTED,X7 No justification
+CSPM-00041,Critical,S3-PUBLIC-READ,X2 Expired but still suppressed
+CSPM-00041,Critical,S3-PUBLIC-READ,X6 Approver authority too low for Critical
+CSPM-00042,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00042,Critical,SG-OPEN-22,X6 Approver authority too low for Critical
+CSPM-00043,High,MFA-CONSOLE,X2 Expired but still suppressed
+CSPM-00044,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00046,Critical,IAM-ROOT-KEYS,X1 No expiry date
+CSPM-00046,Critical,IAM-ROOT-KEYS,X6 Approver authority too low for Critical
+CSPM-00047,High,IAM-WILDCARD,X2 Expired but still suppressed
+CSPM-00048,Critical,IAM-ROOT-KEYS,X2 Expired but still suppressed
+CSPM-00048,Critical,IAM-ROOT-KEYS,X6 Approver authority too low for Critical
+CSPM-00049,Critical,DB-PUBLIC,X2 Expired but still suppressed
+CSPM-00050,Critical,S3-PUBLIC-READ,X2 Expired but still suppressed
+CSPM-00052,Critical,IAM-ROOT-KEYS,X1 No expiry date
+CSPM-00052,Critical,IAM-ROOT-KEYS,X6 Approver authority too low for Critical
+CSPM-00053,Critical,DB-PUBLIC,X2 Expired but still suppressed
+CSPM-00053,Critical,DB-PUBLIC,X6 Approver authority too low for Critical
+CSPM-00054,High,MFA-CONSOLE,X2 Expired but still suppressed
+CSPM-00054,High,MFA-CONSOLE,X6 Approver authority too low for High
+CSPM-00055,High,MFA-CONSOLE,X2 Expired but still suppressed
+CSPM-00055,High,MFA-CONSOLE,X6 Approver authority too low for High
+CSPM-00056,High,IAM-WILDCARD,X2 Expired but still suppressed
+CSPM-00056,High,IAM-WILDCARD,X6 Approver authority too low for High
+CSPM-00057,Low,TAG-MISSING,X1 No expiry date
+CSPM-00058,High,IAM-WILDCARD,X2 Expired but still suppressed
+CSPM-00059,Critical,IAM-ROOT-KEYS,X2 Expired but still suppressed
+CSPM-00059,Critical,IAM-ROOT-KEYS,X6 Approver authority too low for Critical
+CSPM-00059,Critical,IAM-ROOT-KEYS,X7 No justification
+CSPM-00060,Medium,KMS-ROTATION,X2 Expired but still suppressed
+CSPM-00061,High,EBS-UNENCRYPTED,X2 Expired but still suppressed
+CSPM-00061,High,EBS-UNENCRYPTED,X5 Approver not authorized
+CSPM-00061,High,EBS-UNENCRYPTED,X7 No justification
+CSPM-00062,Medium,LOG-RETENTION,X1 No expiry date
+CSPM-00063,High,EBS-UNENCRYPTED,X2 Expired but still suppressed
+CSPM-00063,High,EBS-UNENCRYPTED,X6 Approver authority too low for High
+CSPM-00064,Critical,IAM-ROOT-KEYS,X2 Expired but still suppressed
+CSPM-00064,Critical,IAM-ROOT-KEYS,X6 Approver authority too low for Critical
+CSPM-00065,Critical,DB-PUBLIC,X2 Expired but still suppressed
+CSPM-00065,Critical,DB-PUBLIC,X6 Approver authority too low for Critical
+CSPM-00065,Critical,DB-PUBLIC,X7 No justification
+CSPM-00066,Critical,DB-PUBLIC,X1 No expiry date
+CSPM-00066,Critical,DB-PUBLIC,X6 Approver authority too low for Critical
+CSPM-00067,Critical,IAM-ROOT-KEYS,X2 Expired but still suppressed
+CSPM-00068,High,EBS-UNENCRYPTED,X2 Expired but still suppressed
+CSPM-00068,High,EBS-UNENCRYPTED,X6 Approver authority too low for High
+CSPM-00069,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00069,Critical,SG-OPEN-22,X6 Approver authority too low for Critical
+CSPM-00070,Critical,DB-PUBLIC,X2 Expired but still suppressed
+CSPM-00070,Critical,DB-PUBLIC,X6 Approver authority too low for Critical
+CSPM-00071,Medium,KMS-ROTATION,X2 Expired but still suppressed
+CSPM-00072,High,MFA-CONSOLE,X2 Expired but still suppressed
+CSPM-00074,High,EBS-UNENCRYPTED,X1 No expiry date
+CSPM-00074,High,EBS-UNENCRYPTED,X6 Approver authority too low for High
+CSPM-00075,High,MFA-CONSOLE,X2 Expired but still suppressed
+CSPM-00075,High,MFA-CONSOLE,X6 Approver authority too low for High
+CSPM-00076,Low,TAG-MISSING,X2 Expired but still suppressed
+CSPM-00076,Low,TAG-MISSING,X4 Self-approved
+CSPM-00077,Medium,LOG-RETENTION,X2 Expired but still suppressed
+CSPM-00078,Medium,LOG-RETENTION,X2 Expired but still suppressed
+CSPM-00079,High,MFA-CONSOLE,X2 Expired but still suppressed
+CSPM-00080,Critical,IAM-ROOT-KEYS,X2 Expired but still suppressed
+CSPM-00080,Critical,IAM-ROOT-KEYS,X6 Approver authority too low for Critical
+CSPM-00081,High,MFA-CONSOLE,X2 Expired but still suppressed
+CSPM-00082,High,EBS-UNENCRYPTED,X2 Expired but still suppressed
+CSPM-00083,Critical,DB-PUBLIC,X2 Expired but still suppressed
+CSPM-00084,Medium,LOG-RETENTION,X2 Expired but still suppressed
+CSPM-00085,Medium,LOG-RETENTION,X2 Expired but still suppressed
+CSPM-00086,Critical,IAM-ROOT-KEYS,X2 Expired but still suppressed
+CSPM-00087,High,IAM-WILDCARD,X2 Expired but still suppressed
+CSPM-00087,High,IAM-WILDCARD,X6 Approver authority too low for High
+CSPM-00088,High,IAM-WILDCARD,X2 Expired but still suppressed
+CSPM-00089,Medium,KMS-ROTATION,X2 Expired but still suppressed
+CSPM-00093,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00093,Critical,SG-OPEN-22,X5 Approver not authorized
+CSPM-00094,Medium,LOG-RETENTION,X2 Expired but still suppressed
+CSPM-00095,Critical,DB-PUBLIC,X2 Expired but still suppressed
+CSPM-00095,Critical,DB-PUBLIC,X5 Approver not authorized
+CSPM-00096,High,IAM-WILDCARD,X2 Expired but still suppressed
+CSPM-00096,High,IAM-WILDCARD,X6 Approver authority too low for High
+CSPM-00097,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00097,Critical,SG-OPEN-22,X6 Approver authority too low for Critical
+CSPM-00098,High,IAM-WILDCARD,X3 Duration 216 days exceeds 90-day limit for High
+CSPM-00099,Critical,DB-PUBLIC,X2 Expired but still suppressed
+CSPM-00099,Critical,DB-PUBLIC,X6 Approver authority too low for Critical
+CSPM-00100,Medium,LOG-RETENTION,X2 Expired but still suppressed
+CSPM-00100,Medium,LOG-RETENTION,X5 Approver not authorized
+CSPM-00101,Low,TAG-MISSING,X2 Expired but still suppressed
+CSPM-00102,High,EBS-UNENCRYPTED,X1 No expiry date
+CSPM-00103,Critical,IAM-ROOT-KEYS,X2 Expired but still suppressed
+CSPM-00104,High,EBS-UNENCRYPTED,X2 Expired but still suppressed
+CSPM-00105,Critical,S3-PUBLIC-READ,X2 Expired but still suppressed
+CSPM-00106,Medium,KMS-ROTATION,X2 Expired but still suppressed
+CSPM-00106,Medium,KMS-ROTATION,X4 Self-approved
+CSPM-00107,Medium,LOG-RETENTION,X2 Expired but still suppressed
+CSPM-00108,Medium,KMS-ROTATION,X2 Expired but still suppressed
+CSPM-00109,Critical,S3-PUBLIC-READ,X2 Expired but still suppressed
+CSPM-00109,Critical,S3-PUBLIC-READ,X6 Approver authority too low for Critical
+CSPM-00110,Low,TAG-MISSING,X2 Expired but still suppressed
+CSPM-00111,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00113,Medium,LOG-RETENTION,X2 Expired but still suppressed
+CSPM-00114,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00114,Critical,SG-OPEN-22,X6 Approver authority too low for Critical
+CSPM-00115,Medium,KMS-ROTATION,X1 No expiry date
+CSPM-00116,Critical,S3-PUBLIC-READ,X2 Expired but still suppressed
+CSPM-00117,High,EBS-UNENCRYPTED,X2 Expired but still suppressed
+CSPM-00117,High,EBS-UNENCRYPTED,X6 Approver authority too low for High
+CSPM-00118,Critical,DB-PUBLIC,X2 Expired but still suppressed
+CSPM-00118,Critical,DB-PUBLIC,X6 Approver authority too low for Critical
+CSPM-00119,Low,TAG-MISSING,X1 No expiry date
+CSPM-00120,Low,TAG-MISSING,X5 Approver not authorized
+CSPM-00121,Medium,KMS-ROTATION,X3 Duration 313 days exceeds 180-day limit for Medium
+CSPM-00122,High,EBS-UNENCRYPTED,X2 Expired but still suppressed
+CSPM-00123,High,EBS-UNENCRYPTED,X2 Expired but still suppressed
+CSPM-00124,Critical,S3-PUBLIC-READ,X2 Expired but still suppressed
+CSPM-00125,Medium,LOG-RETENTION,X2 Expired but still suppressed
+CSPM-00126,High,IAM-WILDCARD,X2 Expired but still suppressed
+CSPM-00126,High,IAM-WILDCARD,X7 No justification
+CSPM-00127,High,EBS-UNENCRYPTED,X2 Expired but still suppressed
+CSPM-00127,High,EBS-UNENCRYPTED,X5 Approver not authorized
+CSPM-00128,Critical,S3-PUBLIC-READ,X2 Expired but still suppressed
+CSPM-00129,Critical,S3-PUBLIC-READ,X2 Expired but still suppressed
+CSPM-00129,Critical,S3-PUBLIC-READ,X6 Approver authority too low for Critical
+CSPM-00130,High,EBS-UNENCRYPTED,X2 Expired but still suppressed
+CSPM-00131,Critical,IAM-ROOT-KEYS,X2 Expired but still suppressed
+CSPM-00131,Critical,IAM-ROOT-KEYS,X6 Approver authority too low for Critical
+CSPM-00132,High,MFA-CONSOLE,X1 No expiry date
+CSPM-00132,High,MFA-CONSOLE,X6 Approver authority too low for High
+CSPM-00133,Medium,LOG-RETENTION,X1 No expiry date
+CSPM-00133,Medium,LOG-RETENTION,X4 Self-approved
+CSPM-00134,Medium,LOG-RETENTION,X2 Expired but still suppressed
+CSPM-00135,High,MFA-CONSOLE,X2 Expired but still suppressed
+CSPM-00136,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00137,Medium,LOG-RETENTION,X2 Expired but still suppressed
+CSPM-00138,High,IAM-WILDCARD,X1 No expiry date
+CSPM-00138,High,IAM-WILDCARD,X6 Approver authority too low for High
+CSPM-00139,High,EBS-UNENCRYPTED,X2 Expired but still suppressed
+CSPM-00140,Critical,S3-PUBLIC-READ,X2 Expired but still suppressed
+CSPM-00141,Low,TAG-MISSING,X2 Expired but still suppressed
+CSPM-00141,Low,TAG-MISSING,X7 No justification
+CSPM-00142,Critical,S3-PUBLIC-READ,X2 Expired but still suppressed
+CSPM-00144,High,MFA-CONSOLE,X6 Approver authority too low for High
+CSPM-00145,Critical,IAM-ROOT-KEYS,X2 Expired but still suppressed
+CSPM-00145,Critical,IAM-ROOT-KEYS,X6 Approver authority too low for Critical
+CSPM-00146,Medium,KMS-ROTATION,X2 Expired but still suppressed
+CSPM-00147,Critical,S3-PUBLIC-READ,X3 Duration 233 days exceeds 30-day limit for Critical
+CSPM-00147,Critical,S3-PUBLIC-READ,X6 Approver authority too low for Critical
+CSPM-00148,Medium,LOG-RETENTION,X2 Expired but still suppressed
+CSPM-00149,Critical,S3-PUBLIC-READ,X2 Expired but still suppressed
+CSPM-00149,Critical,S3-PUBLIC-READ,X6 Approver authority too low for Critical
+CSPM-00149,Critical,S3-PUBLIC-READ,X7 No justification
+CSPM-00150,Medium,LOG-RETENTION,X2 Expired but still suppressed
+CSPM-00151,Critical,IAM-ROOT-KEYS,X2 Expired but still suppressed
+CSPM-00152,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00152,Critical,SG-OPEN-22,X6 Approver authority too low for Critical
+CSPM-00153,Critical,DB-PUBLIC,X2 Expired but still suppressed
+CSPM-00153,Critical,DB-PUBLIC,X6 Approver authority too low for Critical
+CSPM-00154,Low,TAG-MISSING,X3 Duration 576 days exceeds 365-day limit for Low
+CSPM-00155,High,IAM-WILDCARD,X3 Duration 177 days exceeds 90-day limit for High
+CSPM-00155,High,IAM-WILDCARD,X7 No justification
+CSPM-00156,High,EBS-UNENCRYPTED,X2 Expired but still suppressed
+CSPM-00156,High,EBS-UNENCRYPTED,X7 No justification
+CSPM-00157,Critical,S3-PUBLIC-READ,X3 Duration 237 days exceeds 30-day limit for Critical
+CSPM-00157,Critical,S3-PUBLIC-READ,X6 Approver authority too low for Critical
+CSPM-00158,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00158,Critical,SG-OPEN-22,X6 Approver authority too low for Critical
+CSPM-00159,High,EBS-UNENCRYPTED,X2 Expired but still suppressed
+CSPM-00159,High,EBS-UNENCRYPTED,X6 Approver authority too low for High
+CSPM-00160,High,MFA-CONSOLE,X2 Expired but still suppressed
+CSPM-00161,Critical,DB-PUBLIC,X2 Expired but still suppressed
+CSPM-00161,Critical,DB-PUBLIC,X4 Self-approved
+CSPM-00162,High,MFA-CONSOLE,X2 Expired but still suppressed
+CSPM-00164,Low,TAG-MISSING,X2 Expired but still suppressed
+CSPM-00164,Low,TAG-MISSING,X5 Approver not authorized
+CSPM-00165,Medium,LOG-RETENTION,X2 Expired but still suppressed
+CSPM-00167,High,IAM-WILDCARD,X2 Expired but still suppressed
+CSPM-00168,Medium,KMS-ROTATION,X2 Expired but still suppressed
+CSPM-00169,High,MFA-CONSOLE,X2 Expired but still suppressed
+CSPM-00169,High,MFA-CONSOLE,X6 Approver authority too low for High
+CSPM-00170,High,MFA-CONSOLE,X2 Expired but still suppressed
+CSPM-00171,Medium,KMS-ROTATION,X2 Expired but still suppressed
+CSPM-00172,High,MFA-CONSOLE,X1 No expiry date
+CSPM-00172,High,MFA-CONSOLE,X6 Approver authority too low for High
+CSPM-00172,High,MFA-CONSOLE,X7 No justification
+CSPM-00173,High,EBS-UNENCRYPTED,X2 Expired but still suppressed
+CSPM-00174,Critical,IAM-ROOT-KEYS,X1 No expiry date
+CSPM-00174,Critical,IAM-ROOT-KEYS,X7 No justification
+CSPM-00175,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00176,Critical,DB-PUBLIC,X2 Expired but still suppressed
+CSPM-00177,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00178,High,MFA-CONSOLE,X2 Expired but still suppressed
+CSPM-00179,Critical,IAM-ROOT-KEYS,X2 Expired but still suppressed
+CSPM-00180,High,IAM-WILDCARD,X1 No expiry date
+CSPM-00181,Medium,LOG-RETENTION,X3 Duration 405 days exceeds 180-day limit for Medium
+CSPM-00182,High,IAM-WILDCARD,X1 No expiry date
+CSPM-00182,High,IAM-WILDCARD,X6 Approver authority too low for High
+CSPM-00183,Medium,LOG-RETENTION,X2 Expired but still suppressed
+CSPM-00184,Medium,LOG-RETENTION,X2 Expired but still suppressed
+CSPM-00184,Medium,LOG-RETENTION,X5 Approver not authorized
+CSPM-00185,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00185,Critical,SG-OPEN-22,X6 Approver authority too low for Critical
+CSPM-00187,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00187,Critical,SG-OPEN-22,X6 Approver authority too low for Critical
+CSPM-00188,Critical,DB-PUBLIC,X2 Expired but still suppressed
+CSPM-00188,Critical,DB-PUBLIC,X6 Approver authority too low for Critical
+CSPM-00189,Critical,IAM-ROOT-KEYS,X2 Expired but still suppressed
+CSPM-00191,Medium,KMS-ROTATION,X2 Expired but still suppressed
+CSPM-00192,Critical,DB-PUBLIC,X2 Expired but still suppressed
+CSPM-00193,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00194,High,IAM-WILDCARD,X3 Duration 174 days exceeds 90-day limit for High
+CSPM-00195,Critical,DB-PUBLIC,X2 Expired but still suppressed
+CSPM-00195,Critical,DB-PUBLIC,X6 Approver authority too low for Critical
+CSPM-00196,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00196,Critical,SG-OPEN-22,X6 Approver authority too low for Critical
+CSPM-00197,Medium,LOG-RETENTION,X2 Expired but still suppressed
+CSPM-00198,Critical,IAM-ROOT-KEYS,X3 Duration 324 days exceeds 30-day limit for Critical
+CSPM-00198,Critical,IAM-ROOT-KEYS,X6 Approver authority too low for Critical
+CSPM-00199,Critical,IAM-ROOT-KEYS,X2 Expired but still suppressed
+CSPM-00199,Critical,IAM-ROOT-KEYS,X6 Approver authority too low for Critical
+CSPM-00200,High,IAM-WILDCARD,X2 Expired but still suppressed
+CSPM-00201,Critical,IAM-ROOT-KEYS,X2 Expired but still suppressed
+CSPM-00201,Critical,IAM-ROOT-KEYS,X6 Approver authority too low for Critical
+CSPM-00202,High,MFA-CONSOLE,X2 Expired but still suppressed
+CSPM-00203,Critical,S3-PUBLIC-READ,X2 Expired but still suppressed
+CSPM-00203,Critical,S3-PUBLIC-READ,X7 No justification
+CSPM-00204,High,EBS-UNENCRYPTED,X2 Expired but still suppressed
+CSPM-00205,Critical,IAM-ROOT-KEYS,X2 Expired but still suppressed
+CSPM-00206,Low,TAG-MISSING,X2 Expired but still suppressed
+CSPM-00207,Critical,IAM-ROOT-KEYS,X2 Expired but still suppressed
+CSPM-00208,Critical,IAM-ROOT-KEYS,X2 Expired but still suppressed
+CSPM-00209,Medium,LOG-RETENTION,X2 Expired but still suppressed
+CSPM-00210,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00210,Critical,SG-OPEN-22,X6 Approver authority too low for Critical
+CSPM-00211,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00211,Critical,SG-OPEN-22,X4 Self-approved
+CSPM-00212,Critical,SG-OPEN-22,X1 No expiry date
+CSPM-00212,Critical,SG-OPEN-22,X6 Approver authority too low for Critical
+CSPM-00213,Critical,DB-PUBLIC,X2 Expired but still suppressed
+CSPM-00213,Critical,DB-PUBLIC,X6 Approver authority too low for Critical
+CSPM-00214,Medium,LOG-RETENTION,X1 No expiry date
+CSPM-00215,Critical,IAM-ROOT-KEYS,X2 Expired but still suppressed
+CSPM-00215,Critical,IAM-ROOT-KEYS,X6 Approver authority too low for Critical
+CSPM-00216,Medium,KMS-ROTATION,X2 Expired but still suppressed
+CSPM-00217,Critical,IAM-ROOT-KEYS,X2 Expired but still suppressed
+CSPM-00217,Critical,IAM-ROOT-KEYS,X6 Approver authority too low for Critical
+CSPM-00218,Critical,S3-PUBLIC-READ,X2 Expired but still suppressed
+CSPM-00219,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00220,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00221,Medium,LOG-RETENTION,X2 Expired but still suppressed
+CSPM-00222,High,IAM-WILDCARD,X2 Expired but still suppressed
+CSPM-00223,Critical,IAM-ROOT-KEYS,X2 Expired but still suppressed
+CSPM-00223,Critical,IAM-ROOT-KEYS,X6 Approver authority too low for Critical
+CSPM-00224,Critical,DB-PUBLIC,X2 Expired but still suppressed
+CSPM-00224,Critical,DB-PUBLIC,X6 Approver authority too low for Critical
+CSPM-00225,Critical,DB-PUBLIC,X2 Expired but still suppressed
+CSPM-00225,Critical,DB-PUBLIC,X6 Approver authority too low for Critical
+CSPM-00227,High,EBS-UNENCRYPTED,X2 Expired but still suppressed
+CSPM-00227,High,EBS-UNENCRYPTED,X6 Approver authority too low for High
+CSPM-00228,Critical,S3-PUBLIC-READ,X2 Expired but still suppressed
+CSPM-00229,High,MFA-CONSOLE,X3 Duration 298 days exceeds 90-day limit for High
+CSPM-00230,Low,TAG-MISSING,X2 Expired but still suppressed
+CSPM-00231,Critical,DB-PUBLIC,X2 Expired but still suppressed
+CSPM-00231,Critical,DB-PUBLIC,X6 Approver authority too low for Critical
+CSPM-00232,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00232,Critical,SG-OPEN-22,X6 Approver authority too low for Critical
+CSPM-00233,Critical,S3-PUBLIC-READ,X1 No expiry date
+CSPM-00234,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00235,High,IAM-WILDCARD,X2 Expired but still suppressed
+CSPM-00235,High,IAM-WILDCARD,X6 Approver authority too low for High
+CSPM-00236,Critical,S3-PUBLIC-READ,X2 Expired but still suppressed
+CSPM-00236,Critical,S3-PUBLIC-READ,X5 Approver not authorized
+CSPM-00237,Medium,KMS-ROTATION,X2 Expired but still suppressed
+CSPM-00238,High,IAM-WILDCARD,X2 Expired but still suppressed
+CSPM-00238,High,IAM-WILDCARD,X6 Approver authority too low for High
+CSPM-00239,Medium,KMS-ROTATION,X4 Self-approved
+CSPM-00241,Critical,S3-PUBLIC-READ,X2 Expired but still suppressed
+CSPM-00242,Low,TAG-MISSING,X3 Duration 548 days exceeds 365-day limit for Low
+CSPM-00244,Medium,LOG-RETENTION,X3 Duration 444 days exceeds 180-day limit for Medium
+CSPM-00245,Critical,S3-PUBLIC-READ,X1 No expiry date
+CSPM-00246,High,IAM-WILDCARD,X2 Expired but still suppressed
+CSPM-00247,Critical,S3-PUBLIC-READ,X2 Expired but still suppressed
+CSPM-00248,Medium,LOG-RETENTION,X2 Expired but still suppressed
+CSPM-00249,High,EBS-UNENCRYPTED,X2 Expired but still suppressed
+CSPM-00249,High,EBS-UNENCRYPTED,X6 Approver authority too low for High
+CSPM-00250,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00250,Critical,SG-OPEN-22,X6 Approver authority too low for Critical
+CSPM-00251,Critical,IAM-ROOT-KEYS,X3 Duration 321 days exceeds 30-day limit for Critical
+CSPM-00251,Critical,IAM-ROOT-KEYS,X6 Approver authority too low for Critical
+CSPM-00252,High,IAM-WILDCARD,X2 Expired but still suppressed
+CSPM-00253,Medium,KMS-ROTATION,X2 Expired but still suppressed
+CSPM-00254,Critical,S3-PUBLIC-READ,X2 Expired but still suppressed
+CSPM-00254,Critical,S3-PUBLIC-READ,X6 Approver authority too low for Critical
+CSPM-00255,Critical,IAM-ROOT-KEYS,X2 Expired but still suppressed
+CSPM-00255,Critical,IAM-ROOT-KEYS,X6 Approver authority too low for Critical
+CSPM-00256,High,MFA-CONSOLE,X2 Expired but still suppressed
+CSPM-00257,Medium,KMS-ROTATION,X2 Expired but still suppressed
+CSPM-00258,Medium,KMS-ROTATION,X2 Expired but still suppressed
+CSPM-00259,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00259,Critical,SG-OPEN-22,X6 Approver authority too low for Critical
+CSPM-00260,High,IAM-WILDCARD,X2 Expired but still suppressed
+CSPM-00260,High,IAM-WILDCARD,X6 Approver authority too low for High
+CSPM-00261,Critical,S3-PUBLIC-READ,X2 Expired but still suppressed
+CSPM-00261,Critical,S3-PUBLIC-READ,X6 Approver authority too low for Critical
+CSPM-00261,Critical,S3-PUBLIC-READ,X7 No justification
+CSPM-00262,Low,TAG-MISSING,X2 Expired but still suppressed
+CSPM-00262,Low,TAG-MISSING,X4 Self-approved
+CSPM-00263,High,EBS-UNENCRYPTED,X2 Expired but still suppressed
+CSPM-00264,Critical,S3-PUBLIC-READ,X2 Expired but still suppressed
+CSPM-00264,Critical,S3-PUBLIC-READ,X6 Approver authority too low for Critical
+CSPM-00265,Medium,LOG-RETENTION,X2 Expired but still suppressed
+CSPM-00266,High,EBS-UNENCRYPTED,X2 Expired but still suppressed
+CSPM-00266,High,EBS-UNENCRYPTED,X6 Approver authority too low for High
+CSPM-00267,Medium,KMS-ROTATION,X3 Duration 307 days exceeds 180-day limit for Medium
+CSPM-00268,Medium,LOG-RETENTION,X3 Duration 232 days exceeds 180-day limit for Medium
+CSPM-00269,Medium,KMS-ROTATION,X1 No expiry date
+CSPM-00270,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00270,Critical,SG-OPEN-22,X6 Approver authority too low for Critical
+CSPM-00272,Critical,IAM-ROOT-KEYS,X2 Expired but still suppressed
+CSPM-00273,Critical,S3-PUBLIC-READ,X2 Expired but still suppressed
+CSPM-00274,High,IAM-WILDCARD,X2 Expired but still suppressed
+CSPM-00274,High,IAM-WILDCARD,X5 Approver not authorized
+CSPM-00276,High,MFA-CONSOLE,X2 Expired but still suppressed
+CSPM-00277,High,MFA-CONSOLE,X3 Duration 274 days exceeds 90-day limit for High
+CSPM-00278,High,MFA-CONSOLE,X2 Expired but still suppressed
+CSPM-00278,High,MFA-CONSOLE,X6 Approver authority too low for High
+CSPM-00279,Critical,DB-PUBLIC,X3 Duration 266 days exceeds 30-day limit for Critical
+CSPM-00280,Medium,LOG-RETENTION,X2 Expired but still suppressed
+CSPM-00281,Medium,LOG-RETENTION,X2 Expired but still suppressed
+CSPM-00282,High,IAM-WILDCARD,X2 Expired but still suppressed
+CSPM-00283,Critical,IAM-ROOT-KEYS,X2 Expired but still suppressed
+CSPM-00284,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00285,Critical,DB-PUBLIC,X2 Expired but still suppressed
+CSPM-00285,Critical,DB-PUBLIC,X4 Self-approved
+CSPM-00286,High,IAM-WILDCARD,X2 Expired but still suppressed
+CSPM-00286,High,IAM-WILDCARD,X6 Approver authority too low for High
+CSPM-00287,Critical,S3-PUBLIC-READ,X2 Expired but still suppressed
+CSPM-00287,Critical,S3-PUBLIC-READ,X6 Approver authority too low for Critical
+CSPM-00288,High,IAM-WILDCARD,X1 No expiry date
+CSPM-00288,High,IAM-WILDCARD,X6 Approver authority too low for High
+CSPM-00289,High,EBS-UNENCRYPTED,X6 Approver authority too low for High
+CSPM-00290,High,EBS-UNENCRYPTED,X2 Expired but still suppressed
+CSPM-00290,High,EBS-UNENCRYPTED,X6 Approver authority too low for High
+CSPM-00291,High,MFA-CONSOLE,X2 Expired but still suppressed
+CSPM-00292,Critical,S3-PUBLIC-READ,X2 Expired but still suppressed
+CSPM-00292,Critical,S3-PUBLIC-READ,X6 Approver authority too low for Critical
+CSPM-00293,Critical,IAM-ROOT-KEYS,X2 Expired but still suppressed
+CSPM-00293,Critical,IAM-ROOT-KEYS,X6 Approver authority too low for Critical
+CSPM-00294,Critical,IAM-ROOT-KEYS,X2 Expired but still suppressed
+CSPM-00295,Low,TAG-MISSING,X2 Expired but still suppressed
+CSPM-00297,Medium,LOG-RETENTION,X2 Expired but still suppressed
+CSPM-00298,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00298,Critical,SG-OPEN-22,X6 Approver authority too low for Critical
+CSPM-00299,High,EBS-UNENCRYPTED,X1 No expiry date
+CSPM-00299,High,EBS-UNENCRYPTED,X6 Approver authority too low for High
+CSPM-00300,Critical,SG-OPEN-22,X2 Expired but still suppressed
+CSPM-00300,Critical,SG-OPEN-22,X6 Approver authority too low for Critical

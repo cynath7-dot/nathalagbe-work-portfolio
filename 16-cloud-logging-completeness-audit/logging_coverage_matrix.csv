@@ -1,0 +1,41 @@
+account_id,environment,ap-southeast-1,eu-central-1,eu-west-1,sa-east-1,us-east-1,us-east-2,us-west-2
+acct-100,sandbox,Unused,Unused,Unused,Unused,Covered,NOT COVERED,Covered
+acct-101,production,Covered,Covered,Covered,Covered,Covered,Covered,Covered
+acct-102,sandbox,Covered,Covered,Covered,Covered,Covered,Covered,Covered
+acct-103,production,Unused,Unused,Unused,Unused,Covered,Unused,Covered
+acct-104,production,Covered,Covered,Covered,Covered,STALE,Covered,Covered
+acct-105,staging,Covered,Covered,Covered,Covered,Covered,Covered,Covered
+acct-106,staging,Covered,Covered,Covered,Covered,Covered,Covered,Covered
+acct-107,development,Unused,Unused,Unused,Unused,Covered,Unused,Covered
+acct-108,sandbox,Covered,Covered,Covered,Covered,Covered,Covered,Covered
+acct-109,production,Covered,Covered,Covered,Covered,Covered,Covered,Covered
+acct-110,sandbox,Covered,Covered,Covered,Covered,Covered,Covered,Covered
+acct-111,production,Covered,Covered,Covered,Covered,Covered,Covered,Covered
+acct-112,sandbox,Covered,Covered,Covered,Covered,STALE,Covered,Covered
+acct-113,production,Covered,Covered,Covered,Covered,Covered,Covered,Covered
+acct-114,staging,Covered,Covered,Covered,Covered,Covered,Covered,Covered
+acct-115,development,Covered,Covered,Covered,Covered,Covered,Covered,Covered
+acct-116,sandbox,Covered,Covered,Covered,Covered,Covered,Covered,Covered
+acct-117,production,Covered,Covered,Covered,Covered,Covered,Covered,Covered
+acct-118,staging,Covered,Covered,Covered,Covered,Covered,Covered,Covered
+acct-119,development,Covered,Covered,Covered,Covered,Covered,Covered,Covered
+acct-120,production,Unused,Unused,Unused,Unused,NOT COVERED,Unused,NOT COVERED
+acct-121,production,Covered,Covered,Covered,Covered,Covered,Covered,Covered
+acct-122,development,Unused,Unused,Unused,Unused,Covered,Unused,Covered
+acct-123,sandbox,NOT COVERED,Unused,Unused,Unused,NOT COVERED,Unused,NOT COVERED
+acct-124,production,Covered,Covered,Covered,Covered,Covered,Covered,Covered
+acct-125,sandbox,Covered,Covered,Covered,Covered,Covered,Covered,Covered
+acct-126,production,Covered,Covered,Covered,Covered,Covered,Covered,Covered
+acct-127,development,Unused,Unused,Unused,Unused,NOT COVERED,Unused,NOT COVERED
+acct-128,sandbox,Covered,Covered,Covered,Covered,Covered,Covered,Covered
+acct-129,sandbox,Unused,NOT COVERED,Unused,Unused,Covered,Unused,Covered
+acct-130,production,Covered,Covered,Covered,Covered,Covered,Covered,Covered
+acct-131,sandbox,Covered,Covered,Covered,Covered,Covered,Covered,Covered
+acct-132,production,STALE,Covered,Covered,Covered,Covered,Covered,Covered
+acct-133,production,Covered,Covered,Covered,Covered,Covered,Covered,STALE
+acct-134,staging,Covered,Covered,Covered,Covered,Covered,Covered,Covered
+acct-135,development,Covered,Covered,Covered,Covered,Covered,Covered,Covered
+acct-136,staging,Covered,Covered,Covered,Covered,Covered,Covered,Covered
+acct-137,production,Covered,Covered,Covered,Covered,Covered,Covered,Covered
+acct-138,staging,Covered,Covered,Covered,Covered,Covered,Covered,Covered
+acct-139,sandbox,Covered,Covered,Covered,Covered,Covered,Covered,Covered

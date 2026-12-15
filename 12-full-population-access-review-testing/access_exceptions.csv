@@ -1,0 +1,62 @@
+user_id,rule,detail
+U0002,E2 Segregation of duties conflict,SOD-02: AP_Enter_Invoice + AP_Approve_Payment
+U0005,E3 Privileged role without approval,Sys_Admin
+U0006,E1 Terminated user with active access,terminated 2026-07-26; roles: Report_Viewer
+U0014,E6 Dormant access,AP_Approve_Payment unused for 289 days
+U0061,E3 Privileged role without approval,Sys_Admin
+U0064,E6 Dormant access,Payroll_Edit unused for 343 days
+U0067,E1 Terminated user with active access,terminated 2026-07-18; roles: AP_Create_Vendor
+U0072,E3 Privileged role without approval,Security_Admin
+U0088,E6 Dormant access,Report_Viewer unused for 399 days
+U0145,E6 Dormant access,Security_Admin unused for 306 days
+U0157,E6 Dormant access,Report_Viewer unused for 203 days
+U0158,E6 Dormant access,Report_Viewer unused for 205 days
+U0162,E6 Dormant access,Report_Viewer unused for 169 days
+U0173,E6 Dormant access,Report_Viewer unused for 221 days
+U0177,E6 Dormant access,GL_Post_Journal unused for 168 days
+U0180,E6 Dormant access,Sys_Admin unused for 306 days
+U0192,E6 Dormant access,Payroll_Edit unused for 132 days
+U0194,E6 Dormant access,Payroll_Approve unused for 103 days
+U0194,E6 Dormant access,Report_Viewer unused for 182 days
+U0198,E1 Terminated user with active access,terminated 2026-08-16; roles: Report_Viewer
+U0210,E1 Terminated user with active access,"terminated 2026-06-14; roles: Payroll_Approve, Payroll_Edit"
+U0210,E2 Segregation of duties conflict,SOD-05: Payroll_Edit + Payroll_Approve
+U0224,E6 Dormant access,AP_Enter_Invoice unused for 385 days
+U0226,E6 Dormant access,Treasury_Release_Payment unused for 370 days
+U0241,E6 Dormant access,Sys_Admin unused for 246 days
+U0242,E6 Dormant access,AP_Create_Vendor unused for 285 days
+U0253,E1 Terminated user with active access,terminated 2026-08-19; roles: Report_Viewer
+U0270,E6 Dormant access,Report_Viewer unused for 248 days
+U0312,E1 Terminated user with active access,terminated 2026-09-02; roles: Payroll_Edit
+U0339,E6 Dormant access,Report_Viewer unused for 190 days
+U0352,E6 Dormant access,Report_Viewer unused for 175 days
+U0359,E6 Dormant access,Payroll_Edit unused for 106 days
+U0362,E3 Privileged role without approval,Sys_Admin
+U0368,E6 Dormant access,Report_Viewer unused for 264 days
+U0399,E6 Dormant access,Report_Viewer unused for 99 days
+U0401,E1 Terminated user with active access,"terminated 2026-07-31; roles: GL_Post_Journal, Report_Viewer"
+U0411,E6 Dormant access,Report_Viewer unused for 362 days
+U0424,E2 Segregation of duties conflict,SOD-01: AP_Create_Vendor + AP_Approve_Payment
+U0432,E6 Dormant access,Report_Viewer unused for 211 days
+U0446,E2 Segregation of duties conflict,SOD-02: AP_Enter_Invoice + AP_Approve_Payment
+U0455,E6 Dormant access,Payroll_Edit unused for 333 days
+U0457,E2 Segregation of duties conflict,SOD-06: Sys_Admin + GL_Post_Journal
+U0457,E3 Privileged role without approval,Sys_Admin
+U0475,E2 Segregation of duties conflict,SOD-05: Payroll_Edit + Payroll_Approve
+U0484,E6 Dormant access,Report_Viewer unused for 125 days
+U0499,E6 Dormant access,Report_Viewer unused for 319 days
+U0501,E6 Dormant access,Report_Viewer unused for 316 days
+U0505,E6 Dormant access,Payroll_Approve unused for 284 days
+U0520,E6 Dormant access,GL_Approve_Journal unused for 345 days
+U0521,E6 Dormant access,Sys_Admin unused for 305 days
+U0528,E1 Terminated user with active access,"terminated 2026-05-22; roles: AP_Enter_Invoice, Report_Viewer"
+U0541,E3 Privileged role without approval,DB_Admin
+U0558,E1 Terminated user with active access,terminated 2026-08-24; roles: Payroll_Edit
+U0576,E6 Dormant access,Payroll_Approve unused for 162 days
+U0586,E6 Dormant access,Payroll_Approve unused for 287 days
+U0596,E6 Dormant access,Report_Viewer unused for 237 days
+SVC-SHARED-1,E4 Generic or shared account,"AP_Enter_Invoice, Report_Viewer"
+SVC-SHARED-2,E4 Generic or shared account,Sys_Admin
+SVC-SHARED-2,E3 Privileged role without approval,Sys_Admin
+SVC-SHARED-3,E4 Generic or shared account,GL_Post_Journal
+U9999,E5 No HR match,account not found on HR roster

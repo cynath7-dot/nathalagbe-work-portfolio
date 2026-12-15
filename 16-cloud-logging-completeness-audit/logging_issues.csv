@@ -1,0 +1,25 @@
+account_id,region,issue
+acct-100,-,L2 Retention 90 days below 365
+acct-100,us-east-2,L4 Activity in uncovered region (60146 calls)
+acct-104,us-east-1,L5 Log delivery stale (60 hours)
+acct-112,us-east-1,L5 Log delivery stale (200 hours)
+acct-118,-,L3 Log integrity validation off
+acct-119,-,L2 Retention 90 days below 365
+acct-120,-,L1 Account not covered by organization trail
+acct-120,us-east-1,L4 Activity in uncovered region (598833 calls)
+acct-120,us-west-2,L4 Activity in uncovered region (580469 calls)
+acct-123,-,L1 Account not covered by organization trail
+acct-123,us-east-1,L4 Activity in uncovered region (191512 calls)
+acct-123,us-west-2,L4 Activity in uncovered region (131226 calls)
+acct-123,ap-southeast-1,L4 Activity in uncovered region (273136 calls)
+acct-124,-,L3 Log integrity validation off
+acct-126,-,L2 Retention 90 days below 365
+acct-127,-,L1 Account not covered by organization trail
+acct-127,us-east-1,L4 Activity in uncovered region (574672 calls)
+acct-127,us-west-2,L4 Activity in uncovered region (832964 calls)
+acct-129,eu-central-1,L4 Activity in uncovered region (652320 calls)
+acct-132,ap-southeast-1,L5 Log delivery stale (200 hours)
+acct-133,-,L2 Retention 90 days below 365
+acct-133,us-west-2,L5 Log delivery stale (60 hours)
+acct-136,-,L3 Log integrity validation off
+acct-138,-,L2 Retention 90 days below 365

@@ -1,0 +1,29 @@
+vendor_id,vendor_service,business_process,underlying_model_provider,criticality,how_known,fallback_provider_available
+V-001,Claims triage platform,Claims,Open-weight (self-hosted),Critical,Disclosed in contract,N
+V-002,Customer chat service,Customer service,Open-weight (self-hosted),High,Not disclosed,N
+V-003,Underwriting workbench,Underwriting,Model Provider A,Critical,Disclosed on request,N
+V-004,Fraud scoring service,Claims,Model Provider A,Critical,Disclosed in contract,N
+V-005,Document intake OCR,Claims,Open-weight (self-hosted),Critical,Disclosed in contract,N
+V-006,Call summarization,Customer service,Model Provider A,High,Disclosed in contract,N
+V-007,CRM assistant,Corporate,Model Provider C,Low,Inferred from documentation,N
+V-008,Email security gateway,Corporate,Model Provider A,Medium,Disclosed in contract,N
+V-009,HR recruiting suite,Corporate,Model Provider A,Low,Not disclosed,Y
+V-010,Code assistant,Corporate,Model Provider C,Low,Disclosed on request,N
+V-011,Contract review tool,Corporate,Model Provider A,Low,Disclosed in contract,N
+V-012,Translation service,Corporate,Open-weight (self-hosted),Medium,Not disclosed,N
+V-013,Policy admin system,Underwriting,Model Provider D,Critical,Inferred from documentation,Y
+V-014,Billing platform,Finance,Open-weight (self-hosted),Critical,Disclosed on request,N
+V-015,Marketing content tool,Corporate,Model Provider B,Medium,Inferred from documentation,Y
+V-016,Knowledge base search,Corporate,Open-weight (self-hosted),Medium,Not disclosed,Y
+V-017,IT service desk,Corporate,Model Provider B,Low,Inferred from documentation,N
+V-018,Meeting notes app,Corporate,Model Provider D,Medium,Not disclosed,Y
+V-019,Subrogation analytics,Claims,Model Provider A,Critical,Not disclosed,N
+V-020,Catastrophe modeling,Underwriting,Model Provider A,Critical,Not disclosed,Y
+V-021,Payments assistant,Finance,Open-weight (self-hosted),Critical,Disclosed in contract,N
+V-022,Agent desktop,Customer service,Model Provider C,High,Not disclosed,Y
+V-023,Survey analytics,Corporate,Open-weight (self-hosted),Low,Inferred from documentation,N
+V-024,Data catalog,Corporate,Model Provider A,Low,Inferred from documentation,N
+V-025,Security operations copilot,Security,Model Provider A,High,Disclosed in contract,N
+V-026,Procurement suite,Corporate,Model Provider A,Medium,Not disclosed,Y
+V-027,Legal e-billing,Corporate,Model Provider B,Medium,Not disclosed,N
+V-028,Telematics analytics,Corporate,Open-weight (self-hosted),Low,Disclosed on request,N

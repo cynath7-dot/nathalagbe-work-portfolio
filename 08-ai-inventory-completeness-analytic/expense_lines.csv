@@ -1,0 +1,82 @@
+date,vendor_name,amount_usd,cost_center,category
+2026-10-18,ChatNova,510.4,CC-165,Subscription
+2026-08-26,ChatNova,468.81,CC-143,Subscription
+2026-08-27,Draftly,499.99,CC-173,Subscription
+2026-09-03,Draftly,430.23,CC-129,Subscription
+2026-08-07,Draftly,292.55,CC-168,Subscription
+2026-10-19,Draftly,547.8,CC-128,Subscription
+2026-10-13,Draftly,343.44,CC-168,Subscription
+2026-09-16,SummarizeIt,291.05,CC-161,Subscription
+2026-08-01,SummarizeIt,734.03,CC-145,Subscription
+2026-09-26,SummarizeIt,171.32,CC-126,Subscription
+2026-08-02,CodePilotX,767.97,CC-112,Subscription
+2026-08-01,CodePilotX,82.45,CC-134,Subscription
+2026-10-12,CodePilotX,637.03,CC-116,Subscription
+2026-10-08,CodePilotX,502.77,CC-143,Subscription
+2026-08-12,CodePilotX,526.55,CC-103,Subscription
+2026-10-04,CodePilotX,587.61,CC-164,Subscription
+2026-10-15,TranscribeNow,177.4,CC-179,Subscription
+2026-08-23,TranscribeNow,774.06,CC-149,Subscription
+2026-10-27,TranscribeNow,150.76,CC-162,Subscription
+2026-10-23,TranscribeNow,348.77,CC-177,Subscription
+2026-09-11,TranscribeNow,808.16,CC-130,Subscription
+2026-10-17,TranscribeNow,210.2,CC-128,Subscription
+2026-08-16,ImageGenie,731.62,CC-145,Subscription
+2026-09-06,ImageGenie,567.47,CC-174,Subscription
+2026-10-02,ImageGenie,486.14,CC-152,Subscription
+2026-09-27,ImageGenie,643.88,CC-138,Subscription
+2026-09-20,SlideSmith,550.03,CC-111,Subscription
+2026-09-08,NoteTakerAI,201.58,CC-152,Subscription
+2026-09-02,NoteTakerAI,618.54,CC-103,Subscription
+2026-08-25,SalesScribe,367.44,CC-131,Subscription
+2026-09-09,SalesScribe,44.14,CC-127,Subscription
+2026-09-05,SalesScribe,76.57,CC-175,Subscription
+2026-09-09,SalesScribe,747.59,CC-169,Subscription
+2026-09-18,SalesScribe,205.57,CC-143,Subscription
+2026-09-22,DataWhisper,284.31,CC-149,Subscription
+2026-08-03,DataWhisper,675.12,CC-146,Subscription
+2026-10-24,DataWhisper,896.08,CC-165,Subscription
+2026-10-28,DataWhisper,891.16,CC-140,Subscription
+2026-08-03,VoiceClone Studio,706.62,CC-104,Subscription
+2026-08-20,VoiceClone Studio,94.47,CC-156,Subscription
+2026-08-18,MeetMind,247.55,CC-168,Subscription
+2026-10-23,MeetMind,540.54,CC-137,Subscription
+2026-10-23,MeetMind,334.17,CC-127,Subscription
+2026-09-13,MeetMind,446.58,CC-116,Subscription
+2026-10-08,MeetMind,151.26,CC-143,Subscription
+2026-08-08,MeetMind,162.17,CC-132,Subscription
+2026-08-05,ContractLens,587.3,CC-152,Subscription
+2026-09-24,ContractLens,46.21,CC-119,Subscription
+2026-08-25,ContractLens,570.58,CC-135,Subscription
+2026-08-02,SupportGPT Pro,86.53,CC-105,Subscription
+2026-08-18,SupportGPT Pro,182.67,CC-123,Subscription
+2026-08-12,SupportGPT Pro,662.58,CC-129,Subscription
+2026-10-03,QueryPal,91.18,CC-138,Subscription
+2026-10-20,QueryPal,27.76,CC-129,Subscription
+2026-09-19,QueryPal,850.3,CC-141,Subscription
+2026-08-18,QueryPal,33.17,CC-141,Subscription
+2026-10-04,QueryPal,504.45,CC-150,Subscription
+2026-10-22,QueryPal,574.36,CC-130,Subscription
+2026-08-13,ResumeRank,270.4,CC-167,Subscription
+2026-09-10,ResumeRank,537.94,CC-156,Subscription
+2026-09-22,ResumeRank,699.07,CC-149,Subscription
+2026-09-21,ResumeRank,51.17,CC-164,Subscription
+2026-10-13,PromptVault,458.42,CC-100,Subscription
+2026-10-11,AgentForge,680.4,CC-163,Subscription
+2026-10-28,AgentForge,523.14,CC-158,Subscription
+2026-09-04,AgentForge,714.54,CC-109,Subscription
+2026-10-13,AgentForge,788.11,CC-142,Subscription
+2026-10-26,AgentForge,100.03,CC-180,Subscription
+2026-10-21,AgentForge,779.76,CC-143,Subscription
+2026-09-26,Cloud Hosting Co,1578.92,CC-121,Software
+2026-09-08,Cloud Hosting Co,2898.39,CC-163,Software
+2026-09-14,Cloud Hosting Co,2744.99,CC-151,Software
+2026-09-03,Office Suite Inc,2880.76,CC-137,Software
+2026-09-16,Office Suite Inc,2549.18,CC-128,Software
+2026-09-09,Office Suite Inc,1490.82,CC-105,Software
+2026-09-10,Design Tools LLC,838.86,CC-127,Software
+2026-09-11,Design Tools LLC,838.14,CC-137,Software
+2026-09-19,Design Tools LLC,1525.54,CC-112,Software
+2026-09-10,Payroll Service,3603.73,CC-102,Software
+2026-09-07,Payroll Service,437.98,CC-154,Software
+2026-09-16,Payroll Service,1293.5,CC-177,Software

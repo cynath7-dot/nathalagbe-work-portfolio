@@ -1,0 +1,301 @@
+finding_id,rule,severity,resource,exception_type,requested_by,approver,approved_date,expiry_date,justification
+CSPM-00001,KMS-ROTATION,Medium,acct-132/res-7936,False positive,d.singh,ciso.delegate,2025-07-07,2025-10-28,Vendor limitation
+CSPM-00002,KMS-ROTATION,Medium,acct-120/res-3386,Compensating control,d.singh,team.lead.data,2025-10-08,2026-01-17,Legacy app pending migration
+CSPM-00003,TAG-MISSING,Low,acct-124/res-5226,Compensating control,c.rivera,team.lead.data,2026-07-26,,
+CSPM-00004,LOG-RETENTION,Medium,acct-132/res-3075,Risk accepted,a.chen,ciso.delegate,2025-09-14,,Legacy app pending migration
+CSPM-00005,SG-OPEN-22,Critical,acct-132/res-5431,False positive,e.moore,team.lead.payments,2026-05-10,2026-05-25,Vendor limitation
+CSPM-00006,SG-OPEN-22,Critical,acct-128/res-3265,Risk accepted,g.adeyemi,team.lead.data,2025-10-07,2025-10-26,Dev sandbox only
+CSPM-00007,SG-OPEN-22,Critical,acct-121/res-8234,Risk accepted,c.rivera,cloud.sec.lead,2026-08-01,2026-08-26,Legacy app pending migration
+CSPM-00008,TAG-MISSING,Low,acct-114/res-1022,Risk accepted,c.rivera,team.lead.data,2026-07-23,2027-07-04,Compensating WAF rule
+CSPM-00009,IAM-WILDCARD,High,acct-122/res-1248,False positive,f.kowalski,platform.mgr,2025-12-31,2026-02-16,Compensating WAF rule
+CSPM-00010,IAM-WILDCARD,High,acct-114/res-5052,Compensating control,g.adeyemi,g.adeyemi,2026-08-24,2027-09-11,
+CSPM-00011,IAM-WILDCARD,High,acct-112/res-9188,Risk accepted,g.adeyemi,platform.mgr,2026-08-29,,Dev sandbox only
+CSPM-00012,DB-PUBLIC,Critical,acct-137/res-2168,Compensating control,d.singh,h.contractor,2025-07-08,2026-02-20,Dev sandbox only
+CSPM-00013,MFA-CONSOLE,High,acct-131/res-3229,False positive,e.moore,team.lead.data,2026-04-10,2026-06-11,Vendor limitation
+CSPM-00014,SG-OPEN-22,Critical,acct-116/res-1586,Compensating control,a.chen,ciso.delegate,2026-04-18,2026-05-18,Dev sandbox only
+CSPM-00015,SG-OPEN-22,Critical,acct-106/res-9468,Compensating control,a.chen,team.lead.payments,2025-10-03,,Dev sandbox only
+CSPM-00016,TAG-MISSING,Low,acct-125/res-6553,False positive,e.moore,ciso.delegate,2026-04-13,,Vendor limitation
+CSPM-00017,MFA-CONSOLE,High,acct-100/res-6208,Risk accepted,a.chen,h.contractor,2026-04-30,2026-06-25,Dev sandbox only
+CSPM-00018,EBS-UNENCRYPTED,High,acct-127/res-3174,Risk accepted,d.singh,cloud.sec.lead,2026-04-20,,Legacy app pending migration
+CSPM-00019,S3-PUBLIC-READ,Critical,acct-123/res-5581,False positive,e.moore,platform.mgr,2026-08-22,2026-09-11,Legacy app pending migration
+CSPM-00020,EBS-UNENCRYPTED,High,acct-138/res-1600,Compensating control,c.rivera,platform.mgr,2026-01-08,2026-03-26,Vendor limitation
+CSPM-00021,EBS-UNENCRYPTED,High,acct-129/res-7542,False positive,c.rivera,h.contractor,2025-12-20,,Vendor limitation
+CSPM-00022,SG-OPEN-22,Critical,acct-128/res-7929,Risk accepted,g.adeyemi,team.lead.data,2025-07-09,2025-07-29,Legacy app pending migration
+CSPM-00023,TAG-MISSING,Low,acct-129/res-9582,Risk accepted,e.moore,team.lead.payments,2025-12-26,2026-11-03,Legacy app pending migration
+CSPM-00024,TAG-MISSING,Low,acct-130/res-4092,False positive,c.rivera,cloud.sec.lead,2025-06-18,2027-01-23,Legacy app pending migration
+CSPM-00025,IAM-ROOT-KEYS,Critical,acct-140/res-5088,Risk accepted,g.adeyemi,cloud.sec.lead,2026-06-22,,Compensating WAF rule
+CSPM-00026,S3-PUBLIC-READ,Critical,acct-129/res-3558,False positive,e.moore,ciso.delegate,2025-06-03,2025-06-19,Vendor limitation
+CSPM-00027,IAM-ROOT-KEYS,Critical,acct-108/res-7457,Compensating control,g.adeyemi,platform.mgr,2025-11-11,2025-11-26,Dev sandbox only
+CSPM-00028,IAM-WILDCARD,High,acct-104/res-6258,Compensating control,g.adeyemi,cloud.sec.lead,2026-09-06,2027-04-14,Vendor limitation
+CSPM-00029,KMS-ROTATION,Medium,acct-105/res-7677,False positive,d.singh,ciso.delegate,2026-08-11,2027-01-29,Vendor limitation
+CSPM-00030,LOG-RETENTION,Medium,acct-127/res-1023,False positive,a.chen,platform.mgr,2025-09-10,2026-02-22,Vendor limitation
+CSPM-00031,IAM-WILDCARD,High,acct-126/res-1933,Risk accepted,a.chen,h.contractor,2026-07-21,2026-09-09,Dev sandbox only
+CSPM-00032,DB-PUBLIC,Critical,acct-114/res-9013,False positive,g.adeyemi,team.lead.data,2026-09-20,2026-10-06,Vendor limitation
+CSPM-00033,IAM-ROOT-KEYS,Critical,acct-108/res-1471,Compensating control,g.adeyemi,g.adeyemi,2025-07-09,2025-07-24,Vendor limitation
+CSPM-00034,IAM-ROOT-KEYS,Critical,acct-124/res-4299,Compensating control,b.okafor,platform.mgr,2026-06-25,2026-12-19,Dev sandbox only
+CSPM-00035,LOG-RETENTION,Medium,acct-105/res-2435,Risk accepted,c.rivera,cloud.sec.lead,2026-09-28,2027-01-21,Vendor limitation
+CSPM-00036,EBS-UNENCRYPTED,High,acct-108/res-4719,False positive,e.moore,team.lead.payments,2026-07-21,2027-02-10,Vendor limitation
+CSPM-00037,KMS-ROTATION,Medium,acct-122/res-5146,Compensating control,d.singh,cloud.sec.lead,2025-09-07,2025-12-19,Vendor limitation
+CSPM-00038,EBS-UNENCRYPTED,High,acct-126/res-5079,Compensating control,c.rivera,team.lead.data,2025-08-11,2025-10-01,Dev sandbox only
+CSPM-00039,MFA-CONSOLE,High,acct-127/res-7771,False positive,b.okafor,cloud.sec.lead,2026-02-12,2026-08-19,Dev sandbox only
+CSPM-00040,EBS-UNENCRYPTED,High,acct-131/res-6533,False positive,g.adeyemi,ciso.delegate,2025-08-04,2025-09-30,
+CSPM-00041,S3-PUBLIC-READ,Critical,acct-136/res-1887,Compensating control,a.chen,team.lead.payments,2026-05-06,2026-05-29,Dev sandbox only
+CSPM-00042,SG-OPEN-22,Critical,acct-121/res-3251,Risk accepted,c.rivera,team.lead.data,2025-09-19,2025-10-04,Vendor limitation
+CSPM-00043,MFA-CONSOLE,High,acct-140/res-8556,Risk accepted,c.rivera,ciso.delegate,2025-09-10,2025-11-27,Legacy app pending migration
+CSPM-00044,SG-OPEN-22,Critical,acct-102/res-5770,False positive,d.singh,ciso.delegate,2026-08-06,2026-08-27,Legacy app pending migration
+CSPM-00045,TAG-MISSING,Low,acct-105/res-6738,False positive,b.okafor,team.lead.payments,2026-02-26,2027-01-25,Vendor limitation
+CSPM-00046,IAM-ROOT-KEYS,Critical,acct-126/res-1989,False positive,g.adeyemi,team.lead.payments,2025-10-01,,Compensating WAF rule
+CSPM-00047,IAM-WILDCARD,High,acct-137/res-9808,Risk accepted,c.rivera,platform.mgr,2026-04-26,2026-07-19,Compensating WAF rule
+CSPM-00048,IAM-ROOT-KEYS,Critical,acct-130/res-1144,Risk accepted,c.rivera,team.lead.data,2026-03-07,2026-03-28,Compensating WAF rule
+CSPM-00049,DB-PUBLIC,Critical,acct-119/res-6350,False positive,b.okafor,cloud.sec.lead,2026-05-15,2026-06-06,Compensating WAF rule
+CSPM-00050,S3-PUBLIC-READ,Critical,acct-126/res-9598,Compensating control,a.chen,cloud.sec.lead,2025-07-12,2025-11-23,Dev sandbox only
+CSPM-00051,KMS-ROTATION,Medium,acct-129/res-7696,False positive,d.singh,ciso.delegate,2026-07-28,2027-01-23,Vendor limitation
+CSPM-00052,IAM-ROOT-KEYS,Critical,acct-107/res-1760,Risk accepted,e.moore,platform.mgr,2025-08-30,,Legacy app pending migration
+CSPM-00053,DB-PUBLIC,Critical,acct-104/res-3925,Compensating control,e.moore,team.lead.data,2026-03-03,2026-03-26,Dev sandbox only
+CSPM-00054,MFA-CONSOLE,High,acct-103/res-4183,Risk accepted,g.adeyemi,team.lead.data,2026-03-21,2026-09-18,Vendor limitation
+CSPM-00055,MFA-CONSOLE,High,acct-135/res-9546,Compensating control,b.okafor,team.lead.data,2025-10-22,2025-12-23,Dev sandbox only
+CSPM-00056,IAM-WILDCARD,High,acct-140/res-3129,Compensating control,g.adeyemi,team.lead.payments,2025-09-05,2025-11-13,Legacy app pending migration
+CSPM-00057,TAG-MISSING,Low,acct-115/res-7676,Compensating control,d.singh,team.lead.data,2025-07-07,,Dev sandbox only
+CSPM-00058,IAM-WILDCARD,High,acct-130/res-8608,False positive,g.adeyemi,platform.mgr,2026-05-25,2026-07-19,Legacy app pending migration
+CSPM-00059,IAM-ROOT-KEYS,Critical,acct-131/res-3548,False positive,c.rivera,team.lead.payments,2025-09-26,2025-10-19,
+CSPM-00060,KMS-ROTATION,Medium,acct-104/res-5465,Compensating control,a.chen,team.lead.data,2025-08-04,2025-12-25,Dev sandbox only
+CSPM-00061,EBS-UNENCRYPTED,High,acct-112/res-7912,Risk accepted,a.chen,h.contractor,2025-06-05,2025-09-02,
+CSPM-00062,LOG-RETENTION,Medium,acct-119/res-6124,Risk accepted,a.chen,team.lead.data,2026-04-10,,Legacy app pending migration
+CSPM-00063,EBS-UNENCRYPTED,High,acct-140/res-7150,Risk accepted,d.singh,team.lead.payments,2026-06-04,2026-08-25,Dev sandbox only
+CSPM-00064,IAM-ROOT-KEYS,Critical,acct-100/res-5326,False positive,d.singh,team.lead.payments,2025-09-06,2026-02-02,Compensating WAF rule
+CSPM-00065,DB-PUBLIC,Critical,acct-101/res-3140,Compensating control,e.moore,platform.mgr,2026-01-05,2026-01-27,
+CSPM-00066,DB-PUBLIC,Critical,acct-105/res-9893,Risk accepted,e.moore,team.lead.data,2026-09-13,,Legacy app pending migration
+CSPM-00067,IAM-ROOT-KEYS,Critical,acct-108/res-2956,False positive,b.okafor,ciso.delegate,2026-07-08,2026-08-06,Vendor limitation
+CSPM-00068,EBS-UNENCRYPTED,High,acct-111/res-2563,Compensating control,c.rivera,team.lead.payments,2025-12-08,2026-02-01,Dev sandbox only
+CSPM-00069,SG-OPEN-22,Critical,acct-129/res-6346,Risk accepted,g.adeyemi,platform.mgr,2025-11-18,2025-12-07,Dev sandbox only
+CSPM-00070,DB-PUBLIC,Critical,acct-134/res-6614,False positive,e.moore,team.lead.payments,2026-04-05,2026-04-29,Dev sandbox only
+CSPM-00071,KMS-ROTATION,Medium,acct-129/res-4198,Risk accepted,d.singh,team.lead.data,2025-12-17,2026-05-14,Compensating WAF rule
+CSPM-00072,MFA-CONSOLE,High,acct-125/res-4208,Risk accepted,g.adeyemi,platform.mgr,2025-09-27,2025-12-24,Compensating WAF rule
+CSPM-00073,SG-OPEN-22,Critical,acct-102/res-4806,Compensating control,c.rivera,cloud.sec.lead,2026-10-13,2026-11-02,Vendor limitation
+CSPM-00074,EBS-UNENCRYPTED,High,acct-127/res-3433,Compensating control,b.okafor,team.lead.payments,2025-07-02,,Legacy app pending migration
+CSPM-00075,MFA-CONSOLE,High,acct-136/res-4798,Risk accepted,a.chen,team.lead.payments,2025-10-17,2025-12-17,Compensating WAF rule
+CSPM-00076,TAG-MISSING,Low,acct-101/res-9731,Compensating control,e.moore,e.moore,2025-07-21,2026-05-24,Compensating WAF rule
+CSPM-00077,LOG-RETENTION,Medium,acct-102/res-3497,Compensating control,a.chen,ciso.delegate,2025-08-21,2025-12-07,Compensating WAF rule
+CSPM-00078,LOG-RETENTION,Medium,acct-135/res-8007,Compensating control,g.adeyemi,team.lead.payments,2025-09-29,2026-03-19,Legacy app pending migration
+CSPM-00079,MFA-CONSOLE,High,acct-127/res-5814,Compensating control,g.adeyemi,cloud.sec.lead,2026-07-30,2026-09-13,Vendor limitation
+CSPM-00080,IAM-ROOT-KEYS,Critical,acct-129/res-1044,Compensating control,a.chen,team.lead.data,2025-09-05,2025-10-03,Vendor limitation
+CSPM-00081,MFA-CONSOLE,High,acct-121/res-1171,Risk accepted,c.rivera,ciso.delegate,2025-08-05,2025-10-02,Dev sandbox only
+CSPM-00082,EBS-UNENCRYPTED,High,acct-128/res-2495,False positive,b.okafor,platform.mgr,2026-04-19,2026-06-19,Vendor limitation
+CSPM-00083,DB-PUBLIC,Critical,acct-129/res-9258,Compensating control,d.singh,cloud.sec.lead,2026-05-24,2026-06-19,Vendor limitation
+CSPM-00084,LOG-RETENTION,Medium,acct-107/res-1924,Risk accepted,c.rivera,platform.mgr,2025-09-22,2026-01-14,Legacy app pending migration
+CSPM-00085,LOG-RETENTION,Medium,acct-139/res-2946,Risk accepted,d.singh,ciso.delegate,2026-04-14,2026-09-12,Vendor limitation
+CSPM-00086,IAM-ROOT-KEYS,Critical,acct-101/res-1976,False positive,g.adeyemi,cloud.sec.lead,2026-05-14,2026-06-13,Legacy app pending migration
+CSPM-00087,IAM-WILDCARD,High,acct-106/res-2649,Compensating control,a.chen,team.lead.data,2025-07-22,2026-04-23,Dev sandbox only
+CSPM-00088,IAM-WILDCARD,High,acct-107/res-2658,Risk accepted,c.rivera,cloud.sec.lead,2025-12-17,2026-10-13,Legacy app pending migration
+CSPM-00089,KMS-ROTATION,Medium,acct-121/res-4214,Risk accepted,b.okafor,platform.mgr,2025-11-14,2026-03-05,Vendor limitation
+CSPM-00090,MFA-CONSOLE,High,acct-110/res-7303,Risk accepted,b.okafor,ciso.delegate,2026-09-14,2026-11-10,Compensating WAF rule
+CSPM-00091,LOG-RETENTION,Medium,acct-124/res-6145,Risk accepted,f.kowalski,team.lead.data,2026-10-11,2027-02-20,Dev sandbox only
+CSPM-00092,TAG-MISSING,Low,acct-110/res-4383,Compensating control,e.moore,platform.mgr,2026-10-02,2027-08-26,Vendor limitation
+CSPM-00093,SG-OPEN-22,Critical,acct-104/res-7803,Compensating control,b.okafor,h.contractor,2026-06-14,2026-07-11,Compensating WAF rule
+CSPM-00094,LOG-RETENTION,Medium,acct-121/res-5736,Compensating control,g.adeyemi,team.lead.payments,2025-08-21,2026-01-09,Vendor limitation
+CSPM-00095,DB-PUBLIC,Critical,acct-123/res-7043,Compensating control,e.moore,h.contractor,2025-08-12,2025-09-03,Dev sandbox only
+CSPM-00096,IAM-WILDCARD,High,acct-132/res-5126,Compensating control,d.singh,team.lead.payments,2025-07-28,2025-10-18,Dev sandbox only
+CSPM-00097,SG-OPEN-22,Critical,acct-108/res-6169,Risk accepted,f.kowalski,platform.mgr,2026-08-29,2026-09-24,Vendor limitation
+CSPM-00098,IAM-WILDCARD,High,acct-139/res-4934,Risk accepted,f.kowalski,platform.mgr,2026-08-21,2027-03-25,Vendor limitation
+CSPM-00099,DB-PUBLIC,Critical,acct-138/res-5073,False positive,d.singh,platform.mgr,2026-08-21,2026-09-18,Legacy app pending migration
+CSPM-00100,LOG-RETENTION,Medium,acct-133/res-1363,Compensating control,b.okafor,h.contractor,2026-01-17,2026-05-24,Legacy app pending migration
+CSPM-00101,TAG-MISSING,Low,acct-119/res-6263,Risk accepted,e.moore,team.lead.data,2026-02-15,2026-09-25,Vendor limitation
+CSPM-00102,EBS-UNENCRYPTED,High,acct-133/res-9665,Risk accepted,c.rivera,platform.mgr,2025-10-31,,Compensating WAF rule
+CSPM-00103,IAM-ROOT-KEYS,Critical,acct-139/res-4339,Compensating control,a.chen,cloud.sec.lead,2026-07-27,2026-08-13,Legacy app pending migration
+CSPM-00104,EBS-UNENCRYPTED,High,acct-135/res-3390,Compensating control,d.singh,platform.mgr,2025-08-11,2025-10-13,Compensating WAF rule
+CSPM-00105,S3-PUBLIC-READ,Critical,acct-139/res-7446,Compensating control,g.adeyemi,cloud.sec.lead,2025-09-27,2025-10-15,Legacy app pending migration
+CSPM-00106,KMS-ROTATION,Medium,acct-135/res-7037,Compensating control,f.kowalski,f.kowalski,2026-04-26,2026-07-25,Compensating WAF rule
+CSPM-00107,LOG-RETENTION,Medium,acct-111/res-6854,Risk accepted,f.kowalski,platform.mgr,2026-05-10,2026-10-15,Vendor limitation
+CSPM-00108,KMS-ROTATION,Medium,acct-114/res-9388,Risk accepted,a.chen,team.lead.data,2026-04-29,2026-09-04,Dev sandbox only
+CSPM-00109,S3-PUBLIC-READ,Critical,acct-117/res-8349,Risk accepted,g.adeyemi,team.lead.payments,2025-06-05,2025-06-25,Compensating WAF rule
+CSPM-00110,TAG-MISSING,Low,acct-136/res-5569,Risk accepted,e.moore,team.lead.data,2025-06-04,2026-03-25,Legacy app pending migration
+CSPM-00111,SG-OPEN-22,Critical,acct-133/res-8019,Compensating control,e.moore,cloud.sec.lead,2025-11-19,2025-12-04,Compensating WAF rule
+CSPM-00112,TAG-MISSING,Low,acct-130/res-5810,Risk accepted,a.chen,cloud.sec.lead,2026-02-07,2027-01-11,Dev sandbox only
+CSPM-00113,LOG-RETENTION,Medium,acct-134/res-8883,Compensating control,d.singh,team.lead.data,2026-06-02,2026-09-08,Legacy app pending migration
+CSPM-00114,SG-OPEN-22,Critical,acct-131/res-2953,Risk accepted,c.rivera,team.lead.payments,2025-09-17,2025-10-17,Vendor limitation
+CSPM-00115,KMS-ROTATION,Medium,acct-124/res-8340,Risk accepted,a.chen,ciso.delegate,2025-11-29,,Compensating WAF rule
+CSPM-00116,S3-PUBLIC-READ,Critical,acct-133/res-4207,Compensating control,g.adeyemi,cloud.sec.lead,2026-08-14,2026-09-03,Vendor limitation
+CSPM-00117,EBS-UNENCRYPTED,High,acct-135/res-7192,Compensating control,c.rivera,team.lead.payments,2026-01-03,2026-03-16,Legacy app pending migration
+CSPM-00118,DB-PUBLIC,Critical,acct-112/res-5057,Risk accepted,d.singh,platform.mgr,2026-07-11,2026-08-06,Legacy app pending migration
+CSPM-00119,TAG-MISSING,Low,acct-123/res-2773,False positive,g.adeyemi,ciso.delegate,2025-10-27,,Compensating WAF rule
+CSPM-00120,TAG-MISSING,Low,acct-133/res-7884,False positive,c.rivera,h.contractor,2026-10-07,2027-07-15,Dev sandbox only
+CSPM-00121,KMS-ROTATION,Medium,acct-123/res-4682,Compensating control,d.singh,platform.mgr,2026-02-16,2026-12-26,Compensating WAF rule
+CSPM-00122,EBS-UNENCRYPTED,High,acct-109/res-6863,Risk accepted,e.moore,cloud.sec.lead,2026-02-03,2026-04-30,Compensating WAF rule
+CSPM-00123,EBS-UNENCRYPTED,High,acct-113/res-6762,False positive,c.rivera,cloud.sec.lead,2026-05-25,2026-07-14,Vendor limitation
+CSPM-00124,S3-PUBLIC-READ,Critical,acct-104/res-3753,False positive,d.singh,ciso.delegate,2026-06-06,2026-06-27,Legacy app pending migration
+CSPM-00125,LOG-RETENTION,Medium,acct-108/res-5195,Compensating control,f.kowalski,platform.mgr,2025-09-29,2026-02-08,Dev sandbox only
+CSPM-00126,IAM-WILDCARD,High,acct-125/res-6845,Risk accepted,b.okafor,ciso.delegate,2026-02-01,2026-04-18,
+CSPM-00127,EBS-UNENCRYPTED,High,acct-137/res-8674,False positive,b.okafor,h.contractor,2025-06-12,2025-08-19,Vendor limitation
+CSPM-00128,S3-PUBLIC-READ,Critical,acct-129/res-9558,Compensating control,a.chen,cloud.sec.lead,2026-10-01,2026-10-28,Vendor limitation
+CSPM-00129,S3-PUBLIC-READ,Critical,acct-124/res-1237,Compensating control,f.kowalski,team.lead.data,2026-04-07,2026-04-26,Legacy app pending migration
+CSPM-00130,EBS-UNENCRYPTED,High,acct-101/res-1167,Compensating control,d.singh,cloud.sec.lead,2025-10-08,2025-12-03,Compensating WAF rule
+CSPM-00131,IAM-ROOT-KEYS,Critical,acct-135/res-7156,Risk accepted,b.okafor,team.lead.data,2025-09-20,2025-10-06,Compensating WAF rule
+CSPM-00132,MFA-CONSOLE,High,acct-100/res-2850,False positive,g.adeyemi,team.lead.payments,2025-09-10,,Vendor limitation
+CSPM-00133,LOG-RETENTION,Medium,acct-127/res-8356,Compensating control,e.moore,e.moore,2026-09-03,,Dev sandbox only
+CSPM-00134,LOG-RETENTION,Medium,acct-140/res-7447,False positive,d.singh,team.lead.data,2026-05-22,2026-10-07,Legacy app pending migration
+CSPM-00135,MFA-CONSOLE,High,acct-129/res-4253,False positive,e.moore,platform.mgr,2025-06-18,2025-08-22,Vendor limitation
+CSPM-00136,SG-OPEN-22,Critical,acct-128/res-5972,Compensating control,g.adeyemi,ciso.delegate,2026-04-15,2026-05-10,Vendor limitation
+CSPM-00137,LOG-RETENTION,Medium,acct-121/res-5325,False positive,e.moore,team.lead.payments,2026-05-06,2026-09-07,Vendor limitation
+CSPM-00138,IAM-WILDCARD,High,acct-132/res-6793,Compensating control,a.chen,team.lead.data,2025-09-11,,Vendor limitation
+CSPM-00139,EBS-UNENCRYPTED,High,acct-122/res-9640,Compensating control,a.chen,cloud.sec.lead,2026-01-24,2026-03-12,Compensating WAF rule
+CSPM-00140,S3-PUBLIC-READ,Critical,acct-115/res-7886,Compensating control,b.okafor,cloud.sec.lead,2025-10-09,2025-11-08,Vendor limitation
+CSPM-00141,TAG-MISSING,Low,acct-112/res-1652,Risk accepted,c.rivera,cloud.sec.lead,2025-06-24,2026-05-14,
+CSPM-00142,S3-PUBLIC-READ,Critical,acct-114/res-9312,Risk accepted,g.adeyemi,ciso.delegate,2026-08-30,2026-09-15,Dev sandbox only
+CSPM-00143,LOG-RETENTION,Medium,acct-126/res-4536,False positive,f.kowalski,ciso.delegate,2026-09-10,2027-01-22,Compensating WAF rule
+CSPM-00144,MFA-CONSOLE,High,acct-123/res-5829,Compensating control,b.okafor,team.lead.payments,2026-08-17,2026-11-01,Vendor limitation
+CSPM-00145,IAM-ROOT-KEYS,Critical,acct-121/res-2857,Compensating control,g.adeyemi,team.lead.payments,2025-11-18,2025-12-13,Dev sandbox only
+CSPM-00146,KMS-ROTATION,Medium,acct-108/res-8838,Risk accepted,d.singh,ciso.delegate,2025-10-15,2026-01-24,Legacy app pending migration
+CSPM-00147,S3-PUBLIC-READ,Critical,acct-112/res-6643,Risk accepted,b.okafor,team.lead.data,2026-09-17,2027-05-08,Legacy app pending migration
+CSPM-00148,LOG-RETENTION,Medium,acct-122/res-5396,Compensating control,d.singh,team.lead.payments,2025-12-08,2026-05-10,Dev sandbox only
+CSPM-00149,S3-PUBLIC-READ,Critical,acct-104/res-3702,False positive,a.chen,platform.mgr,2026-01-15,2026-02-13,
+CSPM-00150,LOG-RETENTION,Medium,acct-121/res-1987,Risk accepted,f.kowalski,cloud.sec.lead,2026-03-26,2026-08-09,Vendor limitation
+CSPM-00151,IAM-ROOT-KEYS,Critical,acct-128/res-3059,Compensating control,c.rivera,ciso.delegate,2025-10-25,2025-11-21,Legacy app pending migration
+CSPM-00152,SG-OPEN-22,Critical,acct-121/res-6278,Compensating control,f.kowalski,platform.mgr,2025-07-17,2026-01-02,Vendor limitation
+CSPM-00153,DB-PUBLIC,Critical,acct-135/res-1680,Compensating control,g.adeyemi,team.lead.data,2026-01-25,2026-02-14,Compensating WAF rule
+CSPM-00154,TAG-MISSING,Low,acct-134/res-3934,Compensating control,f.kowalski,team.lead.payments,2026-04-22,2027-11-19,Legacy app pending migration
+CSPM-00155,IAM-WILDCARD,High,acct-137/res-8683,False positive,b.okafor,cloud.sec.lead,2026-09-02,2027-02-26,
+CSPM-00156,EBS-UNENCRYPTED,High,acct-138/res-3309,Compensating control,g.adeyemi,ciso.delegate,2026-08-06,2026-09-25,
+CSPM-00157,S3-PUBLIC-READ,Critical,acct-140/res-9068,Compensating control,a.chen,team.lead.payments,2026-06-26,2027-02-18,Dev sandbox only
+CSPM-00158,SG-OPEN-22,Critical,acct-116/res-4982,Compensating control,d.singh,team.lead.data,2025-07-02,2025-07-30,Vendor limitation
+CSPM-00159,EBS-UNENCRYPTED,High,acct-113/res-2008,Compensating control,d.singh,team.lead.data,2026-06-27,2026-08-26,Vendor limitation
+CSPM-00160,MFA-CONSOLE,High,acct-139/res-5301,False positive,d.singh,ciso.delegate,2025-12-10,2026-02-12,Compensating WAF rule
+CSPM-00161,DB-PUBLIC,Critical,acct-119/res-1442,Risk accepted,d.singh,d.singh,2026-05-10,2026-06-02,Dev sandbox only
+CSPM-00162,MFA-CONSOLE,High,acct-112/res-4957,False positive,e.moore,ciso.delegate,2026-01-01,2026-03-14,Legacy app pending migration
+CSPM-00163,KMS-ROTATION,Medium,acct-133/res-6163,Compensating control,e.moore,ciso.delegate,2026-09-26,2027-03-18,Dev sandbox only
+CSPM-00164,TAG-MISSING,Low,acct-125/res-9219,Risk accepted,c.rivera,h.contractor,2025-10-13,2026-05-21,Legacy app pending migration
+CSPM-00165,LOG-RETENTION,Medium,acct-131/res-3174,Compensating control,g.adeyemi,team.lead.payments,2025-08-23,2026-09-19,Vendor limitation
+CSPM-00166,LOG-RETENTION,Medium,acct-131/res-1530,Compensating control,a.chen,platform.mgr,2026-10-03,2027-03-09,Dev sandbox only
+CSPM-00167,IAM-WILDCARD,High,acct-125/res-8117,Risk accepted,c.rivera,ciso.delegate,2026-01-31,2026-07-28,Dev sandbox only
+CSPM-00168,KMS-ROTATION,Medium,acct-118/res-5372,Risk accepted,c.rivera,team.lead.payments,2025-06-13,2026-09-13,Dev sandbox only
+CSPM-00169,MFA-CONSOLE,High,acct-112/res-1041,False positive,b.okafor,team.lead.data,2025-09-23,2025-11-08,Legacy app pending migration
+CSPM-00170,MFA-CONSOLE,High,acct-129/res-8774,False positive,e.moore,ciso.delegate,2026-06-24,2026-08-25,Vendor limitation
+CSPM-00171,KMS-ROTATION,Medium,acct-139/res-3319,Compensating control,a.chen,team.lead.data,2025-07-07,2025-10-06,Legacy app pending migration
+CSPM-00172,MFA-CONSOLE,High,acct-133/res-2472,Compensating control,d.singh,team.lead.data,2026-10-07,,
+CSPM-00173,EBS-UNENCRYPTED,High,acct-101/res-6410,Risk accepted,e.moore,ciso.delegate,2026-07-14,2026-09-26,Compensating WAF rule
+CSPM-00174,IAM-ROOT-KEYS,Critical,acct-110/res-3991,Compensating control,c.rivera,ciso.delegate,2026-08-07,,
+CSPM-00175,SG-OPEN-22,Critical,acct-103/res-3012,Compensating control,g.adeyemi,cloud.sec.lead,2026-01-17,2026-10-28,Legacy app pending migration
+CSPM-00176,DB-PUBLIC,Critical,acct-126/res-8590,False positive,e.moore,cloud.sec.lead,2025-12-08,2026-01-02,Vendor limitation
+CSPM-00177,SG-OPEN-22,Critical,acct-134/res-1600,Compensating control,f.kowalski,cloud.sec.lead,2025-09-25,2025-10-21,Legacy app pending migration
+CSPM-00178,MFA-CONSOLE,High,acct-122/res-7332,False positive,d.singh,ciso.delegate,2025-12-25,2026-02-18,Compensating WAF rule
+CSPM-00179,IAM-ROOT-KEYS,Critical,acct-116/res-2538,Risk accepted,b.okafor,ciso.delegate,2025-08-29,2025-09-27,Compensating WAF rule
+CSPM-00180,IAM-WILDCARD,High,acct-133/res-6949,False positive,a.chen,cloud.sec.lead,2026-09-23,,Vendor limitation
+CSPM-00181,LOG-RETENTION,Medium,acct-103/res-1822,False positive,a.chen,cloud.sec.lead,2025-12-03,2027-01-12,Compensating WAF rule
+CSPM-00182,IAM-WILDCARD,High,acct-121/res-4359,False positive,c.rivera,team.lead.payments,2025-12-06,,Legacy app pending migration
+CSPM-00183,LOG-RETENTION,Medium,acct-120/res-5047,False positive,c.rivera,platform.mgr,2025-09-02,2025-12-30,Legacy app pending migration
+CSPM-00184,LOG-RETENTION,Medium,acct-112/res-9526,False positive,g.adeyemi,h.contractor,2026-02-23,2026-08-21,Dev sandbox only
+CSPM-00185,SG-OPEN-22,Critical,acct-112/res-3320,Compensating control,c.rivera,platform.mgr,2026-03-29,2026-04-15,Dev sandbox only
+CSPM-00186,MFA-CONSOLE,High,acct-103/res-1577,Risk accepted,e.moore,ciso.delegate,2026-09-05,2026-11-06,Dev sandbox only
+CSPM-00187,SG-OPEN-22,Critical,acct-108/res-2628,Risk accepted,c.rivera,team.lead.payments,2026-07-26,2026-08-25,Compensating WAF rule
+CSPM-00188,DB-PUBLIC,Critical,acct-108/res-9214,Compensating control,f.kowalski,platform.mgr,2026-07-14,2026-08-09,Dev sandbox only
+CSPM-00189,IAM-ROOT-KEYS,Critical,acct-140/res-9085,Compensating control,c.rivera,ciso.delegate,2026-04-03,2026-08-23,Legacy app pending migration
+CSPM-00190,TAG-MISSING,Low,acct-128/res-8277,Compensating control,e.moore,team.lead.data,2026-08-03,2027-03-29,Dev sandbox only
+CSPM-00191,KMS-ROTATION,Medium,acct-135/res-2016,Compensating control,a.chen,platform.mgr,2026-03-19,2026-09-11,Dev sandbox only
+CSPM-00192,DB-PUBLIC,Critical,acct-131/res-1137,Compensating control,b.okafor,ciso.delegate,2026-01-02,2026-01-23,Vendor limitation
+CSPM-00193,SG-OPEN-22,Critical,acct-109/res-9330,False positive,b.okafor,ciso.delegate,2025-09-17,2025-10-02,Legacy app pending migration
+CSPM-00194,IAM-WILDCARD,High,acct-125/res-9948,False positive,d.singh,cloud.sec.lead,2026-10-08,2027-03-31,Legacy app pending migration
+CSPM-00195,DB-PUBLIC,Critical,acct-102/res-5768,Risk accepted,g.adeyemi,team.lead.payments,2025-06-28,2025-07-21,Dev sandbox only
+CSPM-00196,SG-OPEN-22,Critical,acct-135/res-9949,False positive,b.okafor,team.lead.payments,2025-07-19,2025-08-15,Legacy app pending migration
+CSPM-00197,LOG-RETENTION,Medium,acct-138/res-4212,Compensating control,f.kowalski,team.lead.payments,2026-02-15,2026-08-14,Dev sandbox only
+CSPM-00198,IAM-ROOT-KEYS,Critical,acct-119/res-5982,False positive,g.adeyemi,team.lead.payments,2026-06-13,2027-05-03,Compensating WAF rule
+CSPM-00199,IAM-ROOT-KEYS,Critical,acct-128/res-7433,False positive,c.rivera,platform.mgr,2025-08-14,2025-09-09,Compensating WAF rule
+CSPM-00200,IAM-WILDCARD,High,acct-136/res-1097,Compensating control,c.rivera,cloud.sec.lead,2025-08-21,2025-11-16,Legacy app pending migration
+CSPM-00201,IAM-ROOT-KEYS,Critical,acct-115/res-8443,Risk accepted,d.singh,team.lead.data,2026-07-21,2026-08-12,Vendor limitation
+CSPM-00202,MFA-CONSOLE,High,acct-105/res-9614,Compensating control,b.okafor,platform.mgr,2026-03-21,2026-05-05,Dev sandbox only
+CSPM-00203,S3-PUBLIC-READ,Critical,acct-100/res-7726,False positive,a.chen,ciso.delegate,2026-09-26,2026-10-19,
+CSPM-00204,EBS-UNENCRYPTED,High,acct-136/res-3872,False positive,a.chen,cloud.sec.lead,2025-12-20,2026-02-24,Vendor limitation
+CSPM-00205,IAM-ROOT-KEYS,Critical,acct-133/res-4214,Compensating control,d.singh,cloud.sec.lead,2025-07-05,2025-08-02,Compensating WAF rule
+CSPM-00206,TAG-MISSING,Low,acct-125/res-9926,False positive,f.kowalski,ciso.delegate,2025-11-19,2026-07-08,Compensating WAF rule
+CSPM-00207,IAM-ROOT-KEYS,Critical,acct-109/res-2624,Risk accepted,c.rivera,ciso.delegate,2025-11-02,2025-12-02,Vendor limitation
+CSPM-00208,IAM-ROOT-KEYS,Critical,acct-134/res-5785,False positive,e.moore,cloud.sec.lead,2026-03-03,2026-04-02,Dev sandbox only
+CSPM-00209,LOG-RETENTION,Medium,acct-129/res-8873,Risk accepted,a.chen,platform.mgr,2025-09-30,2026-02-27,Dev sandbox only
+CSPM-00210,SG-OPEN-22,Critical,acct-123/res-6464,False positive,b.okafor,team.lead.payments,2025-12-24,2026-01-13,Compensating WAF rule
+CSPM-00211,SG-OPEN-22,Critical,acct-122/res-6180,Risk accepted,e.moore,e.moore,2026-09-20,2026-10-16,Vendor limitation
+CSPM-00212,SG-OPEN-22,Critical,acct-140/res-5212,Risk accepted,d.singh,team.lead.data,2026-04-15,,Vendor limitation
+CSPM-00213,DB-PUBLIC,Critical,acct-103/res-3219,False positive,f.kowalski,team.lead.payments,2026-06-27,2026-07-17,Legacy app pending migration
+CSPM-00214,LOG-RETENTION,Medium,acct-140/res-3712,Compensating control,g.adeyemi,platform.mgr,2026-06-19,,Vendor limitation
+CSPM-00215,IAM-ROOT-KEYS,Critical,acct-119/res-1973,Compensating control,e.moore,platform.mgr,2025-09-27,2025-10-26,Legacy app pending migration
+CSPM-00216,KMS-ROTATION,Medium,acct-129/res-9959,Compensating control,f.kowalski,ciso.delegate,2026-01-09,2026-04-27,Dev sandbox only
+CSPM-00217,IAM-ROOT-KEYS,Critical,acct-135/res-2061,Risk accepted,a.chen,team.lead.data,2025-07-24,2025-08-23,Vendor limitation
+CSPM-00218,S3-PUBLIC-READ,Critical,acct-106/res-8740,Compensating control,c.rivera,cloud.sec.lead,2026-07-09,2026-07-24,Legacy app pending migration
+CSPM-00219,SG-OPEN-22,Critical,acct-125/res-5679,False positive,a.chen,ciso.delegate,2025-07-02,2025-07-25,Vendor limitation
+CSPM-00220,SG-OPEN-22,Critical,acct-122/res-5503,Risk accepted,c.rivera,cloud.sec.lead,2025-11-11,2025-11-27,Vendor limitation
+CSPM-00221,LOG-RETENTION,Medium,acct-121/res-2804,Risk accepted,e.moore,team.lead.data,2025-11-08,2026-08-19,Vendor limitation
+CSPM-00222,IAM-WILDCARD,High,acct-132/res-6280,False positive,b.okafor,platform.mgr,2026-02-25,2026-05-12,Dev sandbox only
+CSPM-00223,IAM-ROOT-KEYS,Critical,acct-103/res-4525,False positive,a.chen,platform.mgr,2026-06-19,2026-07-14,Legacy app pending migration
+CSPM-00224,DB-PUBLIC,Critical,acct-119/res-1212,Compensating control,a.chen,team.lead.data,2026-01-27,2026-02-13,Legacy app pending migration
+CSPM-00225,DB-PUBLIC,Critical,acct-106/res-6760,Compensating control,f.kowalski,team.lead.data,2026-02-05,2026-02-24,Vendor limitation
+CSPM-00226,LOG-RETENTION,Medium,acct-112/res-5329,Compensating control,g.adeyemi,team.lead.payments,2026-08-20,2026-12-04,Legacy app pending migration
+CSPM-00227,EBS-UNENCRYPTED,High,acct-138/res-8490,Risk accepted,g.adeyemi,team.lead.payments,2026-08-26,2026-10-19,Vendor limitation
+CSPM-00228,S3-PUBLIC-READ,Critical,acct-111/res-9900,Compensating control,a.chen,ciso.delegate,2026-06-13,2026-07-01,Vendor limitation
+CSPM-00229,MFA-CONSOLE,High,acct-127/res-5909,Risk accepted,g.adeyemi,ciso.delegate,2026-04-18,2027-02-10,Legacy app pending migration
+CSPM-00230,TAG-MISSING,Low,acct-117/res-4889,False positive,e.moore,platform.mgr,2025-10-03,2026-07-20,Dev sandbox only
+CSPM-00231,DB-PUBLIC,Critical,acct-120/res-5341,Compensating control,d.singh,team.lead.data,2025-12-20,2026-01-14,Legacy app pending migration
+CSPM-00232,SG-OPEN-22,Critical,acct-112/res-4711,Compensating control,d.singh,platform.mgr,2026-01-15,2026-02-12,Legacy app pending migration
+CSPM-00233,S3-PUBLIC-READ,Critical,acct-131/res-8468,Compensating control,g.adeyemi,cloud.sec.lead,2025-06-28,,Compensating WAF rule
+CSPM-00234,SG-OPEN-22,Critical,acct-109/res-1219,Compensating control,e.moore,ciso.delegate,2025-11-06,2025-12-01,Compensating WAF rule
+CSPM-00235,IAM-WILDCARD,High,acct-113/res-9218,Compensating control,f.kowalski,team.lead.payments,2026-03-26,2026-06-10,Dev sandbox only
+CSPM-00236,S3-PUBLIC-READ,Critical,acct-111/res-9834,Risk accepted,c.rivera,h.contractor,2025-08-10,2025-08-26,Legacy app pending migration
+CSPM-00237,KMS-ROTATION,Medium,acct-104/res-5300,Compensating control,e.moore,ciso.delegate,2026-04-13,2026-08-19,Dev sandbox only
+CSPM-00238,IAM-WILDCARD,High,acct-110/res-4582,Risk accepted,b.okafor,team.lead.data,2026-04-04,2026-05-24,Compensating WAF rule
+CSPM-00239,KMS-ROTATION,Medium,acct-131/res-7693,Risk accepted,b.okafor,b.okafor,2026-07-08,2027-01-01,Compensating WAF rule
+CSPM-00240,EBS-UNENCRYPTED,High,acct-135/res-6600,False positive,g.adeyemi,cloud.sec.lead,2026-08-27,2026-11-25,Compensating WAF rule
+CSPM-00241,S3-PUBLIC-READ,Critical,acct-103/res-2739,False positive,d.singh,cloud.sec.lead,2026-03-26,2026-04-16,Compensating WAF rule
+CSPM-00242,TAG-MISSING,Low,acct-108/res-4229,Risk accepted,d.singh,ciso.delegate,2025-11-13,2027-05-15,Dev sandbox only
+CSPM-00243,TAG-MISSING,Low,acct-110/res-1428,Compensating control,g.adeyemi,cloud.sec.lead,2026-08-25,2027-04-10,Compensating WAF rule
+CSPM-00244,LOG-RETENTION,Medium,acct-131/res-3166,Risk accepted,b.okafor,team.lead.payments,2026-05-02,2027-07-20,Legacy app pending migration
+CSPM-00245,S3-PUBLIC-READ,Critical,acct-127/res-9528,Compensating control,c.rivera,cloud.sec.lead,2026-09-07,,Dev sandbox only
+CSPM-00246,IAM-WILDCARD,High,acct-108/res-8148,Risk accepted,g.adeyemi,ciso.delegate,2026-05-01,2026-06-16,Compensating WAF rule
+CSPM-00247,S3-PUBLIC-READ,Critical,acct-136/res-6272,Risk accepted,g.adeyemi,ciso.delegate,2025-12-27,2026-01-15,Vendor limitation
+CSPM-00248,LOG-RETENTION,Medium,acct-124/res-7592,Risk accepted,d.singh,team.lead.payments,2025-11-26,2026-03-06,Compensating WAF rule
+CSPM-00249,EBS-UNENCRYPTED,High,acct-124/res-5108,Compensating control,f.kowalski,team.lead.payments,2025-12-09,2026-05-02,Dev sandbox only
+CSPM-00250,SG-OPEN-22,Critical,acct-138/res-6919,Compensating control,e.moore,team.lead.payments,2026-07-24,2026-08-11,Legacy app pending migration
+CSPM-00251,IAM-ROOT-KEYS,Critical,acct-111/res-7843,Risk accepted,a.chen,team.lead.payments,2026-09-30,2027-08-17,Compensating WAF rule
+CSPM-00252,IAM-WILDCARD,High,acct-110/res-2450,False positive,d.singh,cloud.sec.lead,2026-01-31,2026-03-18,Dev sandbox only
+CSPM-00253,KMS-ROTATION,Medium,acct-129/res-8518,Risk accepted,a.chen,platform.mgr,2026-07-19,2026-10-28,Compensating WAF rule
+CSPM-00254,S3-PUBLIC-READ,Critical,acct-125/res-1866,False positive,e.moore,platform.mgr,2026-01-28,2026-02-18,Compensating WAF rule
+CSPM-00255,IAM-ROOT-KEYS,Critical,acct-105/res-7278,False positive,g.adeyemi,team.lead.payments,2026-09-25,2026-10-25,Legacy app pending migration
+CSPM-00256,MFA-CONSOLE,High,acct-130/res-1139,Risk accepted,c.rivera,cloud.sec.lead,2026-05-09,2026-07-19,Compensating WAF rule
+CSPM-00257,KMS-ROTATION,Medium,acct-139/res-2327,Risk accepted,b.okafor,platform.mgr,2025-11-18,2026-03-20,Vendor limitation
+CSPM-00258,KMS-ROTATION,Medium,acct-136/res-1919,False positive,f.kowalski,cloud.sec.lead,2026-01-30,2026-06-30,Legacy app pending migration
+CSPM-00259,SG-OPEN-22,Critical,acct-114/res-2214,False positive,b.okafor,platform.mgr,2026-02-27,2026-03-19,Legacy app pending migration
+CSPM-00260,IAM-WILDCARD,High,acct-109/res-1759,Compensating control,b.okafor,team.lead.payments,2025-09-11,2025-10-30,Legacy app pending migration
+CSPM-00261,S3-PUBLIC-READ,Critical,acct-110/res-1495,Risk accepted,g.adeyemi,platform.mgr,2026-05-27,2026-06-25,
+CSPM-00262,TAG-MISSING,Low,acct-134/res-6342,Compensating control,c.rivera,c.rivera,2025-07-15,2026-06-26,Vendor limitation
+CSPM-00263,EBS-UNENCRYPTED,High,acct-140/res-3208,Risk accepted,a.chen,platform.mgr,2025-08-24,2026-08-01,Legacy app pending migration
+CSPM-00264,S3-PUBLIC-READ,Critical,acct-123/res-4252,False positive,e.moore,team.lead.data,2025-10-24,2025-11-12,Dev sandbox only
+CSPM-00265,LOG-RETENTION,Medium,acct-135/res-6614,Compensating control,d.singh,platform.mgr,2026-01-16,2026-06-19,Legacy app pending migration
+CSPM-00266,EBS-UNENCRYPTED,High,acct-127/res-2813,False positive,d.singh,team.lead.data,2025-11-04,2026-01-13,Dev sandbox only
+CSPM-00267,KMS-ROTATION,Medium,acct-130/res-3479,False positive,c.rivera,team.lead.payments,2026-02-12,2026-12-16,Legacy app pending migration
+CSPM-00268,LOG-RETENTION,Medium,acct-116/res-2168,Risk accepted,a.chen,platform.mgr,2026-05-13,2026-12-31,Compensating WAF rule
+CSPM-00269,KMS-ROTATION,Medium,acct-118/res-9217,Risk accepted,d.singh,team.lead.payments,2026-03-13,,Vendor limitation
+CSPM-00270,SG-OPEN-22,Critical,acct-122/res-1369,Risk accepted,c.rivera,platform.mgr,2026-01-10,2026-01-27,Legacy app pending migration
+CSPM-00271,LOG-RETENTION,Medium,acct-123/res-2296,Compensating control,e.moore,ciso.delegate,2026-09-22,2027-01-21,Dev sandbox only
+CSPM-00272,IAM-ROOT-KEYS,Critical,acct-104/res-6591,Risk accepted,f.kowalski,cloud.sec.lead,2025-12-27,2026-01-26,Legacy app pending migration
+CSPM-00273,S3-PUBLIC-READ,Critical,acct-106/res-4889,Risk accepted,e.moore,cloud.sec.lead,2025-12-27,2026-01-13,Legacy app pending migration
+CSPM-00274,IAM-WILDCARD,High,acct-138/res-1817,Risk accepted,e.moore,h.contractor,2026-01-25,2026-08-27,Vendor limitation
+CSPM-00275,KMS-ROTATION,Medium,acct-137/res-9104,False positive,c.rivera,platform.mgr,2026-08-12,2027-02-05,Vendor limitation
+CSPM-00276,MFA-CONSOLE,High,acct-111/res-2211,Compensating control,b.okafor,platform.mgr,2026-04-19,2026-06-10,Vendor limitation
+CSPM-00277,MFA-CONSOLE,High,acct-120/res-4169,Compensating control,a.chen,cloud.sec.lead,2026-02-26,2026-11-27,Legacy app pending migration
+CSPM-00278,MFA-CONSOLE,High,acct-126/res-7169,Risk accepted,e.moore,team.lead.payments,2026-03-22,2026-05-26,Vendor limitation
+CSPM-00279,DB-PUBLIC,Critical,acct-139/res-4662,Compensating control,g.adeyemi,cloud.sec.lead,2026-02-18,2026-11-11,Legacy app pending migration
+CSPM-00280,LOG-RETENTION,Medium,acct-127/res-4116,Compensating control,c.rivera,team.lead.data,2025-11-28,2026-03-12,Compensating WAF rule
+CSPM-00281,LOG-RETENTION,Medium,acct-107/res-4772,False positive,f.kowalski,cloud.sec.lead,2026-07-12,2026-10-16,Vendor limitation
+CSPM-00282,IAM-WILDCARD,High,acct-118/res-1369,Risk accepted,d.singh,ciso.delegate,2025-06-08,2025-07-27,Vendor limitation
+CSPM-00283,IAM-ROOT-KEYS,Critical,acct-100/res-7399,Risk accepted,b.okafor,ciso.delegate,2026-05-27,2026-08-16,Dev sandbox only
+CSPM-00284,SG-OPEN-22,Critical,acct-100/res-7102,Compensating control,b.okafor,cloud.sec.lead,2026-03-02,2026-03-23,Legacy app pending migration
+CSPM-00285,DB-PUBLIC,Critical,acct-135/res-4798,False positive,g.adeyemi,g.adeyemi,2025-10-26,2025-11-20,Compensating WAF rule
+CSPM-00286,IAM-WILDCARD,High,acct-107/res-4215,False positive,e.moore,team.lead.payments,2026-01-31,2026-04-29,Vendor limitation
+CSPM-00287,S3-PUBLIC-READ,Critical,acct-125/res-7059,Compensating control,c.rivera,team.lead.payments,2025-08-05,2025-08-31,Compensating WAF rule
+CSPM-00288,IAM-WILDCARD,High,acct-132/res-2990,False positive,b.okafor,team.lead.payments,2025-10-31,,Compensating WAF rule
+CSPM-00289,EBS-UNENCRYPTED,High,acct-123/res-2927,False positive,c.rivera,team.lead.data,2026-10-08,2026-12-30,Vendor limitation
+CSPM-00290,EBS-UNENCRYPTED,High,acct-106/res-2908,Risk accepted,e.moore,team.lead.data,2025-10-02,2025-11-22,Compensating WAF rule
+CSPM-00291,MFA-CONSOLE,High,acct-105/res-6623,Compensating control,a.chen,platform.mgr,2026-06-24,2026-09-05,Compensating WAF rule
+CSPM-00292,S3-PUBLIC-READ,Critical,acct-127/res-6650,False positive,b.okafor,team.lead.payments,2025-06-23,2025-07-09,Compensating WAF rule
+CSPM-00293,IAM-ROOT-KEYS,Critical,acct-129/res-7344,Risk accepted,c.rivera,platform.mgr,2026-06-20,2026-07-07,Vendor limitation
+CSPM-00294,IAM-ROOT-KEYS,Critical,acct-116/res-1132,Risk accepted,f.kowalski,cloud.sec.lead,2026-06-05,2026-07-03,Compensating WAF rule
+CSPM-00295,TAG-MISSING,Low,acct-115/res-3049,False positive,g.adeyemi,cloud.sec.lead,2025-07-08,2026-03-25,Legacy app pending migration
+CSPM-00296,TAG-MISSING,Low,acct-139/res-3277,Risk accepted,c.rivera,ciso.delegate,2026-09-21,2027-06-19,Vendor limitation
+CSPM-00297,LOG-RETENTION,Medium,acct-105/res-5748,False positive,b.okafor,cloud.sec.lead,2025-10-09,2026-03-01,Dev sandbox only
+CSPM-00298,SG-OPEN-22,Critical,acct-115/res-8521,Compensating control,d.singh,team.lead.payments,2025-06-15,2025-07-09,Vendor limitation
+CSPM-00299,EBS-UNENCRYPTED,High,acct-127/res-6148,False positive,d.singh,team.lead.payments,2026-08-20,,Legacy app pending migration
+CSPM-00300,SG-OPEN-22,Critical,acct-116/res-7902,False positive,b.okafor,team.lead.data,2025-09-04,2025-09-24,Compensating WAF rule

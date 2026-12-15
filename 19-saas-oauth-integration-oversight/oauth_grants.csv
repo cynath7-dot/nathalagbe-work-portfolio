@@ -1,0 +1,401 @@
+grant_id,app_name,publisher_domain,publisher_verified,scopes,consent_type,users,created,last_used,business_owner,in_vendor_inventory
+G-0001,CRM Connector,publisher-11.example,Y,files.read_selected;profile,admin,1,2025-10-02,2026-10-08,,Y
+G-0002,MailMerge Max,publisher-10.example,Y,email;files.read_all;files.read_selected;mail.send,admin,178,2024-08-10,2026-10-17,Finance,Y
+G-0003,RouteOptimizer,publisher-17.example,N,directory.read_all;files.read_selected;mail.send;profile,user,76,2023-01-03,2026-10-20,Marketing,N
+G-0004,DataPipe,publisher-15.example,Y,calendar.read;email,admin,1,2025-12-16,2026-10-12,,Y
+G-0005,ExpenseSnap,publisher-05.example,Y,files.read_selected;profile,user,185,2026-05-28,2026-10-31,IT,N
+G-0006,MeetingMind,publisher-02.example,Y,files.read_selected;profile,admin,1,2025-08-31,2026-10-31,IT,N
+G-0007,Slide AI,publisher-20.example,Y,calendar.read;email,user,1,2025-08-08,2026-10-31,Sales Ops,Y
+G-0008,SignFlow,publisher-03.example,Y,calendar.read;files.read_all;mail.read_all;profile,user,95,2025-10-07,2025-12-02,Finance,Y
+G-0009,RouteOptimizer,publisher-17.example,Y,calendar.read;crm.read;profile,admin,1,2025-07-04,2026-10-03,,N
+G-0010,Slide AI,publisher-20.example,N,calendar.read;files.read_selected,user,272,2023-08-08,2026-10-15,IT,N
+G-0011,ChatAssist Pro,publisher-01.example,Y,calendar.read;files.read_selected,admin,158,2024-08-11,2026-10-18,,Y
+G-0012,TimeTrackr,publisher-13.example,N,email;files.read_selected,user,1,2024-01-18,2026-10-02,Sales Ops,Y
+G-0013,Slide AI,publisher-20.example,N,calendar.read;email,admin,1,2025-04-04,2026-10-05,Marketing,Y
+G-0014,Slide AI,publisher-20.example,N,calendar.read;files.read_selected;mail.read_all,user,261,2024-02-21,2026-10-10,Finance,Y
+G-0015,ExpenseSnap,publisher-05.example,Y,calendar.read;profile,admin,1,2026-01-16,2026-10-31,IT,Y
+G-0016,Slide AI,publisher-20.example,N,email;files.read_selected,user,1,2024-11-14,2026-10-31,Warehouse Ops,Y
+G-0017,CRM Connector,publisher-11.example,N,calendar.read;files.read_selected,admin,1,2025-11-17,2026-10-28,IT,N
+G-0018,DataPipe,publisher-15.example,Y,calendar.read;email;mail.read_all,admin,1,2026-01-29,2026-10-31,IT,Y
+G-0019,SignFlow,publisher-03.example,Y,calendar.read;crm.full;profile,admin,1,2023-09-17,2026-10-03,Sales Ops,N
+G-0020,DataPipe,publisher-15.example,Y,calendar.read;files.read_selected;profile,admin,1,2023-06-10,2026-06-05,,Y
+G-0021,RouteOptimizer,publisher-17.example,Y,crm.read;email;files.read_selected,user,1,2025-11-11,2026-10-26,,N
+G-0022,ExpenseSnap,publisher-05.example,Y,files.read_selected;files.write_all;profile,user,119,2025-05-07,2026-10-16,IT,N
+G-0023,AI Writer Hub,publisher-14.example,Y,calendar.read;profile,user,1,2023-04-30,2026-10-26,,Y
+G-0024,SurveyHive,publisher-08.example,Y,email;files.read_selected,admin,36,2025-07-22,2026-10-31,Marketing,N
+G-0025,LeadSync,publisher-04.example,N,calendar.read;crm.read;files.write_all;profile,admin,14,2024-08-01,2026-10-15,Finance,N
+G-0026,DataPipe,publisher-15.example,Y,files.read_selected;files.write_all;profile,admin,1,2026-05-08,2026-10-16,Sales Ops,N
+G-0027,MeetingMind,publisher-02.example,N,calendar.read;crm.full;crm.read;files.read_selected,admin,1,2025-03-05,2026-10-28,Marketing,N
+G-0028,Slide AI,publisher-20.example,Y,email;files.read_selected,user,1,2026-06-20,2026-10-31,Warehouse Ops,Y
+G-0029,AI Writer Hub,publisher-14.example,Y,calendar.read;files.read_selected;profile,user,272,2024-01-04,2026-10-02,,N
+G-0030,SurveyHive,publisher-08.example,N,files.read_selected;profile,admin,1,2023-12-22,2026-10-30,Sales Ops,N
+G-0031,Invoice Scanner,publisher-16.example,N,email;mail.read_all;profile,admin,1,2026-06-11,2026-10-17,,N
+G-0032,SignFlow,publisher-03.example,Y,calendar.read;directory.read_all;files.read_selected,user,1,2024-07-05,2026-10-26,IT,N
+G-0033,Slide AI,publisher-20.example,Y,calendar.read;crm.full;profile,user,1,2026-05-22,2026-10-20,,Y
+G-0034,RouteOptimizer,publisher-17.example,Y,email;profile,admin,1,2026-02-24,2026-10-31,Warehouse Ops,Y
+G-0035,SignFlow,publisher-03.example,Y,email;profile,admin,1,2025-03-01,2025-04-28,Warehouse Ops,Y
+G-0036,Invoice Scanner,publisher-16.example,Y,calendar.read;email,user,178,2024-04-21,2026-10-19,Sales Ops,Y
+G-0037,FileBridge,publisher-09.example,N,calendar.read;crm.full;email;mail.read_all,admin,1,2025-11-14,2026-10-17,Sales Ops,Y
+G-0038,ExpenseSnap,publisher-05.example,Y,calendar.read;files.read_selected,admin,155,2023-01-20,2026-10-12,,Y
+G-0039,FileBridge,publisher-09.example,N,calendar.read;email,admin,1,2024-11-11,2026-10-31,IT,Y
+G-0040,CalendarBot,publisher-07.example,Y,calendar.read;crm.full;crm.read;email;files.write_all,admin,1,2023-04-08,2026-10-15,,Y
+G-0041,Slide AI,publisher-20.example,Y,calendar.read;email;profile,admin,1,2024-08-13,2026-10-10,,N
+G-0042,ExpenseSnap,publisher-05.example,Y,calendar.read;profile,admin,1,2023-01-25,2026-10-31,,Y
+G-0043,CRM Connector,publisher-11.example,Y,calendar.read;files.read_all;files.read_selected;mail.send;profile,admin,1,2023-01-20,2026-10-21,,Y
+G-0044,LeadSync,publisher-04.example,N,calendar.read;profile,user,1,2023-11-03,2026-10-03,Finance,Y
+G-0045,ChatAssist Pro,publisher-01.example,Y,calendar.read;files.read_selected;mail.send;profile,user,1,2024-03-16,2026-10-18,Marketing,N
+G-0046,MailMerge Max,publisher-10.example,N,calendar.read;files.read_selected,user,1,2025-09-17,2026-10-26,,Y
+G-0047,HelpDesk Link,publisher-18.example,Y,calendar.read;email,admin,1,2023-04-10,2026-10-09,IT,Y
+G-0048,SurveyHive,publisher-08.example,Y,email;mail.send;profile,admin,162,2023-10-26,2026-10-25,Finance,N
+G-0049,ExpenseSnap,publisher-05.example,N,calendar.read;directory.read_all;email;files.read_selected,admin,138,2024-07-11,2026-10-09,IT,N
+G-0050,FileBridge,publisher-09.example,Y,calendar.read;email;files.read_all;files.read_selected,admin,1,2023-10-31,2026-10-22,Sales Ops,N
+G-0051,TimeTrackr,publisher-13.example,Y,calendar.read;files.read_selected,user,1,2025-08-01,2026-10-05,Marketing,Y
+G-0052,Invoice Scanner,publisher-16.example,Y,email;files.read_selected;offline_access,user,280,2024-02-27,2026-10-31,Finance,Y
+G-0053,LeadSync,publisher-04.example,Y,calendar.read;files.read_selected;files.write_all;mail.send,admin,1,2024-12-08,2026-10-11,Finance,N
+G-0054,ExpenseSnap,publisher-05.example,Y,calendar.read;crm.full;directory.read_all;email;files.read_selected,user,193,2024-11-27,2026-10-31,Warehouse Ops,Y
+G-0055,TimeTrackr,publisher-13.example,Y,calendar.read;crm.full;files.read_selected,admin,1,2025-05-20,2026-10-31,IT,Y
+G-0056,MeetingMind,publisher-02.example,Y,calendar.read;email,admin,127,2023-04-09,2026-10-12,Marketing,Y
+G-0057,Invoice Scanner,publisher-16.example,N,calendar.read;profile,admin,181,2024-09-09,2024-11-10,Marketing,N
+G-0058,ProjectPulse,publisher-12.example,Y,calendar.read;files.read_all;files.read_selected,user,1,2026-04-16,2026-10-11,Marketing,Y
+G-0059,LeadSync,publisher-04.example,Y,email;profile,admin,1,2025-04-04,2026-10-24,,N
+G-0060,LeadSync,publisher-04.example,Y,crm.read;email;profile,admin,163,2025-04-13,2026-03-27,Sales Ops,N
+G-0061,CalendarBot,publisher-07.example,Y,email;profile,admin,1,2025-12-10,2026-10-13,,N
+G-0062,DataPipe,publisher-15.example,Y,email;files.read_selected,user,1,2025-04-11,2026-10-21,Finance,Y
+G-0063,DocuShare Plus,publisher-06.example,N,crm.read;files.read_selected;profile,admin,9,2025-11-18,2026-10-31,,Y
+G-0064,Invoice Scanner,publisher-16.example,Y,email;files.read_selected,user,1,2025-11-15,2026-10-29,Sales Ops,Y
+G-0065,SignFlow,publisher-03.example,Y,files.read_selected;profile,admin,1,2025-02-07,2025-04-11,Marketing,Y
+G-0066,SurveyHive,publisher-08.example,Y,calendar.read;directory.read_all;email;profile,admin,138,2025-11-29,2026-10-05,Marketing,N
+G-0067,SurveyHive,publisher-08.example,Y,calendar.read;crm.full;email;files.read_selected;mail.send,user,1,2025-08-28,2026-10-24,Finance,Y
+G-0068,AI Writer Hub,publisher-14.example,Y,email;files.read_selected;offline_access,admin,291,2024-08-09,2026-10-27,Sales Ops,Y
+G-0069,ChatAssist Pro,publisher-01.example,Y,email;profile,admin,53,2026-02-14,2026-10-18,Warehouse Ops,N
+G-0070,HelpDesk Link,publisher-18.example,Y,email;files.read_selected;mail.read_all,admin,1,2024-11-13,2026-10-21,Warehouse Ops,Y
+G-0071,ChatAssist Pro,publisher-01.example,Y,calendar.read;email;files.read_selected,admin,39,2025-08-31,2026-10-01,,N
+G-0072,FileBridge,publisher-09.example,Y,files.read_selected;profile,admin,1,2023-10-26,2026-10-30,,N
+G-0073,ExpenseSnap,publisher-05.example,Y,email;files.read_selected,admin,1,2023-12-30,2026-10-28,,N
+G-0074,RouteOptimizer,publisher-17.example,Y,calendar.read;crm.full;files.read_selected;profile,admin,1,2025-10-26,2026-10-03,,Y
+G-0075,TimeTrackr,publisher-13.example,Y,crm.full;email;mail.read_all;profile,admin,1,2026-03-01,2026-10-07,Finance,N
+G-0076,TimeTrackr,publisher-13.example,Y,email;files.read_all;files.write_all;profile,user,1,2024-05-11,2026-10-31,Warehouse Ops,N
+G-0077,SignFlow,publisher-03.example,Y,files.read_selected;profile,admin,111,2023-11-30,2025-05-25,Marketing,Y
+G-0078,ProjectPulse,publisher-12.example,Y,email;files.read_selected,admin,1,2025-07-09,2026-10-01,IT,N
+G-0079,ChatAssist Pro,publisher-01.example,Y,calendar.read;profile,user,1,2024-12-25,2026-07-13,,Y
+G-0080,RouteOptimizer,publisher-17.example,N,calendar.read;email,user,1,2025-11-12,2026-10-31,IT,N
+G-0081,CRM Connector,publisher-11.example,N,email;files.read_selected;offline_access,admin,1,2025-07-10,2026-03-19,Warehouse Ops,N
+G-0082,CRM Connector,publisher-11.example,Y,calendar.read;email,user,146,2023-11-18,2026-10-10,Marketing,N
+G-0083,Backup Cloud,publisher-19.example,Y,calendar.read;email;files.read_selected;profile,admin,167,2025-07-21,2026-10-03,Finance,N
+G-0084,SignFlow,publisher-03.example,N,calendar.read;email,admin,1,2026-06-05,2026-10-05,IT,N
+G-0085,ExpenseSnap,publisher-05.example,Y,calendar.read;crm.full;files.read_all;files.read_selected;offline_access,user,1,2025-10-09,2026-10-29,Warehouse Ops,N
+G-0086,DataPipe,publisher-15.example,Y,email;mail.read_all;profile,admin,1,2024-06-10,2026-10-09,Finance,N
+G-0087,RouteOptimizer,publisher-17.example,Y,calendar.read;crm.full;email;files.write_all;profile,admin,164,2023-01-03,2026-10-29,Sales Ops,Y
+G-0088,Backup Cloud,publisher-19.example,N,calendar.read;crm.full;files.read_selected;mail.read_all;mail.send,admin,1,2023-03-29,2026-10-18,Finance,Y
+G-0089,TimeTrackr,publisher-13.example,Y,files.read_selected;profile,user,1,2023-12-16,2026-03-09,Sales Ops,Y
+G-0090,ProjectPulse,publisher-12.example,Y,calendar.read;crm.full;files.read_selected;mail.read_all,admin,274,2023-05-27,2026-10-31,IT,N
+G-0091,RouteOptimizer,publisher-17.example,Y,calendar.read;files.read_all;files.read_selected,admin,288,2025-04-02,2026-10-21,Finance,Y
+G-0092,ChatAssist Pro,publisher-01.example,Y,calendar.read;files.read_selected,admin,1,2025-03-19,2026-10-24,Sales Ops,N
+G-0093,AI Writer Hub,publisher-14.example,N,calendar.read;crm.full;files.read_selected,user,111,2025-03-18,2026-10-31,Finance,Y
+G-0094,HelpDesk Link,publisher-18.example,Y,calendar.read;profile,admin,1,2023-11-23,2026-10-29,Finance,N
+G-0095,SignFlow,publisher-03.example,Y,calendar.read;profile,admin,1,2026-01-27,2026-10-09,Sales Ops,Y
+G-0096,TimeTrackr,publisher-13.example,Y,calendar.read;files.read_selected,admin,1,2025-05-11,2026-10-25,Sales Ops,Y
+G-0097,Invoice Scanner,publisher-16.example,Y,email;files.read_all;files.read_selected;mail.send,user,1,2025-10-18,2026-10-14,Finance,Y
+G-0098,ProjectPulse,publisher-12.example,N,calendar.read;files.read_selected,user,1,2025-08-12,2026-10-29,Sales Ops,N
+G-0099,TimeTrackr,publisher-13.example,N,email;profile,user,1,2024-04-13,2025-02-05,Sales Ops,N
+G-0100,SurveyHive,publisher-08.example,Y,calendar.read;email,admin,1,2023-04-16,2026-10-17,,Y
+G-0101,AI Writer Hub,publisher-14.example,Y,calendar.read;email;mail.read_all,user,1,2023-06-09,2026-10-03,IT,N
+G-0102,LeadSync,publisher-04.example,N,crm.read;email;files.read_all;files.read_selected;mail.send,admin,106,2025-05-29,2026-10-31,Sales Ops,Y
+G-0103,MeetingMind,publisher-02.example,N,calendar.read;email,admin,1,2024-05-28,2026-10-07,Sales Ops,Y
+G-0104,DataPipe,publisher-15.example,Y,calendar.read;crm.read;files.read_selected;profile,admin,1,2026-06-02,2026-10-31,,Y
+G-0105,Backup Cloud,publisher-19.example,Y,calendar.read;crm.read;email,admin,1,2023-12-26,2026-10-31,Sales Ops,Y
+G-0106,MailMerge Max,publisher-10.example,Y,email;files.read_selected,admin,61,2025-04-26,2026-10-27,Sales Ops,Y
+G-0107,TimeTrackr,publisher-13.example,Y,calendar.read;directory.read_all;email;files.read_selected,user,1,2025-09-02,2026-10-13,Finance,Y
+G-0108,TimeTrackr,publisher-13.example,Y,email;files.read_selected,admin,1,2024-12-05,2026-10-23,,N
+G-0109,DataPipe,publisher-15.example,Y,email;files.read_selected;files.write_all;mail.send;profile,admin,145,2025-07-27,2026-10-02,IT,N
+G-0110,SignFlow,publisher-03.example,N,calendar.read;crm.full;mail.read_all;profile,admin,1,2026-05-11,2026-10-31,Warehouse Ops,Y
+G-0111,ProjectPulse,publisher-12.example,Y,calendar.read;profile,admin,1,2025-05-11,2026-10-24,IT,N
+G-0112,ExpenseSnap,publisher-05.example,N,calendar.read;files.read_all;files.read_selected;mail.send,user,57,2024-06-15,2024-11-03,Sales Ops,N
+G-0113,MeetingMind,publisher-02.example,Y,calendar.read;email,admin,1,2025-03-29,2026-10-15,,N
+G-0114,FileBridge,publisher-09.example,N,email;profile,user,1,2024-02-20,2026-10-11,IT,Y
+G-0115,RouteOptimizer,publisher-17.example,Y,email;profile,user,1,2026-02-12,2026-10-31,IT,Y
+G-0116,RouteOptimizer,publisher-17.example,N,calendar.read;email,admin,1,2023-10-03,2026-10-17,Marketing,Y
+G-0117,DataPipe,publisher-15.example,N,email;profile,user,1,2025-02-03,2026-02-01,Finance,Y
+G-0118,RouteOptimizer,publisher-17.example,Y,calendar.read;crm.full;profile,admin,1,2026-02-13,2026-10-07,IT,Y
+G-0119,LeadSync,publisher-04.example,Y,calendar.read;files.read_selected,admin,1,2024-02-16,2025-06-06,IT,N
+G-0120,FileBridge,publisher-09.example,Y,calendar.read;profile,admin,124,2024-12-03,2026-10-03,Marketing,N
+G-0121,FileBridge,publisher-09.example,Y,calendar.read;files.read_selected;mail.send,admin,1,2023-04-16,2026-05-23,,Y
+G-0122,HelpDesk Link,publisher-18.example,Y,email;files.read_selected,admin,1,2025-01-14,2026-10-13,IT,N
+G-0123,ExpenseSnap,publisher-05.example,Y,files.read_selected;profile,admin,61,2024-11-01,2026-10-13,IT,Y
+G-0124,TimeTrackr,publisher-13.example,Y,email;files.read_selected;offline_access,admin,1,2024-07-21,2026-10-11,Warehouse Ops,Y
+G-0125,SignFlow,publisher-03.example,Y,email;files.read_selected,user,280,2023-08-31,2026-10-27,,Y
+G-0126,CalendarBot,publisher-07.example,Y,email;profile,admin,105,2023-05-17,2026-10-26,Sales Ops,Y
+G-0127,MeetingMind,publisher-02.example,Y,calendar.read;email;files.write_all;profile,admin,1,2023-01-11,2025-03-19,IT,Y
+G-0128,DocuShare Plus,publisher-06.example,N,crm.read;email;files.read_selected;profile,admin,51,2023-03-13,2026-09-15,,Y
+G-0129,ExpenseSnap,publisher-05.example,Y,calendar.read;mail.read_all;profile,user,1,2023-08-09,2024-04-11,,Y
+G-0130,RouteOptimizer,publisher-17.example,Y,email;files.read_selected,admin,1,2025-09-10,2026-10-31,Marketing,Y
+G-0131,Slide AI,publisher-20.example,Y,email;files.read_selected;files.write_all,user,1,2024-12-14,2026-10-31,,Y
+G-0132,TimeTrackr,publisher-13.example,Y,calendar.read;email,admin,262,2023-08-14,2026-10-24,Marketing,N
+G-0133,RouteOptimizer,publisher-17.example,Y,calendar.read;files.read_selected,admin,1,2026-07-02,2026-10-31,Marketing,Y
+G-0134,DataPipe,publisher-15.example,Y,calendar.read;crm.full;files.read_all;files.read_selected;profile,user,1,2025-05-17,2026-10-13,Marketing,N
+G-0135,Slide AI,publisher-20.example,Y,email;profile,user,214,2023-12-01,2025-05-30,Sales Ops,Y
+G-0136,ProjectPulse,publisher-12.example,Y,files.read_selected;profile,user,219,2024-05-02,2026-10-31,Marketing,Y
+G-0137,MailMerge Max,publisher-10.example,N,email;profile,admin,152,2023-06-25,2023-06-30,Finance,Y
+G-0138,Invoice Scanner,publisher-16.example,Y,calendar.read;profile,admin,52,2024-09-11,2026-10-23,IT,N
+G-0139,FileBridge,publisher-09.example,N,calendar.read;files.read_selected,admin,1,2023-11-30,2026-05-24,,N
+G-0140,LeadSync,publisher-04.example,Y,calendar.read;files.write_all;profile,admin,1,2024-06-23,2026-10-26,,Y
+G-0141,LeadSync,publisher-04.example,Y,crm.full;email;files.read_selected,admin,1,2025-10-08,2026-10-31,,Y
+G-0142,MailMerge Max,publisher-10.example,Y,calendar.read;files.read_selected;files.write_all;offline_access,admin,1,2026-05-22,2026-10-20,IT,Y
+G-0143,DocuShare Plus,publisher-06.example,Y,email;files.read_selected,admin,1,2025-02-02,2026-10-25,Marketing,N
+G-0144,AI Writer Hub,publisher-14.example,Y,email;files.read_selected,admin,1,2025-01-12,2026-09-24,Finance,Y
+G-0145,DocuShare Plus,publisher-06.example,Y,email;files.read_selected,user,1,2024-05-24,2026-10-02,Sales Ops,Y
+G-0146,HelpDesk Link,publisher-18.example,N,email;profile,user,1,2025-12-26,2026-10-31,Sales Ops,Y
+G-0147,SignFlow,publisher-03.example,N,crm.read;directory.read_all;email;files.read_selected;profile,admin,1,2023-02-25,2026-10-31,Warehouse Ops,N
+G-0148,SignFlow,publisher-03.example,Y,email;files.read_selected,user,1,2024-10-04,2026-10-12,Marketing,Y
+G-0149,TimeTrackr,publisher-13.example,Y,calendar.read;email;files.read_all,user,47,2026-07-20,2026-10-18,IT,N
+G-0150,MailMerge Max,publisher-10.example,Y,email;files.read_all;files.read_selected,admin,1,2023-04-08,2026-06-16,,N
+G-0151,Invoice Scanner,publisher-16.example,Y,email;profile,admin,1,2025-01-02,2025-04-11,Sales Ops,N
+G-0152,SurveyHive,publisher-08.example,N,calendar.read;email;profile,admin,1,2025-04-29,2026-10-31,Finance,N
+G-0153,DocuShare Plus,publisher-06.example,Y,calendar.read;files.read_all;files.read_selected;files.write_all,admin,1,2025-10-20,2026-10-16,,N
+G-0154,FileBridge,publisher-09.example,Y,email;files.read_selected;mail.read_all,admin,1,2023-01-30,2026-10-24,,Y
+G-0155,CalendarBot,publisher-07.example,Y,email;files.read_selected,admin,1,2024-10-21,2026-10-21,Finance,N
+G-0156,Slide AI,publisher-20.example,Y,calendar.read;mail.send;profile,admin,77,2023-11-28,2026-10-17,,N
+G-0157,AI Writer Hub,publisher-14.example,N,email;files.read_selected,admin,1,2023-02-25,2024-07-18,Finance,N
+G-0158,SignFlow,publisher-03.example,Y,crm.full;email;files.read_selected,admin,1,2024-11-27,2026-10-25,IT,Y
+G-0159,ProjectPulse,publisher-12.example,Y,email;files.read_selected,admin,152,2026-04-12,2026-10-31,Finance,Y
+G-0160,ProjectPulse,publisher-12.example,Y,calendar.read;profile,admin,11,2025-06-01,2025-07-17,Finance,N
+G-0161,ProjectPulse,publisher-12.example,Y,crm.read;email;files.read_selected;profile,admin,1,2026-06-13,2026-10-13,Warehouse Ops,N
+G-0162,MailMerge Max,publisher-10.example,Y,calendar.read;crm.read;files.read_selected;mail.send,admin,19,2025-12-12,2026-10-17,Marketing,N
+G-0163,AI Writer Hub,publisher-14.example,N,calendar.read;directory.read_all;files.read_all;files.read_selected,admin,1,2025-05-22,2026-10-23,Warehouse Ops,N
+G-0164,SignFlow,publisher-03.example,Y,files.read_selected;profile,admin,1,2026-03-22,2026-10-31,Warehouse Ops,Y
+G-0165,DataPipe,publisher-15.example,Y,calendar.read;crm.full;directory.read_all;files.read_selected,admin,78,2026-07-18,2026-10-31,Finance,Y
+G-0166,DataPipe,publisher-15.example,Y,calendar.read;profile,admin,298,2023-01-12,2025-07-03,Warehouse Ops,Y
+G-0167,Invoice Scanner,publisher-16.example,Y,directory.read_all;files.read_selected;files.write_all;offline_access;profile,user,1,2024-07-14,2026-10-19,IT,N
+G-0168,ExpenseSnap,publisher-05.example,Y,calendar.read;files.read_selected,admin,1,2026-02-23,2026-10-31,Sales Ops,N
+G-0169,DocuShare Plus,publisher-06.example,Y,email;files.read_all;files.read_selected;mail.send,user,1,2023-05-25,2026-10-05,Sales Ops,Y
+G-0170,HelpDesk Link,publisher-18.example,N,calendar.read;email;profile,user,1,2026-06-10,2026-10-01,,Y
+G-0171,MailMerge Max,publisher-10.example,Y,calendar.read;email;files.read_all;files.read_selected,admin,1,2024-09-22,2026-10-30,IT,Y
+G-0172,TimeTrackr,publisher-13.example,Y,calendar.read;files.read_all;mail.read_all;profile,user,182,2026-03-28,2026-10-06,,N
+G-0173,LeadSync,publisher-04.example,Y,crm.full;email;files.read_selected;mail.send;profile,admin,1,2023-02-07,2026-10-07,Warehouse Ops,N
+G-0174,FileBridge,publisher-09.example,N,calendar.read;files.read_all;files.read_selected;mail.read_all,user,206,2024-11-04,2026-10-11,Sales Ops,Y
+G-0175,CalendarBot,publisher-07.example,Y,email;files.read_all;files.read_selected;profile,admin,31,2025-08-10,2026-10-06,IT,N
+G-0176,Slide AI,publisher-20.example,N,crm.full;email;mail.send;profile,admin,1,2023-10-01,2026-10-31,Warehouse Ops,Y
+G-0177,Slide AI,publisher-20.example,N,email;files.read_selected,admin,1,2025-04-13,2026-10-13,Warehouse Ops,Y
+G-0178,DataPipe,publisher-15.example,N,email;files.read_selected;files.write_all,admin,79,2024-06-27,2026-10-20,Marketing,N
+G-0179,SignFlow,publisher-03.example,Y,email;files.read_selected,admin,148,2026-05-03,2026-10-02,Finance,Y
+G-0180,LeadSync,publisher-04.example,Y,files.read_selected;profile,user,1,2025-08-03,2026-10-19,Marketing,N
+G-0181,ChatAssist Pro,publisher-01.example,Y,email;mail.read_all;profile,user,1,2025-11-20,2026-10-05,,N
+G-0182,SurveyHive,publisher-08.example,Y,email;files.read_selected,user,62,2025-10-16,2026-10-02,IT,N
+G-0183,AI Writer Hub,publisher-14.example,Y,email;files.read_selected,admin,1,2025-04-27,2026-03-01,,Y
+G-0184,ExpenseSnap,publisher-05.example,N,email;profile,admin,198,2023-06-01,2026-10-18,Marketing,N
+G-0185,SignFlow,publisher-03.example,Y,calendar.read;files.read_selected,admin,1,2026-01-13,2026-10-08,Marketing,Y
+G-0186,Invoice Scanner,publisher-16.example,Y,calendar.read;files.read_selected,admin,181,2025-10-13,2026-01-24,Finance,Y
+G-0187,DocuShare Plus,publisher-06.example,Y,calendar.read;files.read_selected,admin,286,2026-03-26,2026-10-31,Marketing,N
+G-0188,ExpenseSnap,publisher-05.example,Y,email;files.read_selected,admin,33,2025-03-12,2026-10-20,Marketing,N
+G-0189,ChatAssist Pro,publisher-01.example,Y,calendar.read;email;files.read_selected,admin,222,2026-03-06,2026-10-31,,Y
+G-0190,SignFlow,publisher-03.example,Y,crm.read;files.read_all;files.read_selected;profile,user,1,2024-01-16,2026-10-01,Finance,Y
+G-0191,FileBridge,publisher-09.example,Y,calendar.read;files.read_selected,admin,1,2024-05-18,2026-10-20,Marketing,N
+G-0192,TimeTrackr,publisher-13.example,Y,calendar.read;crm.read;email;files.read_selected,user,1,2026-06-03,2026-10-31,Marketing,N
+G-0193,DataPipe,publisher-15.example,N,email;files.read_all;files.read_selected,user,1,2025-11-24,2026-10-21,,N
+G-0194,DocuShare Plus,publisher-06.example,Y,crm.full;files.read_selected;profile,admin,1,2026-01-28,2026-10-12,IT,N
+G-0195,DataPipe,publisher-15.example,Y,files.read_selected;profile,admin,134,2024-01-02,2026-10-16,,Y
+G-0196,TimeTrackr,publisher-13.example,Y,calendar.read;email;files.write_all;mail.read_all;profile,user,1,2025-01-02,2026-10-31,,N
+G-0197,CRM Connector,publisher-11.example,Y,email;profile,user,1,2023-09-04,2026-09-28,Finance,Y
+G-0198,TimeTrackr,publisher-13.example,N,calendar.read;profile,admin,1,2023-02-17,2026-10-03,Warehouse Ops,Y
+G-0199,DataPipe,publisher-15.example,N,directory.read_all;email;files.read_selected,admin,1,2026-07-20,2026-10-14,Marketing,Y
+G-0200,ChatAssist Pro,publisher-01.example,Y,calendar.read;directory.read_all;profile,admin,1,2025-08-01,2026-10-22,Warehouse Ops,Y
+G-0201,Invoice Scanner,publisher-16.example,Y,directory.read_all;email;files.read_selected,user,1,2024-06-24,2026-10-07,,Y
+G-0202,CRM Connector,publisher-11.example,Y,crm.read;email;profile,admin,1,2023-07-07,2026-10-14,Marketing,Y
+G-0203,Slide AI,publisher-20.example,Y,calendar.read;files.read_selected,user,130,2025-09-11,2026-10-31,,Y
+G-0204,MeetingMind,publisher-02.example,Y,email;files.read_all;files.write_all;profile,admin,172,2024-02-11,2026-10-11,Marketing,Y
+G-0205,DataPipe,publisher-15.example,Y,calendar.read;offline_access;profile,admin,1,2024-09-03,2026-10-08,,Y
+G-0206,DocuShare Plus,publisher-06.example,N,calendar.read;email;files.read_selected,user,1,2023-01-23,2026-10-31,Finance,N
+G-0207,RouteOptimizer,publisher-17.example,Y,calendar.read;files.read_selected;profile,admin,1,2024-01-15,2026-10-31,Sales Ops,Y
+G-0208,HelpDesk Link,publisher-18.example,N,calendar.read;files.read_selected,admin,1,2024-07-02,2026-10-13,Marketing,Y
+G-0209,Slide AI,publisher-20.example,Y,email;files.read_all;files.read_selected;profile,user,1,2025-10-14,2026-10-31,Sales Ops,Y
+G-0210,AI Writer Hub,publisher-14.example,N,files.read_selected;profile,admin,1,2025-02-27,2026-10-31,Marketing,N
+G-0211,SurveyHive,publisher-08.example,N,email;profile,admin,1,2025-07-11,2026-10-31,Finance,Y
+G-0212,FileBridge,publisher-09.example,N,directory.read_all;email;profile,user,1,2023-02-12,2026-10-06,,N
+G-0213,AI Writer Hub,publisher-14.example,Y,email;profile,user,1,2025-02-28,2026-10-31,IT,Y
+G-0214,ProjectPulse,publisher-12.example,Y,calendar.read;email,admin,56,2024-01-17,2026-10-10,Sales Ops,Y
+G-0215,DocuShare Plus,publisher-06.example,N,calendar.read;email;files.write_all;profile,admin,1,2023-07-15,2024-12-15,IT,Y
+G-0216,HelpDesk Link,publisher-18.example,N,calendar.read;files.read_all;mail.read_all;mail.send;profile,admin,1,2024-06-24,2026-10-07,Finance,N
+G-0217,AI Writer Hub,publisher-14.example,Y,calendar.read;files.read_selected,user,1,2025-01-01,2026-10-31,Finance,Y
+G-0218,MailMerge Max,publisher-10.example,N,directory.read_all;email;files.read_all;files.read_selected;profile,user,1,2023-10-10,2026-10-16,Warehouse Ops,N
+G-0219,Slide AI,publisher-20.example,N,calendar.read;files.read_selected,admin,1,2023-01-10,2026-10-05,Finance,Y
+G-0220,CalendarBot,publisher-07.example,Y,crm.read;email;profile,user,1,2025-03-06,2026-10-12,,N
+G-0221,HelpDesk Link,publisher-18.example,Y,calendar.read;files.read_selected;profile,admin,1,2024-05-04,2026-10-31,Marketing,N
+G-0222,DataPipe,publisher-15.example,Y,calendar.read;files.read_selected;profile,user,1,2024-06-25,2026-10-20,IT,Y
+G-0223,CalendarBot,publisher-07.example,Y,calendar.read;crm.read;files.read_selected,admin,19,2023-01-26,2026-10-13,Finance,Y
+G-0224,FileBridge,publisher-09.example,Y,calendar.read;email;files.read_all;files.write_all;offline_access,admin,1,2026-03-14,2026-10-19,Finance,N
+G-0225,CalendarBot,publisher-07.example,Y,calendar.read;files.read_selected,user,1,2026-04-20,2026-10-22,Finance,N
+G-0226,HelpDesk Link,publisher-18.example,N,calendar.read;files.read_selected,admin,1,2024-07-07,2026-10-15,,Y
+G-0227,FileBridge,publisher-09.example,Y,crm.full;email;profile,admin,37,2023-04-25,2026-10-03,Marketing,N
+G-0228,CalendarBot,publisher-07.example,Y,files.read_selected;files.write_all;profile,admin,1,2024-05-15,2026-10-11,,Y
+G-0229,ExpenseSnap,publisher-05.example,Y,calendar.read;files.read_selected;mail.read_all,admin,1,2024-07-03,2026-10-31,,Y
+G-0230,TimeTrackr,publisher-13.example,Y,email;files.read_selected;profile,user,1,2026-04-18,2026-10-31,Marketing,N
+G-0231,Backup Cloud,publisher-19.example,Y,calendar.read;crm.full;directory.read_all;files.read_selected;profile,admin,1,2023-11-26,2026-10-19,Finance,N
+G-0232,ChatAssist Pro,publisher-01.example,N,calendar.read;files.read_selected,user,216,2023-07-25,2026-10-04,Sales Ops,N
+G-0233,TimeTrackr,publisher-13.example,Y,calendar.read;files.read_selected;files.write_all;offline_access,admin,1,2023-09-28,2026-10-23,IT,Y
+G-0234,Slide AI,publisher-20.example,N,files.read_selected;mail.read_all;mail.send;offline_access;profile,admin,1,2024-11-19,2026-10-18,Finance,Y
+G-0235,Backup Cloud,publisher-19.example,Y,email;mail.read_all;mail.send;profile,user,1,2024-12-08,2026-10-31,Marketing,N
+G-0236,ProjectPulse,publisher-12.example,N,calendar.read;crm.read;files.read_selected,admin,34,2023-01-13,2025-09-09,Warehouse Ops,Y
+G-0237,ProjectPulse,publisher-12.example,N,calendar.read;offline_access;profile,admin,1,2024-06-20,2026-10-03,,N
+G-0238,Invoice Scanner,publisher-16.example,N,calendar.read;email;files.read_selected,admin,1,2025-11-29,2026-10-23,,N
+G-0239,Invoice Scanner,publisher-16.example,Y,crm.read;files.read_all;files.read_selected;profile,admin,1,2025-08-06,2026-10-29,,Y
+G-0240,Invoice Scanner,publisher-16.example,Y,crm.read;directory.read_all;email;profile,user,1,2024-03-22,2026-10-05,Marketing,Y
+G-0241,ChatAssist Pro,publisher-01.example,N,email;files.read_selected,admin,1,2024-09-24,2026-10-09,Sales Ops,N
+G-0242,ProjectPulse,publisher-12.example,Y,calendar.read;crm.full;profile,user,1,2025-05-03,2026-10-04,,Y
+G-0243,CalendarBot,publisher-07.example,Y,calendar.read;offline_access;profile,admin,1,2023-01-25,2026-10-13,Finance,Y
+G-0244,SignFlow,publisher-03.example,Y,calendar.read;directory.read_all;files.read_selected;files.write_all;mail.read_all,admin,1,2023-02-13,2023-02-19,Warehouse Ops,N
+G-0245,HelpDesk Link,publisher-18.example,Y,files.read_selected;profile,user,1,2025-05-05,2026-10-26,IT,N
+G-0246,CRM Connector,publisher-11.example,Y,crm.full;email;profile,user,213,2023-06-25,2024-06-26,Sales Ops,Y
+G-0247,MeetingMind,publisher-02.example,Y,calendar.read;email;files.read_selected;files.write_all,admin,1,2024-03-27,2026-06-05,Sales Ops,N
+G-0248,Slide AI,publisher-20.example,N,calendar.read;email;mail.read_all;offline_access,admin,179,2024-12-26,2026-10-08,,N
+G-0249,Slide AI,publisher-20.example,Y,crm.full;directory.read_all;email;files.write_all;profile,admin,256,2024-11-13,2026-10-15,,Y
+G-0250,TimeTrackr,publisher-13.example,N,calendar.read;files.read_selected,admin,1,2023-09-02,2025-06-23,Warehouse Ops,N
+G-0251,ExpenseSnap,publisher-05.example,Y,calendar.read;profile,user,1,2026-07-08,2026-10-31,Marketing,Y
+G-0252,ProjectPulse,publisher-12.example,Y,crm.full;email;files.read_selected;offline_access,user,1,2025-03-07,2026-10-15,Marketing,N
+G-0253,CRM Connector,publisher-11.example,Y,email;files.read_selected;profile,user,1,2025-08-23,2026-10-31,Marketing,Y
+G-0254,LeadSync,publisher-04.example,Y,calendar.read;crm.full;email,admin,1,2023-01-09,2026-10-07,,Y
+G-0255,HelpDesk Link,publisher-18.example,Y,email;profile,admin,1,2024-07-13,2026-10-31,Marketing,Y
+G-0256,SignFlow,publisher-03.example,Y,calendar.read;mail.read_all;mail.send;profile,user,1,2024-08-18,2026-10-31,Finance,N
+G-0257,Invoice Scanner,publisher-16.example,N,calendar.read;profile,admin,1,2024-07-19,2026-10-25,,N
+G-0258,MailMerge Max,publisher-10.example,Y,calendar.read;crm.full;files.read_selected;offline_access,user,74,2023-07-07,2026-10-04,,N
+G-0259,FileBridge,publisher-09.example,Y,email;profile,admin,1,2023-10-07,2026-10-26,IT,N
+G-0260,SurveyHive,publisher-08.example,N,email;profile,admin,1,2026-06-18,2026-10-23,,N
+G-0261,Invoice Scanner,publisher-16.example,Y,calendar.read;profile,user,1,2024-06-08,2026-10-31,,Y
+G-0262,MailMerge Max,publisher-10.example,Y,calendar.read;crm.full;directory.read_all;files.write_all;profile,user,297,2024-11-13,2026-10-21,Finance,Y
+G-0263,Backup Cloud,publisher-19.example,Y,files.read_selected;profile,admin,1,2025-09-12,2026-10-31,,N
+G-0264,ProjectPulse,publisher-12.example,Y,calendar.read;email;files.read_selected,user,1,2023-01-23,2026-10-14,Warehouse Ops,Y
+G-0265,ExpenseSnap,publisher-05.example,Y,calendar.read;email;files.read_all;mail.send;offline_access,admin,169,2023-10-21,2026-10-19,,Y
+G-0266,RouteOptimizer,publisher-17.example,N,calendar.read;directory.read_all;mail.read_all;profile,admin,1,2026-05-11,2026-10-10,IT,Y
+G-0267,FileBridge,publisher-09.example,Y,email;files.read_selected,admin,1,2025-02-17,2025-12-13,Sales Ops,N
+G-0268,SurveyHive,publisher-08.example,Y,email;files.read_selected;profile,user,1,2025-08-02,2026-06-20,Marketing,Y
+G-0269,FileBridge,publisher-09.example,Y,email;mail.read_all;profile,admin,1,2026-05-19,2026-10-31,Finance,N
+G-0270,Invoice Scanner,publisher-16.example,Y,calendar.read;email;files.read_selected,admin,84,2026-06-10,2026-10-27,Marketing,Y
+G-0271,ExpenseSnap,publisher-05.example,Y,calendar.read;profile,admin,1,2023-08-12,2026-10-06,Sales Ops,Y
+G-0272,Invoice Scanner,publisher-16.example,N,email;files.read_selected;profile,admin,215,2024-07-15,2026-10-11,,Y
+G-0273,FileBridge,publisher-09.example,N,email;files.read_selected;files.write_all;mail.read_all,user,20,2023-01-02,2026-10-15,IT,Y
+G-0274,FileBridge,publisher-09.example,Y,email;files.read_selected;files.write_all,user,1,2023-05-02,2023-06-16,Marketing,Y
+G-0275,ChatAssist Pro,publisher-01.example,Y,calendar.read;mail.send;profile,user,197,2025-12-22,2026-10-16,Marketing,Y
+G-0276,MailMerge Max,publisher-10.example,Y,email;files.read_selected;profile,user,1,2023-03-04,2023-06-12,Warehouse Ops,Y
+G-0277,FileBridge,publisher-09.example,Y,email;profile,admin,1,2026-03-17,2026-10-19,,N
+G-0278,DocuShare Plus,publisher-06.example,Y,files.read_all;files.read_selected;profile,admin,1,2025-03-18,2026-10-04,Sales Ops,N
+G-0279,DocuShare Plus,publisher-06.example,N,calendar.read;profile,user,1,2024-03-20,2026-10-08,Finance,Y
+G-0280,HelpDesk Link,publisher-18.example,Y,files.read_selected;profile,admin,188,2024-06-18,2026-10-06,IT,N
+G-0281,DataPipe,publisher-15.example,Y,calendar.read;email;mail.read_all,admin,1,2023-08-06,2026-10-13,Warehouse Ops,N
+G-0282,ChatAssist Pro,publisher-01.example,Y,calendar.read;email;files.read_selected;offline_access,admin,1,2026-04-06,2026-10-13,,Y
+G-0283,MailMerge Max,publisher-10.example,Y,calendar.read;files.read_selected;offline_access,admin,1,2025-06-04,2026-10-05,Marketing,N
+G-0284,FileBridge,publisher-09.example,Y,directory.read_all;email;mail.send;profile,user,1,2023-12-12,2026-10-12,IT,Y
+G-0285,Slide AI,publisher-20.example,Y,calendar.read;crm.full;email,admin,220,2024-12-26,2026-10-31,Marketing,Y
+G-0286,SurveyHive,publisher-08.example,Y,email;files.read_selected;profile,admin,1,2025-01-09,2026-10-24,Finance,Y
+G-0287,Backup Cloud,publisher-19.example,N,calendar.read;email,user,295,2024-08-09,2025-03-06,Finance,Y
+G-0288,DocuShare Plus,publisher-06.example,N,files.read_selected;profile,admin,61,2025-03-04,2026-10-31,Marketing,N
+G-0289,DocuShare Plus,publisher-06.example,Y,calendar.read;files.read_selected;profile,admin,1,2026-05-22,2026-10-31,,N
+G-0290,FileBridge,publisher-09.example,Y,directory.read_all;files.read_all;files.read_selected;profile,user,171,2026-03-10,2026-10-23,Marketing,N
+G-0291,DocuShare Plus,publisher-06.example,Y,calendar.read;files.read_selected,admin,1,2024-06-21,2026-10-16,Finance,Y
+G-0292,RouteOptimizer,publisher-17.example,Y,calendar.read;crm.read;profile,user,1,2024-01-30,2026-10-12,IT,Y
+G-0293,ChatAssist Pro,publisher-01.example,Y,calendar.read;files.read_selected,admin,1,2026-07-13,2026-10-31,Sales Ops,Y
+G-0294,Invoice Scanner,publisher-16.example,Y,email;files.read_all;profile,admin,1,2025-08-31,2026-10-01,,N
+G-0295,HelpDesk Link,publisher-18.example,Y,calendar.read;profile,admin,1,2024-04-06,2026-10-17,Marketing,Y
+G-0296,HelpDesk Link,publisher-18.example,Y,files.read_selected;profile,admin,1,2024-04-05,2025-01-07,Sales Ops,Y
+G-0297,RouteOptimizer,publisher-17.example,Y,directory.read_all;email;files.read_all;files.read_selected;mail.read_all,user,1,2025-05-07,2026-10-27,Finance,N
+G-0298,MailMerge Max,publisher-10.example,Y,calendar.read;profile,admin,294,2023-06-16,2026-10-12,Marketing,Y
+G-0299,CRM Connector,publisher-11.example,Y,calendar.read;email,admin,1,2024-07-26,2026-10-09,Finance,Y
+G-0300,RouteOptimizer,publisher-17.example,Y,files.read_selected;profile,admin,189,2024-07-07,2026-10-16,Sales Ops,Y
+G-0301,SignFlow,publisher-03.example,Y,calendar.read;files.read_selected,admin,1,2026-04-16,2026-10-11,,Y
+G-0302,CRM Connector,publisher-11.example,Y,calendar.read;email;files.read_all;files.read_selected,user,1,2026-04-19,2026-10-14,,N
+G-0303,RouteOptimizer,publisher-17.example,N,calendar.read;crm.full;email;files.read_all;mail.read_all,admin,1,2023-05-09,2026-10-31,Sales Ops,Y
+G-0304,Backup Cloud,publisher-19.example,Y,calendar.read;email,admin,1,2025-08-25,2026-10-12,Finance,Y
+G-0305,CRM Connector,publisher-11.example,Y,calendar.read;profile,user,1,2023-01-14,2026-10-26,,N
+G-0306,Invoice Scanner,publisher-16.example,Y,calendar.read;email;mail.read_all,admin,1,2025-12-08,2026-10-03,Warehouse Ops,N
+G-0307,CRM Connector,publisher-11.example,Y,calendar.read;email,admin,92,2025-02-04,2026-10-13,,Y
+G-0308,DocuShare Plus,publisher-06.example,Y,calendar.read;crm.full;files.read_selected;mail.read_all;profile,user,1,2023-04-06,2026-10-08,Finance,Y
+G-0309,ChatAssist Pro,publisher-01.example,Y,calendar.read;email,admin,1,2023-04-30,2026-10-26,Finance,Y
+G-0310,TimeTrackr,publisher-13.example,N,calendar.read;email;profile,admin,1,2025-09-20,2026-10-29,Warehouse Ops,Y
+G-0311,ChatAssist Pro,publisher-01.example,N,calendar.read;email;files.read_all,admin,1,2024-01-25,2026-10-30,,Y
+G-0312,MailMerge Max,publisher-10.example,Y,calendar.read;profile,user,1,2024-06-10,2026-10-31,Marketing,N
+G-0313,RouteOptimizer,publisher-17.example,Y,calendar.read;crm.read;files.read_selected;offline_access;profile,admin,1,2024-08-29,2026-10-31,,Y
+G-0314,RouteOptimizer,publisher-17.example,Y,calendar.read;email;files.read_selected;mail.send,admin,41,2023-08-09,2026-10-31,Marketing,N
+G-0315,DataPipe,publisher-15.example,Y,calendar.read;email;files.read_selected;mail.send;offline_access,user,145,2024-03-16,2026-10-24,IT,Y
+G-0316,CRM Connector,publisher-11.example,Y,directory.read_all;files.read_selected;profile,user,1,2024-09-08,2026-10-31,IT,N
+G-0317,Invoice Scanner,publisher-16.example,N,calendar.read;files.read_selected,admin,1,2024-10-24,2026-10-31,Finance,Y
+G-0318,MeetingMind,publisher-02.example,Y,calendar.read;files.read_selected,admin,1,2025-10-21,2026-10-14,IT,Y
+G-0319,Backup Cloud,publisher-19.example,N,files.read_selected;mail.read_all;profile,admin,1,2023-06-04,2026-10-19,Warehouse Ops,Y
+G-0320,DocuShare Plus,publisher-06.example,Y,calendar.read;directory.read_all;email,admin,1,2026-03-17,2026-10-15,Marketing,Y
+G-0321,ChatAssist Pro,publisher-01.example,Y,files.read_selected;profile,user,62,2025-01-04,2026-10-24,Warehouse Ops,N
+G-0322,DataPipe,publisher-15.example,Y,calendar.read;email,admin,1,2026-02-16,2026-10-31,Sales Ops,N
+G-0323,ExpenseSnap,publisher-05.example,Y,calendar.read;profile,user,1,2025-12-03,2026-10-24,,N
+G-0324,TimeTrackr,publisher-13.example,Y,calendar.read;email;files.read_selected,admin,1,2024-09-23,2026-10-31,Finance,Y
+G-0325,TimeTrackr,publisher-13.example,N,calendar.read;directory.read_all;files.read_selected;profile,admin,1,2025-09-05,2026-10-31,,Y
+G-0326,DocuShare Plus,publisher-06.example,Y,calendar.read;email;files.read_all;files.read_selected,admin,1,2025-01-08,2026-10-04,Marketing,Y
+G-0327,FileBridge,publisher-09.example,Y,calendar.read;email,admin,1,2025-02-26,2026-10-21,Sales Ops,Y
+G-0328,AI Writer Hub,publisher-14.example,Y,email;offline_access;profile,admin,1,2026-02-02,2026-10-31,Marketing,N
+G-0329,MeetingMind,publisher-02.example,N,crm.read;email;files.read_selected,admin,1,2023-06-27,2026-10-14,Sales Ops,Y
+G-0330,SignFlow,publisher-03.example,N,email;files.read_selected,admin,123,2025-10-02,2026-10-07,IT,N
+G-0331,TimeTrackr,publisher-13.example,Y,files.read_selected;profile,user,1,2023-03-18,2026-10-26,Warehouse Ops,N
+G-0332,MailMerge Max,publisher-10.example,N,calendar.read;crm.read;email,user,1,2023-09-27,2026-09-19,Sales Ops,Y
+G-0333,TimeTrackr,publisher-13.example,Y,calendar.read;profile,admin,238,2024-05-03,2026-10-19,IT,Y
+G-0334,DataPipe,publisher-15.example,Y,directory.read_all;email;files.read_selected,admin,1,2025-05-31,2026-10-17,IT,N
+G-0335,Slide AI,publisher-20.example,Y,files.read_all;files.read_selected;mail.read_all;mail.send;profile,admin,1,2026-02-11,2026-10-31,Warehouse Ops,Y
+G-0336,Slide AI,publisher-20.example,N,calendar.read;files.read_selected,user,1,2023-06-18,2025-08-29,Finance,Y
+G-0337,HelpDesk Link,publisher-18.example,N,calendar.read;email,admin,1,2023-05-28,2026-10-08,Warehouse Ops,N
+G-0338,MailMerge Max,publisher-10.example,N,email;files.read_selected;files.write_all,admin,84,2026-03-14,2026-10-29,Warehouse Ops,Y
+G-0339,LeadSync,publisher-04.example,Y,email;profile,admin,160,2023-10-13,2026-10-01,Marketing,Y
+G-0340,ExpenseSnap,publisher-05.example,Y,calendar.read;profile,admin,1,2023-10-16,2026-09-10,Finance,Y
+G-0341,ChatAssist Pro,publisher-01.example,Y,calendar.read;files.read_selected,admin,1,2026-01-07,2026-10-03,Sales Ops,Y
+G-0342,CalendarBot,publisher-07.example,Y,files.read_selected;offline_access;profile,user,1,2024-03-14,2026-10-15,Warehouse Ops,Y
+G-0343,HelpDesk Link,publisher-18.example,Y,email;profile,admin,1,2024-12-29,2026-10-31,Warehouse Ops,N
+G-0344,Invoice Scanner,publisher-16.example,Y,email;files.read_selected,admin,257,2023-08-18,2026-10-16,,N
+G-0345,AI Writer Hub,publisher-14.example,Y,calendar.read;email,admin,1,2025-10-30,2026-10-05,Warehouse Ops,N
+G-0346,TimeTrackr,publisher-13.example,N,calendar.read;directory.read_all;profile,admin,1,2025-10-24,2026-10-30,,Y
+G-0347,MeetingMind,publisher-02.example,Y,calendar.read;profile,user,1,2023-08-21,2026-10-11,,Y
+G-0348,HelpDesk Link,publisher-18.example,N,calendar.read;files.read_selected,user,1,2024-05-12,2026-10-08,Finance,N
+G-0349,HelpDesk Link,publisher-18.example,Y,calendar.read;email;files.read_selected;mail.read_all;profile,admin,1,2024-02-12,2024-10-29,,N
+G-0350,LeadSync,publisher-04.example,Y,calendar.read;email,user,1,2023-01-31,2024-09-15,Marketing,N
+G-0351,CRM Connector,publisher-11.example,Y,calendar.read;crm.full;directory.read_all;files.read_selected;profile,user,1,2023-11-11,2026-10-30,Sales Ops,N
+G-0352,HelpDesk Link,publisher-18.example,Y,calendar.read;files.read_selected,user,1,2024-05-01,2026-10-04,Sales Ops,Y
+G-0353,AI Writer Hub,publisher-14.example,Y,crm.full;directory.read_all;email;profile,admin,1,2023-02-07,2026-10-12,Sales Ops,N
+G-0354,CalendarBot,publisher-07.example,Y,email;files.read_selected,admin,1,2025-07-06,2026-10-31,Sales Ops,N
+G-0355,ExpenseSnap,publisher-05.example,Y,email;files.read_selected,user,1,2024-04-30,2024-07-16,Finance,N
+G-0356,MailMerge Max,publisher-10.example,Y,calendar.read;files.read_selected,admin,1,2025-04-18,2026-10-31,Finance,N
+G-0357,ChatAssist Pro,publisher-01.example,Y,calendar.read;email;profile,user,253,2025-10-03,2026-10-04,Warehouse Ops,Y
+G-0358,MailMerge Max,publisher-10.example,Y,calendar.read;crm.read;profile,user,1,2024-04-25,2026-10-24,Sales Ops,Y
+G-0359,Slide AI,publisher-20.example,Y,email;profile,admin,1,2024-03-08,2024-12-24,IT,Y
+G-0360,Invoice Scanner,publisher-16.example,Y,calendar.read;files.read_selected,admin,78,2026-05-21,2026-10-08,Warehouse Ops,Y
+G-0361,Slide AI,publisher-20.example,Y,calendar.read;crm.read;profile,admin,35,2023-05-30,2026-10-04,,N
+G-0362,Invoice Scanner,publisher-16.example,N,calendar.read;profile,admin,96,2025-06-05,2026-10-31,Marketing,Y
+G-0363,RouteOptimizer,publisher-17.example,Y,calendar.read;files.read_selected;profile,user,1,2025-11-07,2026-08-05,IT,N
+G-0364,Invoice Scanner,publisher-16.example,Y,files.read_selected;profile,admin,1,2023-09-25,2026-10-31,IT,N
+G-0365,SurveyHive,publisher-08.example,Y,calendar.read;directory.read_all;email;files.read_selected,admin,1,2023-03-12,2026-10-27,Finance,N
+G-0366,ExpenseSnap,publisher-05.example,Y,email;profile,admin,1,2025-06-01,2026-10-01,Sales Ops,N
+G-0367,Backup Cloud,publisher-19.example,N,calendar.read;files.read_selected,user,261,2024-06-21,2025-12-02,Warehouse Ops,N
+G-0368,AI Writer Hub,publisher-14.example,N,email;mail.read_all;offline_access;profile,admin,1,2023-10-26,2026-03-19,Finance,Y
+G-0369,AI Writer Hub,publisher-14.example,Y,files.read_selected;profile,admin,1,2024-05-30,2026-10-01,IT,Y
+G-0370,ChatAssist Pro,publisher-01.example,N,calendar.read;email,admin,1,2023-09-03,2024-04-24,Warehouse Ops,Y
+G-0371,Slide AI,publisher-20.example,Y,email;profile,admin,1,2026-06-23,2026-10-31,Finance,N
+G-0372,TimeTrackr,publisher-13.example,N,calendar.read;profile,user,154,2023-10-26,2025-01-25,IT,N
+G-0373,DataPipe,publisher-15.example,N,calendar.read;email;offline_access;profile,admin,1,2025-02-18,2025-10-12,Sales Ops,Y
+G-0374,ProjectPulse,publisher-12.example,N,calendar.read;crm.read;email;profile,admin,1,2023-06-02,2026-10-28,IT,Y
+G-0375,Invoice Scanner,publisher-16.example,Y,crm.read;email;profile,admin,109,2025-03-26,2026-08-20,IT,Y
+G-0376,DataPipe,publisher-15.example,N,calendar.read;email;offline_access;profile,admin,160,2024-05-21,2026-10-31,IT,Y
+G-0377,DataPipe,publisher-15.example,N,email;profile,admin,1,2023-10-10,2023-10-14,IT,N
+G-0378,SignFlow,publisher-03.example,Y,crm.read;email;files.read_selected;profile,user,128,2024-10-29,2026-10-30,Warehouse Ops,N
+G-0379,CalendarBot,publisher-07.example,N,calendar.read;files.read_selected,user,269,2025-04-20,2026-10-13,Warehouse Ops,Y
+G-0380,AI Writer Hub,publisher-14.example,N,calendar.read;profile,admin,1,2024-06-22,2026-10-31,Finance,N
+G-0381,FileBridge,publisher-09.example,Y,files.read_selected;files.write_all;mail.read_all;profile,admin,1,2024-06-04,2026-10-31,Warehouse Ops,N
+G-0382,TimeTrackr,publisher-13.example,N,email;files.read_selected,admin,1,2025-05-16,2025-09-12,Marketing,Y
+G-0383,LeadSync,publisher-04.example,Y,email;files.read_selected;files.write_all;profile,admin,1,2025-06-19,2026-10-31,Sales Ops,N
+G-0384,TimeTrackr,publisher-13.example,Y,email;files.read_selected;mail.send;profile,admin,1,2023-12-02,2026-06-25,,Y
+G-0385,Backup Cloud,publisher-19.example,Y,files.read_selected;offline_access;profile,admin,120,2024-07-19,2026-10-26,,N
+G-0386,MailMerge Max,publisher-10.example,Y,email;files.read_selected;files.write_all,user,1,2026-06-13,2026-10-07,Marketing,Y
+G-0387,SignFlow,publisher-03.example,Y,email;files.read_selected,admin,127,2025-12-10,2026-10-31,Sales Ops,N
+G-0388,DataPipe,publisher-15.example,Y,email;profile,user,1,2023-05-13,2026-09-26,Sales Ops,Y
+G-0389,TimeTrackr,publisher-13.example,Y,calendar.read;files.read_all;files.read_selected;offline_access,admin,1,2025-04-27,2026-10-31,Marketing,Y
+G-0390,LeadSync,publisher-04.example,Y,files.read_selected;offline_access;profile,admin,30,2025-09-18,2026-10-01,Finance,Y
+G-0391,TimeTrackr,publisher-13.example,N,calendar.read;files.write_all;profile,admin,1,2024-01-09,2026-10-11,IT,Y
+G-0392,AI Writer Hub,publisher-14.example,N,crm.read;files.read_selected;mail.send;profile,user,1,2024-03-05,2026-10-20,Warehouse Ops,Y
+G-0393,MailMerge Max,publisher-10.example,N,calendar.read;files.read_all;files.read_selected;files.write_all;profile,admin,1,2025-04-19,2026-10-15,Warehouse Ops,Y
+G-0394,FileBridge,publisher-09.example,Y,email;profile,user,1,2024-08-24,2026-10-31,Sales Ops,Y
+G-0395,LeadSync,publisher-04.example,Y,calendar.read;email,admin,1,2023-11-12,2026-10-06,IT,Y
+G-0396,Backup Cloud,publisher-19.example,Y,calendar.read;crm.read;email;files.read_selected,admin,1,2026-02-16,2026-10-31,,N
+G-0397,Invoice Scanner,publisher-16.example,Y,calendar.read;email;files.read_selected;files.write_all;mail.send,admin,246,2025-09-01,2026-10-31,IT,Y
+G-0398,DocuShare Plus,publisher-06.example,Y,calendar.read;files.read_selected,admin,1,2024-09-09,2026-10-30,IT,Y
+G-0399,RouteOptimizer,publisher-17.example,N,calendar.read;crm.read;profile,user,216,2026-05-10,2026-10-25,Marketing,N
+G-0400,LeadSync,publisher-04.example,N,calendar.read;crm.full;files.write_all;profile,admin,1,2024-12-25,2026-10-06,IT,Y

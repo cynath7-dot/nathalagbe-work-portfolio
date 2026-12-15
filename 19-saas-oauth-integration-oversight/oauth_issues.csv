@@ -1,0 +1,318 @@
+grant_id,app_name,high_risk_scopes,issue
+G-0001,CRM Connector,,O4 No business owner
+G-0003,RouteOptimizer,directory.read_all;mail.send,O2 Unverified publisher with high-risk scopes
+G-0003,RouteOptimizer,directory.read_all;mail.send,O3 User-consented high-risk scopes
+G-0003,RouteOptimizer,directory.read_all;mail.send,O6 High-risk app not in vendor inventory
+G-0004,DataPipe,,O4 No business owner
+G-0008,SignFlow,files.read_all;mail.read_all,O1 Stale grant (333 days unused)
+G-0008,SignFlow,files.read_all;mail.read_all,O3 User-consented high-risk scopes
+G-0009,RouteOptimizer,,O4 No business owner
+G-0011,ChatAssist Pro,,O4 No business owner
+G-0014,Slide AI,mail.read_all,O2 Unverified publisher with high-risk scopes
+G-0014,Slide AI,mail.read_all,O3 User-consented high-risk scopes
+G-0019,SignFlow,crm.full,O6 High-risk app not in vendor inventory
+G-0020,DataPipe,,O1 Stale grant (148 days unused)
+G-0020,DataPipe,,O4 No business owner
+G-0021,RouteOptimizer,,O4 No business owner
+G-0022,ExpenseSnap,files.write_all,O3 User-consented high-risk scopes
+G-0022,ExpenseSnap,files.write_all,O6 High-risk app not in vendor inventory
+G-0023,AI Writer Hub,,O4 No business owner
+G-0025,LeadSync,files.write_all,O2 Unverified publisher with high-risk scopes
+G-0025,LeadSync,files.write_all,O6 High-risk app not in vendor inventory
+G-0026,DataPipe,files.write_all,O6 High-risk app not in vendor inventory
+G-0027,MeetingMind,crm.full,O2 Unverified publisher with high-risk scopes
+G-0027,MeetingMind,crm.full,O6 High-risk app not in vendor inventory
+G-0029,AI Writer Hub,,O4 No business owner
+G-0031,Invoice Scanner,mail.read_all,O2 Unverified publisher with high-risk scopes
+G-0031,Invoice Scanner,mail.read_all,O4 No business owner
+G-0031,Invoice Scanner,mail.read_all,O6 High-risk app not in vendor inventory
+G-0032,SignFlow,directory.read_all,O3 User-consented high-risk scopes
+G-0032,SignFlow,directory.read_all,O6 High-risk app not in vendor inventory
+G-0033,Slide AI,crm.full,O3 User-consented high-risk scopes
+G-0033,Slide AI,crm.full,O4 No business owner
+G-0035,SignFlow,,O1 Stale grant (551 days unused)
+G-0037,FileBridge,crm.full;mail.read_all,O2 Unverified publisher with high-risk scopes
+G-0038,ExpenseSnap,,O4 No business owner
+G-0040,CalendarBot,crm.full;files.write_all,O4 No business owner
+G-0041,Slide AI,,O4 No business owner
+G-0042,ExpenseSnap,,O4 No business owner
+G-0043,CRM Connector,files.read_all;mail.send,O4 No business owner
+G-0045,ChatAssist Pro,mail.send,O3 User-consented high-risk scopes
+G-0045,ChatAssist Pro,mail.send,O6 High-risk app not in vendor inventory
+G-0046,MailMerge Max,,O4 No business owner
+G-0048,SurveyHive,mail.send,O6 High-risk app not in vendor inventory
+G-0049,ExpenseSnap,directory.read_all,O2 Unverified publisher with high-risk scopes
+G-0049,ExpenseSnap,directory.read_all,O6 High-risk app not in vendor inventory
+G-0050,FileBridge,files.read_all,O6 High-risk app not in vendor inventory
+G-0052,Invoice Scanner,offline_access,O3 User-consented high-risk scopes
+G-0053,LeadSync,files.write_all;mail.send,O6 High-risk app not in vendor inventory
+G-0054,ExpenseSnap,crm.full;directory.read_all,O3 User-consented high-risk scopes
+G-0057,Invoice Scanner,,O1 Stale grant (720 days unused)
+G-0058,ProjectPulse,files.read_all,O3 User-consented high-risk scopes
+G-0059,LeadSync,,O4 No business owner
+G-0060,LeadSync,,O1 Stale grant (218 days unused)
+G-0061,CalendarBot,,O4 No business owner
+G-0063,DocuShare Plus,,O4 No business owner
+G-0065,SignFlow,,O1 Stale grant (568 days unused)
+G-0066,SurveyHive,directory.read_all,O6 High-risk app not in vendor inventory
+G-0067,SurveyHive,crm.full;mail.send,O3 User-consented high-risk scopes
+G-0071,ChatAssist Pro,,O4 No business owner
+G-0072,FileBridge,,O4 No business owner
+G-0073,ExpenseSnap,,O4 No business owner
+G-0074,RouteOptimizer,crm.full,O4 No business owner
+G-0075,TimeTrackr,crm.full;mail.read_all,O6 High-risk app not in vendor inventory
+G-0076,TimeTrackr,files.read_all;files.write_all,O3 User-consented high-risk scopes
+G-0076,TimeTrackr,files.read_all;files.write_all,O6 High-risk app not in vendor inventory
+G-0077,SignFlow,,O1 Stale grant (524 days unused)
+G-0079,ChatAssist Pro,,O1 Stale grant (110 days unused)
+G-0079,ChatAssist Pro,,O4 No business owner
+G-0081,CRM Connector,offline_access,O1 Stale grant (226 days unused)
+G-0081,CRM Connector,offline_access,O2 Unverified publisher with high-risk scopes
+G-0081,CRM Connector,offline_access,O5 Long-lived refresh token on unused app
+G-0081,CRM Connector,offline_access,O6 High-risk app not in vendor inventory
+G-0085,ExpenseSnap,crm.full;files.read_all;offline_access,O3 User-consented high-risk scopes
+G-0085,ExpenseSnap,crm.full;files.read_all;offline_access,O6 High-risk app not in vendor inventory
+G-0086,DataPipe,mail.read_all,O6 High-risk app not in vendor inventory
+G-0088,Backup Cloud,crm.full;mail.read_all;mail.send,O2 Unverified publisher with high-risk scopes
+G-0089,TimeTrackr,,O1 Stale grant (236 days unused)
+G-0090,ProjectPulse,crm.full;mail.read_all,O6 High-risk app not in vendor inventory
+G-0093,AI Writer Hub,crm.full,O2 Unverified publisher with high-risk scopes
+G-0093,AI Writer Hub,crm.full,O3 User-consented high-risk scopes
+G-0097,Invoice Scanner,files.read_all;mail.send,O3 User-consented high-risk scopes
+G-0099,TimeTrackr,,O1 Stale grant (633 days unused)
+G-0100,SurveyHive,,O4 No business owner
+G-0101,AI Writer Hub,mail.read_all,O3 User-consented high-risk scopes
+G-0101,AI Writer Hub,mail.read_all,O6 High-risk app not in vendor inventory
+G-0102,LeadSync,files.read_all;mail.send,O2 Unverified publisher with high-risk scopes
+G-0104,DataPipe,,O4 No business owner
+G-0107,TimeTrackr,directory.read_all,O3 User-consented high-risk scopes
+G-0108,TimeTrackr,,O4 No business owner
+G-0109,DataPipe,files.write_all;mail.send,O6 High-risk app not in vendor inventory
+G-0110,SignFlow,crm.full;mail.read_all,O2 Unverified publisher with high-risk scopes
+G-0112,ExpenseSnap,files.read_all;mail.send,O1 Stale grant (727 days unused)
+G-0112,ExpenseSnap,files.read_all;mail.send,O2 Unverified publisher with high-risk scopes
+G-0112,ExpenseSnap,files.read_all;mail.send,O3 User-consented high-risk scopes
+G-0112,ExpenseSnap,files.read_all;mail.send,O6 High-risk app not in vendor inventory
+G-0113,MeetingMind,,O4 No business owner
+G-0117,DataPipe,,O1 Stale grant (272 days unused)
+G-0119,LeadSync,,O1 Stale grant (512 days unused)
+G-0121,FileBridge,mail.send,O1 Stale grant (161 days unused)
+G-0121,FileBridge,mail.send,O4 No business owner
+G-0125,SignFlow,,O4 No business owner
+G-0127,MeetingMind,files.write_all,O1 Stale grant (591 days unused)
+G-0128,DocuShare Plus,,O4 No business owner
+G-0129,ExpenseSnap,mail.read_all,O1 Stale grant (933 days unused)
+G-0129,ExpenseSnap,mail.read_all,O3 User-consented high-risk scopes
+G-0129,ExpenseSnap,mail.read_all,O4 No business owner
+G-0131,Slide AI,files.write_all,O3 User-consented high-risk scopes
+G-0131,Slide AI,files.write_all,O4 No business owner
+G-0134,DataPipe,crm.full;files.read_all,O3 User-consented high-risk scopes
+G-0134,DataPipe,crm.full;files.read_all,O6 High-risk app not in vendor inventory
+G-0135,Slide AI,,O1 Stale grant (519 days unused)
+G-0137,MailMerge Max,,O1 Stale grant (1219 days unused)
+G-0139,FileBridge,,O1 Stale grant (160 days unused)
+G-0139,FileBridge,,O4 No business owner
+G-0140,LeadSync,files.write_all,O4 No business owner
+G-0141,LeadSync,crm.full,O4 No business owner
+G-0147,SignFlow,directory.read_all,O2 Unverified publisher with high-risk scopes
+G-0147,SignFlow,directory.read_all,O6 High-risk app not in vendor inventory
+G-0149,TimeTrackr,files.read_all,O3 User-consented high-risk scopes
+G-0149,TimeTrackr,files.read_all,O6 High-risk app not in vendor inventory
+G-0150,MailMerge Max,files.read_all,O1 Stale grant (137 days unused)
+G-0150,MailMerge Max,files.read_all,O4 No business owner
+G-0150,MailMerge Max,files.read_all,O6 High-risk app not in vendor inventory
+G-0151,Invoice Scanner,,O1 Stale grant (568 days unused)
+G-0153,DocuShare Plus,files.read_all;files.write_all,O4 No business owner
+G-0153,DocuShare Plus,files.read_all;files.write_all,O6 High-risk app not in vendor inventory
+G-0154,FileBridge,mail.read_all,O4 No business owner
+G-0156,Slide AI,mail.send,O4 No business owner
+G-0156,Slide AI,mail.send,O6 High-risk app not in vendor inventory
+G-0157,AI Writer Hub,,O1 Stale grant (835 days unused)
+G-0160,ProjectPulse,,O1 Stale grant (471 days unused)
+G-0162,MailMerge Max,mail.send,O6 High-risk app not in vendor inventory
+G-0163,AI Writer Hub,directory.read_all;files.read_all,O2 Unverified publisher with high-risk scopes
+G-0163,AI Writer Hub,directory.read_all;files.read_all,O6 High-risk app not in vendor inventory
+G-0166,DataPipe,,O1 Stale grant (485 days unused)
+G-0167,Invoice Scanner,directory.read_all;files.write_all;offline_access,O3 User-consented high-risk scopes
+G-0167,Invoice Scanner,directory.read_all;files.write_all;offline_access,O6 High-risk app not in vendor inventory
+G-0169,DocuShare Plus,files.read_all;mail.send,O3 User-consented high-risk scopes
+G-0170,HelpDesk Link,,O4 No business owner
+G-0172,TimeTrackr,files.read_all;mail.read_all,O3 User-consented high-risk scopes
+G-0172,TimeTrackr,files.read_all;mail.read_all,O4 No business owner
+G-0172,TimeTrackr,files.read_all;mail.read_all,O6 High-risk app not in vendor inventory
+G-0173,LeadSync,crm.full;mail.send,O6 High-risk app not in vendor inventory
+G-0174,FileBridge,files.read_all;mail.read_all,O2 Unverified publisher with high-risk scopes
+G-0174,FileBridge,files.read_all;mail.read_all,O3 User-consented high-risk scopes
+G-0175,CalendarBot,files.read_all,O6 High-risk app not in vendor inventory
+G-0176,Slide AI,crm.full;mail.send,O2 Unverified publisher with high-risk scopes
+G-0178,DataPipe,files.write_all,O2 Unverified publisher with high-risk scopes
+G-0178,DataPipe,files.write_all,O6 High-risk app not in vendor inventory
+G-0181,ChatAssist Pro,mail.read_all,O3 User-consented high-risk scopes
+G-0181,ChatAssist Pro,mail.read_all,O4 No business owner
+G-0181,ChatAssist Pro,mail.read_all,O6 High-risk app not in vendor inventory
+G-0183,AI Writer Hub,,O1 Stale grant (244 days unused)
+G-0183,AI Writer Hub,,O4 No business owner
+G-0186,Invoice Scanner,,O1 Stale grant (280 days unused)
+G-0189,ChatAssist Pro,,O4 No business owner
+G-0190,SignFlow,files.read_all,O3 User-consented high-risk scopes
+G-0193,DataPipe,files.read_all,O2 Unverified publisher with high-risk scopes
+G-0193,DataPipe,files.read_all,O3 User-consented high-risk scopes
+G-0193,DataPipe,files.read_all,O4 No business owner
+G-0193,DataPipe,files.read_all,O6 High-risk app not in vendor inventory
+G-0194,DocuShare Plus,crm.full,O6 High-risk app not in vendor inventory
+G-0195,DataPipe,,O4 No business owner
+G-0196,TimeTrackr,files.write_all;mail.read_all,O3 User-consented high-risk scopes
+G-0196,TimeTrackr,files.write_all;mail.read_all,O4 No business owner
+G-0196,TimeTrackr,files.write_all;mail.read_all,O6 High-risk app not in vendor inventory
+G-0199,DataPipe,directory.read_all,O2 Unverified publisher with high-risk scopes
+G-0201,Invoice Scanner,directory.read_all,O3 User-consented high-risk scopes
+G-0201,Invoice Scanner,directory.read_all,O4 No business owner
+G-0203,Slide AI,,O4 No business owner
+G-0205,DataPipe,offline_access,O4 No business owner
+G-0209,Slide AI,files.read_all,O3 User-consented high-risk scopes
+G-0212,FileBridge,directory.read_all,O2 Unverified publisher with high-risk scopes
+G-0212,FileBridge,directory.read_all,O3 User-consented high-risk scopes
+G-0212,FileBridge,directory.read_all,O4 No business owner
+G-0212,FileBridge,directory.read_all,O6 High-risk app not in vendor inventory
+G-0215,DocuShare Plus,files.write_all,O1 Stale grant (685 days unused)
+G-0215,DocuShare Plus,files.write_all,O2 Unverified publisher with high-risk scopes
+G-0216,HelpDesk Link,files.read_all;mail.read_all;mail.send,O2 Unverified publisher with high-risk scopes
+G-0216,HelpDesk Link,files.read_all;mail.read_all;mail.send,O6 High-risk app not in vendor inventory
+G-0218,MailMerge Max,directory.read_all;files.read_all,O2 Unverified publisher with high-risk scopes
+G-0218,MailMerge Max,directory.read_all;files.read_all,O3 User-consented high-risk scopes
+G-0218,MailMerge Max,directory.read_all;files.read_all,O6 High-risk app not in vendor inventory
+G-0220,CalendarBot,,O4 No business owner
+G-0224,FileBridge,files.read_all;files.write_all;offline_access,O6 High-risk app not in vendor inventory
+G-0226,HelpDesk Link,,O4 No business owner
+G-0227,FileBridge,crm.full,O6 High-risk app not in vendor inventory
+G-0228,CalendarBot,files.write_all,O4 No business owner
+G-0229,ExpenseSnap,mail.read_all,O4 No business owner
+G-0231,Backup Cloud,crm.full;directory.read_all,O6 High-risk app not in vendor inventory
+G-0234,Slide AI,mail.read_all;mail.send;offline_access,O2 Unverified publisher with high-risk scopes
+G-0235,Backup Cloud,mail.read_all;mail.send,O3 User-consented high-risk scopes
+G-0235,Backup Cloud,mail.read_all;mail.send,O6 High-risk app not in vendor inventory
+G-0236,ProjectPulse,,O1 Stale grant (417 days unused)
+G-0237,ProjectPulse,offline_access,O2 Unverified publisher with high-risk scopes
+G-0237,ProjectPulse,offline_access,O4 No business owner
+G-0237,ProjectPulse,offline_access,O6 High-risk app not in vendor inventory
+G-0238,Invoice Scanner,,O4 No business owner
+G-0239,Invoice Scanner,files.read_all,O4 No business owner
+G-0240,Invoice Scanner,directory.read_all,O3 User-consented high-risk scopes
+G-0242,ProjectPulse,crm.full,O3 User-consented high-risk scopes
+G-0242,ProjectPulse,crm.full,O4 No business owner
+G-0244,SignFlow,directory.read_all;files.write_all;mail.read_all,O1 Stale grant (1350 days unused)
+G-0244,SignFlow,directory.read_all;files.write_all;mail.read_all,O6 High-risk app not in vendor inventory
+G-0246,CRM Connector,crm.full,O1 Stale grant (857 days unused)
+G-0246,CRM Connector,crm.full,O3 User-consented high-risk scopes
+G-0247,MeetingMind,files.write_all,O1 Stale grant (148 days unused)
+G-0247,MeetingMind,files.write_all,O6 High-risk app not in vendor inventory
+G-0248,Slide AI,mail.read_all;offline_access,O2 Unverified publisher with high-risk scopes
+G-0248,Slide AI,mail.read_all;offline_access,O4 No business owner
+G-0248,Slide AI,mail.read_all;offline_access,O6 High-risk app not in vendor inventory
+G-0249,Slide AI,crm.full;directory.read_all;files.write_all,O4 No business owner
+G-0250,TimeTrackr,,O1 Stale grant (495 days unused)
+G-0252,ProjectPulse,crm.full;offline_access,O3 User-consented high-risk scopes
+G-0252,ProjectPulse,crm.full;offline_access,O6 High-risk app not in vendor inventory
+G-0254,LeadSync,crm.full,O4 No business owner
+G-0256,SignFlow,mail.read_all;mail.send,O3 User-consented high-risk scopes
+G-0256,SignFlow,mail.read_all;mail.send,O6 High-risk app not in vendor inventory
+G-0257,Invoice Scanner,,O4 No business owner
+G-0258,MailMerge Max,crm.full;offline_access,O3 User-consented high-risk scopes
+G-0258,MailMerge Max,crm.full;offline_access,O4 No business owner
+G-0258,MailMerge Max,crm.full;offline_access,O6 High-risk app not in vendor inventory
+G-0260,SurveyHive,,O4 No business owner
+G-0261,Invoice Scanner,,O4 No business owner
+G-0262,MailMerge Max,crm.full;directory.read_all;files.write_all,O3 User-consented high-risk scopes
+G-0263,Backup Cloud,,O4 No business owner
+G-0265,ExpenseSnap,files.read_all;mail.send;offline_access,O4 No business owner
+G-0266,RouteOptimizer,directory.read_all;mail.read_all,O2 Unverified publisher with high-risk scopes
+G-0267,FileBridge,,O1 Stale grant (322 days unused)
+G-0268,SurveyHive,,O1 Stale grant (133 days unused)
+G-0269,FileBridge,mail.read_all,O6 High-risk app not in vendor inventory
+G-0272,Invoice Scanner,,O4 No business owner
+G-0273,FileBridge,files.write_all;mail.read_all,O2 Unverified publisher with high-risk scopes
+G-0273,FileBridge,files.write_all;mail.read_all,O3 User-consented high-risk scopes
+G-0274,FileBridge,files.write_all,O1 Stale grant (1233 days unused)
+G-0274,FileBridge,files.write_all,O3 User-consented high-risk scopes
+G-0275,ChatAssist Pro,mail.send,O3 User-consented high-risk scopes
+G-0276,MailMerge Max,,O1 Stale grant (1237 days unused)
+G-0277,FileBridge,,O4 No business owner
+G-0278,DocuShare Plus,files.read_all,O6 High-risk app not in vendor inventory
+G-0281,DataPipe,mail.read_all,O6 High-risk app not in vendor inventory
+G-0282,ChatAssist Pro,offline_access,O4 No business owner
+G-0283,MailMerge Max,offline_access,O6 High-risk app not in vendor inventory
+G-0284,FileBridge,directory.read_all;mail.send,O3 User-consented high-risk scopes
+G-0287,Backup Cloud,,O1 Stale grant (604 days unused)
+G-0289,DocuShare Plus,,O4 No business owner
+G-0290,FileBridge,directory.read_all;files.read_all,O3 User-consented high-risk scopes
+G-0290,FileBridge,directory.read_all;files.read_all,O6 High-risk app not in vendor inventory
+G-0294,Invoice Scanner,files.read_all,O4 No business owner
+G-0294,Invoice Scanner,files.read_all,O6 High-risk app not in vendor inventory
+G-0296,HelpDesk Link,,O1 Stale grant (662 days unused)
+G-0297,RouteOptimizer,directory.read_all;files.read_all;mail.read_all,O3 User-consented high-risk scopes
+G-0297,RouteOptimizer,directory.read_all;files.read_all;mail.read_all,O6 High-risk app not in vendor inventory
+G-0301,SignFlow,,O4 No business owner
+G-0302,CRM Connector,files.read_all,O3 User-consented high-risk scopes
+G-0302,CRM Connector,files.read_all,O4 No business owner
+G-0302,CRM Connector,files.read_all,O6 High-risk app not in vendor inventory
+G-0303,RouteOptimizer,crm.full;files.read_all;mail.read_all,O2 Unverified publisher with high-risk scopes
+G-0305,CRM Connector,,O4 No business owner
+G-0306,Invoice Scanner,mail.read_all,O6 High-risk app not in vendor inventory
+G-0307,CRM Connector,,O4 No business owner
+G-0308,DocuShare Plus,crm.full;mail.read_all,O3 User-consented high-risk scopes
+G-0311,ChatAssist Pro,files.read_all,O2 Unverified publisher with high-risk scopes
+G-0311,ChatAssist Pro,files.read_all,O4 No business owner
+G-0313,RouteOptimizer,offline_access,O4 No business owner
+G-0314,RouteOptimizer,mail.send,O6 High-risk app not in vendor inventory
+G-0315,DataPipe,mail.send;offline_access,O3 User-consented high-risk scopes
+G-0316,CRM Connector,directory.read_all,O3 User-consented high-risk scopes
+G-0316,CRM Connector,directory.read_all,O6 High-risk app not in vendor inventory
+G-0319,Backup Cloud,mail.read_all,O2 Unverified publisher with high-risk scopes
+G-0323,ExpenseSnap,,O4 No business owner
+G-0325,TimeTrackr,directory.read_all,O2 Unverified publisher with high-risk scopes
+G-0325,TimeTrackr,directory.read_all,O4 No business owner
+G-0328,AI Writer Hub,offline_access,O6 High-risk app not in vendor inventory
+G-0334,DataPipe,directory.read_all,O6 High-risk app not in vendor inventory
+G-0336,Slide AI,,O1 Stale grant (428 days unused)
+G-0338,MailMerge Max,files.write_all,O2 Unverified publisher with high-risk scopes
+G-0342,CalendarBot,offline_access,O3 User-consented high-risk scopes
+G-0344,Invoice Scanner,,O4 No business owner
+G-0346,TimeTrackr,directory.read_all,O2 Unverified publisher with high-risk scopes
+G-0346,TimeTrackr,directory.read_all,O4 No business owner
+G-0347,MeetingMind,,O4 No business owner
+G-0349,HelpDesk Link,mail.read_all,O1 Stale grant (732 days unused)
+G-0349,HelpDesk Link,mail.read_all,O4 No business owner
+G-0349,HelpDesk Link,mail.read_all,O6 High-risk app not in vendor inventory
+G-0350,LeadSync,,O1 Stale grant (776 days unused)
+G-0351,CRM Connector,crm.full;directory.read_all,O3 User-consented high-risk scopes
+G-0351,CRM Connector,crm.full;directory.read_all,O6 High-risk app not in vendor inventory
+G-0353,AI Writer Hub,crm.full;directory.read_all,O6 High-risk app not in vendor inventory
+G-0355,ExpenseSnap,,O1 Stale grant (837 days unused)
+G-0359,Slide AI,,O1 Stale grant (676 days unused)
+G-0361,Slide AI,,O4 No business owner
+G-0365,SurveyHive,directory.read_all,O6 High-risk app not in vendor inventory
+G-0367,Backup Cloud,,O1 Stale grant (333 days unused)
+G-0368,AI Writer Hub,mail.read_all;offline_access,O1 Stale grant (226 days unused)
+G-0368,AI Writer Hub,mail.read_all;offline_access,O2 Unverified publisher with high-risk scopes
+G-0368,AI Writer Hub,mail.read_all;offline_access,O5 Long-lived refresh token on unused app
+G-0370,ChatAssist Pro,,O1 Stale grant (920 days unused)
+G-0372,TimeTrackr,,O1 Stale grant (644 days unused)
+G-0373,DataPipe,offline_access,O1 Stale grant (384 days unused)
+G-0373,DataPipe,offline_access,O2 Unverified publisher with high-risk scopes
+G-0373,DataPipe,offline_access,O5 Long-lived refresh token on unused app
+G-0376,DataPipe,offline_access,O2 Unverified publisher with high-risk scopes
+G-0377,DataPipe,,O1 Stale grant (1113 days unused)
+G-0381,FileBridge,files.write_all;mail.read_all,O6 High-risk app not in vendor inventory
+G-0382,TimeTrackr,,O1 Stale grant (414 days unused)
+G-0383,LeadSync,files.write_all,O6 High-risk app not in vendor inventory
+G-0384,TimeTrackr,mail.send,O1 Stale grant (128 days unused)
+G-0384,TimeTrackr,mail.send,O4 No business owner
+G-0385,Backup Cloud,offline_access,O4 No business owner
+G-0385,Backup Cloud,offline_access,O6 High-risk app not in vendor inventory
+G-0386,MailMerge Max,files.write_all,O3 User-consented high-risk scopes
+G-0391,TimeTrackr,files.write_all,O2 Unverified publisher with high-risk scopes
+G-0392,AI Writer Hub,mail.send,O2 Unverified publisher with high-risk scopes
+G-0392,AI Writer Hub,mail.send,O3 User-consented high-risk scopes
+G-0393,MailMerge Max,files.read_all;files.write_all,O2 Unverified publisher with high-risk scopes
+G-0396,Backup Cloud,,O4 No business owner
+G-0400,LeadSync,crm.full;files.write_all,O2 Unverified publisher with high-risk scopes

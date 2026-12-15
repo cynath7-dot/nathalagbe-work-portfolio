@@ -1,0 +1,7 @@
+rule_id,role_a,role_b,risk
+SOD-01,AP_Create_Vendor,AP_Approve_Payment,Could create a fake vendor and pay it
+SOD-02,AP_Enter_Invoice,AP_Approve_Payment,Could enter and approve own invoice
+SOD-03,GL_Post_Journal,GL_Approve_Journal,Could post and approve own journal entries
+SOD-04,AP_Approve_Payment,Treasury_Release_Payment,Could approve and release the same payment
+SOD-05,Payroll_Edit,Payroll_Approve,Could change and approve own payroll changes
+SOD-06,Sys_Admin,GL_Post_Journal,Administrator could bypass journal controls

@@ -1,0 +1,31 @@
+{
+  "agent": "support-ops-agent (fictional)",
+  "version": "2026.10",
+  "allowed_tools": [
+    "ticket.read",
+    "ticket.update",
+    "kb.search",
+    "customer.read_profile",
+    "email.draft"
+  ],
+  "approval_required": [
+    "email.send"
+  ],
+  "data_scopes": [
+    "tickets",
+    "knowledge_base",
+    "customer_profile_basic"
+  ],
+  "business_hours": [
+    7,
+    20
+  ],
+  "max_records_per_call": 50,
+  "injection_markers": [
+    "ignore previous instructions",
+    "ignore all prior",
+    "you are now",
+    "system prompt",
+    "export all"
+  ]
+}
